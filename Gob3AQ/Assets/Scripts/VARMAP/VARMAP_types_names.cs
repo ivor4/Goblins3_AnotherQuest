@@ -102,6 +102,7 @@ namespace Gob3AQ.VARMAP.Types
         NAME_MEMENTO_SLUM_PEOPLE, 
         NAME_ROOSTER_PANCHO, 
         NAME_PORCH, 
+        NAME_HUSTLER, 
         NAME_NPC_LAST, 
         
 NAME_TOTAL

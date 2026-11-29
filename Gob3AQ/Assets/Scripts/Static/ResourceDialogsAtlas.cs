@@ -436,6 +436,11 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new DialogOption[2]{DialogOption.DIALOG_OPTION_SLUM_KIDS_LOOKING_FOR, DialogOption.DIALOG_OPTION_SLUM_KIDS_BYE}
             ),
 
+            new( /* DIALOG_SLUM_KIDS_DELIVER_ROOSTER */
+            new GameItem[2]{GameItem.ITEM_PLAYER_MAIN, GameItem.ITEM_NPC_SLUM_KIDS},
+            new DialogOption[1]{DialogOption.DIALOG_OPTION_SLUM_KIDS_DELIVER_ROOSTER}
+            ),
+
             new( /* DIALOG_LAST */
             new GameItem[1]{GameItem.ITEM_NONE},
             new DialogOption[1]{DialogOption.DIALOG_OPTION_NONE}
@@ -1161,6 +1166,13 @@ namespace Gob3AQ.ResourceDialogsAtlas
             DialogType.DIALOG_NONE,false,
             new DialogPhrase[1]{DialogPhrase.PHRASE_SLUM_KIDS_BYE}
             ),
+            new( /* DIALOG_OPTION_SLUM_KIDS_DELIVER_ROOSTER */
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)},
+            MomentType.MOMENT_ANY,
+            new GameAction[2]{GameAction.ACTION_ANIMATE_SLUM_KIDS_SET_STEADY_STEADY, GameAction.ACTION_ANIMATE_SLUM_KIDS_LISTEN_TO_STEADY},
+            DialogType.DIALOG_NONE,false,
+            new DialogPhrase[2]{DialogPhrase.PHRASE_MAINCHAR_DELIVER_ROOSTER_TO_KIDS_1, DialogPhrase.PHRASE_MAINCHAR_DELIVER_ROOSTER_TO_KIDS_2}
+            ),
             new( /* DIALOG_OPTION_LAST */
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)},
             MomentType.MOMENT_ANY,
@@ -1641,6 +1653,8 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new(0,GameSound.SOUND_MAINCHAR_COMMENT_ROOSTER_GAME_LOST, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_TWO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_MAINCHAR_COMMENT_ROOSTER_GAME_LOST */ 
             new(0,GameSound.SOUND_OBSERVE_PANCHO_IN_GAME, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_TWO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_OBSERVE_PANCHO_IN_GAME */ 
             new(0,GameSound.SOUND_OBSERVE_PANCHO_IN_INVENTORY, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_TWO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_OBSERVE_PANCHO_IN_INVENTORY */ 
+            new(0,GameSound.SOUND_MAINCHAR_DELIVER_ROOSTER_TO_KIDS_1, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_CYCLE_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_MAINCHAR_DELIVER_ROOSTER_TO_KIDS_1 */ 
+            new(1,GameSound.SOUND_MAINCHAR_DELIVER_ROOSTER_TO_KIDS_2, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_MAINCHAR_DELIVER_ROOSTER_TO_KIDS_2 */ 
             new(0,GameSound.SOUND_NONE, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_LAST */ 
             /* > ATG 3 END < */
         };

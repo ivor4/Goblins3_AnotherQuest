@@ -80,6 +80,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 185c8f286f72366449986400d3f93a32
+    m_Address: ANIMATOR_HUSTLER
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1ab99ca1a1c0efa429bf2b6befdb39dd
     m_Address: SPRITE_ATLAS_PANCHO_0
     m_ReadOnly: 0
@@ -160,6 +165,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 389b1a9cd3682e64ba93226e1b1148da
+    m_Address: SPRITE_HUSTLER_STEADY_ANIM
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 394436da019a7f14d82e662955097047
     m_Address: BACKGROUND_SLUM_FACTORY_NIGHT
     m_ReadOnly: 0
@@ -187,6 +197,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 487d4f97a34f9df45a5019abb90f68e2
     m_Address: SPRITE_SLUM_KIDS_SLAP_ANIM
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 49b4753105d7e9b42815e5ddca5dd956
+    m_Address: ANIMATION_ROOSTER_PANCHO_FLYING_LEFT_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -250,6 +265,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 796e54cdebcb62b4d97881901e29c1e5
+    m_Address: SPRITE_ATLAS_HUSTLER_0
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 7a35bcfdbb393d04994d71fab5406289
     m_Address: ANIMATION_ROOSTER_PANCHO_SCOUTING
     m_ReadOnly: 0
@@ -280,6 +300,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8a46f770a875c8b4faba1b4f39885e68
+    m_Address: SPRITE_HUSTLER_STEADY
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 9223257a8f5af4c4c98a8bfd8aec50ec
     m_Address: ANIMATOR_SLUM_FACTORY_FACHADE
     m_ReadOnly: 0
@@ -292,6 +317,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 94c857c0830123045b3d2075a3c1f402
     m_Address: SPRITE_ATLAS_SLUM_FACTORY_1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 984f420077e0b444fa8b95642df664e1
+    m_Address: ANIMATION_ROOSTER_PANCHO_FLYING_LEFT_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -320,6 +350,16 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a209bf1298654be4996f7aff1bff6e9e
+    m_Address: SOUND_MAINCHAR_DELIVER_ROOSTER_TO_KIDS_2_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a2701e2d3f53d4449ab4b631fadb2c4c
+    m_Address: ANIMATION_HUSTLER_STEADY
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a2d18c9ef4ce16245b6ad9d262006ce4
     m_Address: ANIMATION_ROOSTER_PANCHO_CACKLE_RIGHT
     m_ReadOnly: 0
@@ -332,6 +372,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a50cfcf1685faff4387dba7fc9e44410
     m_Address: ANIMATION_ROOSTER_PANCHO_STEADY_RIGHT
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a7f37648ac7d2ed4fa0cb760a304263b
+    m_Address: ANIMATION_ROOSTER_PANCHO_FLYING_LEFT_EXEC1_2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -387,6 +432,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c0f1a661979cf2a49a2e1436b7d1bb33
     m_Address: SPRITE_MATRIARCH_STEADY
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c572ddcefcf53064e9088a623b539b56
+    m_Address: SOUND_MAINCHAR_DELIVER_ROOSTER_TO_KIDS_1_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

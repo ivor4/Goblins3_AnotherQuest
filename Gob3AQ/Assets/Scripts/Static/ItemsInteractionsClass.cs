@@ -555,6 +555,12 @@ namespace Gob3AQ.Brain.ItemsInteraction
             MomentType.MOMENT_MORNING, 
             new GameAction[5]{GameAction.ACTION_EVENT_PANCHO_GAME_STARTED, GameAction.ACTION_PLAY_SOUND_ROOSTER_SCARED, GameAction.ACTION_ANIMATE_ROOSTER_CACKLE, GameAction.ACTION_DIALOGUE_MAINCHAR_COMMENT_ROOSTER_GAME_START, GameAction.ACTION_CUSTOM_FN_PANCHO_ROOSTER_GAME_START}), 
 
+            new( /* UNCHAIN_SPAWN_ROOSTER_PANCHO_WITH_KIDS */
+            true,false,false,new(GameEvent.EVENT_NONE, false), 
+            new GameEventCombi[1]{new(GameEvent.EVENT_PANCHO_DELIVERED_KIDS, false)}, 
+            MomentType.MOMENT_MORNING, 
+            new GameAction[2]{GameAction.ACTION_SPAWN_ROOSTER_PANCHO, GameAction.ACTION_UNCLICKABLE_ROOSTER}), 
+
             new( /* UNCHAIN_LAST */
             false,false,false,new(GameEvent.EVENT_NONE, false), 
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
@@ -1397,7 +1403,7 @@ namespace Gob3AQ.Brain.ItemsInteraction
             new( /* COND_USE_ROOSTER_KIDS */
             new GameEventCombi[2]{new(GameEvent.EVENT_PANCHO_DELIVERED_KIDS, true), new(GameEvent.EVENT_PANCHO_CAUGHT, false)}, 
             MomentType.MOMENT_MORNING,CharacterType.CHARACTER_MAIN,GameItem.ITEM_PICKABLE_ROOSTER_PANCHO,ItemInteractionType.INTERACTION_USE,"",
-            new GameAction[4]{GameAction.ACTION_ANIMATION_ROOSTER_DELIVER, GameAction.ACTION_EVENT_PANCHO_DELIVERED_KIDS, GameAction.ACTION_LOSE_PANCHO_ITEM, GameAction.ACTION_MEMENTO_SLUM_PEOPLE_3}), 
+            new GameAction[9]{GameAction.ACTION_ANIMATION_ROOSTER_DELIVER, GameAction.ACTION_EVENT_PANCHO_DELIVERED_KIDS, GameAction.ACTION_LOSE_PANCHO_ITEM, GameAction.ACTION_MEMENTO_SLUM_PEOPLE_3, GameAction.ACTION_SPAWN_ROOSTER_PANCHO, GameAction.ACTION_UNCLICKABLE_ROOSTER, GameAction.ACTION_ANIMATE_SLUM_KIDS_SET_STEADY_LISTEN, GameAction.ACTION_ANIMATE_SLUM_KIDS_STEADY_TO_LISTEN, GameAction.ACTION_DIALOGUE_MAINCHAR_DELIVER_ROOSTER_TO_KIDS}), 
 
             new( /* COND_LAST */
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
@@ -1981,6 +1987,11 @@ namespace Gob3AQ.Brain.ItemsInteraction
             new ( /* ITEM_DOOR_FISHERMEN */
             NameType.NAME_PORCH,GameItemFamily.ITEM_FAMILY_TYPE_DOOR,new(new HashSet<GameSprite>(1){GameSprite.SPRITE_BLANK}),
             GameSprite.SPRITE_BLANK,false,false,false,GameSprite.SPRITE_NONE,GamePickableItem.ITEM_PICK_NONE,DetailType.PREFAB_NONE,false,
+            new ActionConditions[1]{ActionConditions.COND_OK}),
+
+            new ( /* ITEM_HUSTLER */
+            NameType.NAME_HUSTLER,GameItemFamily.ITEM_FAMILY_TYPE_NPC,new(new HashSet<GameSprite>(1){GameSprite.SPRITE_HUSTLER_STEADY}),
+            GameSprite.SPRITE_HUSTLER_STEADY,false,false,false,GameSprite.SPRITE_NONE,GamePickableItem.ITEM_PICK_NONE,DetailType.PREFAB_NONE,false,
             new ActionConditions[1]{ActionConditions.COND_OK}),
 
             new ( /* ITEM_LAST */
@@ -5331,6 +5342,18 @@ namespace Gob3AQ.Brain.ItemsInteraction
             CharacterType.CHARACTER_NONE,Memento.MEMENTO_SLUM_PEOPLE_3,
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
             DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_DIALOGUE_MAINCHAR_DELIVER_ROOSTER_TO_KIDS */
+            true,ActionType.ACTION_TYPE_START_DIALOGUE,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_SLUM_KIDS_DELIVER_ROOSTER,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_UNCLICKABLE_ROOSTER */
+            false,ActionType.ACTION_TYPE_UNCLICKABLE,GameItem.ITEM_PICKABLE_ROOSTER_PANCHO,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",true,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
 
             new( /* ACTION_LAST */
             false,ActionType.ACTION_TYPE_NONE,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,

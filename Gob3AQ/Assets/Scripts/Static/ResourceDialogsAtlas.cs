@@ -441,6 +441,16 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new DialogOption[1]{DialogOption.DIALOG_OPTION_SLUM_KIDS_DELIVER_ROOSTER}
             ),
 
+            new( /* DIALOG_HUSTLER_INTRO */
+            new GameItem[2]{GameItem.ITEM_PLAYER_MAIN, GameItem.ITEM_HUSTLER},
+            new DialogOption[1]{DialogOption.DIALOG_OPTION_HUSTLER_INTRO}
+            ),
+
+            new( /* DIALOG_HUSTLER */
+            new GameItem[2]{GameItem.ITEM_PLAYER_MAIN, GameItem.ITEM_HUSTLER},
+            new DialogOption[2]{DialogOption.DIALOG_OPTION_HUSTLER_OFFER, DialogOption.DIALOG_OPTION_HUSTLER_GOODBYE}
+            ),
+
             new( /* DIALOG_LAST */
             new GameItem[1]{GameItem.ITEM_NONE},
             new DialogOption[1]{DialogOption.DIALOG_OPTION_NONE}
@@ -1173,6 +1183,27 @@ namespace Gob3AQ.ResourceDialogsAtlas
             DialogType.DIALOG_NONE,false,
             new DialogPhrase[2]{DialogPhrase.PHRASE_MAINCHAR_DELIVER_ROOSTER_TO_KIDS_1, DialogPhrase.PHRASE_MAINCHAR_DELIVER_ROOSTER_TO_KIDS_2}
             ),
+            new( /* DIALOG_OPTION_HUSTLER_INTRO */
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)},
+            MomentType.MOMENT_ANY,
+            new GameAction[1]{GameAction.ACTION_NONE},
+            DialogType.DIALOG_HUSTLER,false,
+            new DialogPhrase[2]{DialogPhrase.PHRASE_DIALOG_HUSTLER_INTRO_1, DialogPhrase.PHRASE_DIALOG_HUSTLER_INTRO_2}
+            ),
+            new( /* DIALOG_OPTION_HUSTLER_OFFER */
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)},
+            MomentType.MOMENT_ANY,
+            new GameAction[1]{GameAction.ACTION_NONE},
+            DialogType.DIALOG_HUSTLER,false,
+            new DialogPhrase[4]{DialogPhrase.PHRASE_DIALOG_HUSTLER_SERVICE_OFFER_1, DialogPhrase.PHRASE_DIALOG_HUSTLER_SERVICE_OFFER_2, DialogPhrase.PHRASE_DIALOG_HUSTLER_SERVICE_OFFER_3, DialogPhrase.PHRASE_DIALOG_HUSTLER_SERVICE_OFFER_4}
+            ),
+            new( /* DIALOG_OPTION_HUSTLER_GOODBYE */
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)},
+            MomentType.MOMENT_ANY,
+            new GameAction[1]{GameAction.ACTION_ANIMATE_MAINCHAR_SET_STEADY_NORMAL},
+            DialogType.DIALOG_NONE,false,
+            new DialogPhrase[1]{DialogPhrase.PHRASE_DIALOG_HUSTLER_BYE}
+            ),
             new( /* DIALOG_OPTION_LAST */
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)},
             MomentType.MOMENT_ANY,
@@ -1655,6 +1686,13 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new(0,GameSound.SOUND_OBSERVE_PANCHO_IN_INVENTORY, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_TWO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_OBSERVE_PANCHO_IN_INVENTORY */ 
             new(0,GameSound.SOUND_MAINCHAR_DELIVER_ROOSTER_TO_KIDS_1, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_CYCLE_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_MAINCHAR_DELIVER_ROOSTER_TO_KIDS_1 */ 
             new(1,GameSound.SOUND_MAINCHAR_DELIVER_ROOSTER_TO_KIDS_2, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_MAINCHAR_DELIVER_ROOSTER_TO_KIDS_2 */ 
+            new(1,GameSound.SOUND_DIALOG_HUSTLER_INTRO_1, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_HUSTLER_INTRO_1 */ 
+            new(0,GameSound.SOUND_DIALOG_HUSTLER_INTRO_2, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_HUSTLER_INTRO_2 */ 
+            new(0,GameSound.SOUND_DIALOG_HUSTLER_SERVICE_OFFER_1, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_HUSTLER_SERVICE_OFFER_1 */ 
+            new(1,GameSound.SOUND_DIALOG_HUSTLER_SERVICE_OFFER_2, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_HUSTLER_SERVICE_OFFER_2 */ 
+            new(0,GameSound.SOUND_DIALOG_HUSTLER_SERVICE_OFFER_3, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_HUSTLER_SERVICE_OFFER_3 */ 
+            new(1,GameSound.SOUND_DIALOG_HUSTLER_SERVICE_OFFER_4, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_HUSTLER_SERVICE_OFFER_4 */ 
+            new(0,GameSound.SOUND_DIALOG_MANYO_BYE, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_HUSTLER_BYE */ 
             new(0,GameSound.SOUND_NONE, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_LAST */ 
             /* > ATG 3 END < */
         };

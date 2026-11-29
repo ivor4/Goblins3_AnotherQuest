@@ -35,6 +35,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0a14403df2b8a6b4e94fbe200820a26f
+    m_Address: SPRITE_HUSTLER_TALKING
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 0a9a0906573e7b24e838a5392d8b6f66
     m_Address: SPRITE_MATRIARCH_STEADY_2_ANIM
     m_ReadOnly: 0
@@ -160,6 +165,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 355280c223fcf25408814fecd8e5494d
+    m_Address: SPRITE_HUSTLER_SMOKE_ANIM
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 35a896c3790bf4644a55b09b58b4c199
     m_Address: SOUND_ROOSTER_SCARED
     m_ReadOnly: 0
@@ -167,6 +177,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 389b1a9cd3682e64ba93226e1b1148da
     m_Address: SPRITE_HUSTLER_STEADY_ANIM
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 392ce1e110ef54148b58c1155579e65c
+    m_Address: ANIMATION_HUSTLER_TALKING_EXEC1_2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -255,6 +270,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 72d2bc349fb32dd4b842bb2896e35866
+    m_Address: SOUND_DIALOG_HUSTLER_SERVICE_OFFER_3_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 7604dbd2896514a4a97d339f4c6bb29b
     m_Address: ANIMATION_SLUM_KIDS_STEADY_LISTEN
     m_ReadOnly: 0
@@ -277,6 +297,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 7adacd891e763ac43abc930a52fbd463
     m_Address: ANIMATION_SLUM_FACTORY_CLOTHES
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7d8fe92836729c44eaa1ddef75d2888b
+    m_Address: SOUND_DIALOG_HUSTLER_INTRO_1_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -345,6 +370,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a10681f66d1a51b428557135f6c70a54
+    m_Address: SOUND_DIALOG_HUSTLER_SERVICE_OFFER_1_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a17d8e36f31882f4d88768e720a959c3
     m_Address: SPRITE_ROOSTER_PANCHO_STEADY_ANIM
     m_ReadOnly: 0
@@ -382,6 +412,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ae6d8cf1fe909134a99dd1ae0728ccb4
     m_Address: SPRITE_MATRIARCH_STEADY_TO_LISTEN_ANIM
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aebeffb49678f644d8dea68fdbde3b5b
+    m_Address: SOUND_DIALOG_HUSTLER_SERVICE_OFFER_2_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -435,6 +470,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c417c447696d652489b92b1a107eea4d
+    m_Address: ANIMATION_HUSTLER_TALKING_EXIT
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c572ddcefcf53064e9088a623b539b56
     m_Address: SOUND_MAINCHAR_DELIVER_ROOSTER_TO_KIDS_1_SPANISH
     m_ReadOnly: 0
@@ -447,6 +487,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: cbf5bcd9485edb04d89d353fa3d906d4
     m_Address: SPRITE_SLUM_KIDS_TALK_ANIM
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ccff559b5eefa4343873bb2876fbe789
+    m_Address: SOUND_DIALOG_HUSTLER_SERVICE_OFFER_4_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -482,6 +527,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: d84730ba6690b6c47a58297eadfb06d7
     m_Address: ANIMATION_MATRIARCH_LISTEN_TO_STEADY
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d8dda4c8bc1d230449721683ff088ff9
+    m_Address: ANIMATION_HUSTLER_SMOKING
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -535,8 +585,18 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e779d9b9968efe24ea3cc755b3d0bf2e
+    m_Address: SOUND_DIALOG_HUSTLER_INTRO_2_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e8e55d6aca5f1a14ba6228f80c8107ad
     m_Address: SOUND_MAINCHAR_COMMENT_ROOSTER_GAME_LOST_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec6f47a0b8e924f498866e7508ab5604
+    m_Address: ANIMATION_HUSTLER_TALKING_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

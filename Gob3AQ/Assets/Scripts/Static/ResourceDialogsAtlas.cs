@@ -1221,7 +1221,7 @@ namespace Gob3AQ.ResourceDialogsAtlas
             MomentType.MOMENT_ANY,
             new GameAction[1]{GameAction.ACTION_EVENT_BATTERY_MISSION_STARTED},
             DialogType.DIALOG_HUSTLER,false,
-            new DialogPhrase[9]{DialogPhrase.PHRASE_USE_BROKEN_KEY_1, DialogPhrase.PHRASE_USE_BROKEN_KEY_2, DialogPhrase.PHRASE_USE_BROKEN_KEY_3, DialogPhrase.PHRASE_USE_BROKEN_KEY_4, DialogPhrase.PHRASE_USE_BROKEN_KEY_5, DialogPhrase.PHRASE_USE_BROKEN_KEY_6, DialogPhrase.PHRASE_USE_BROKEN_KEY_7, DialogPhrase.PHRASE_USE_BROKEN_KEY_8, DialogPhrase.PHRASE_USE_BROKEN_KEY_9}
+            new DialogPhrase[9]{DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_1, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_2, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_3, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_4, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_5, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_6, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_7, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_8, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_9}
             ),
             new( /* DIALOG_OPTION_LAST */
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)},
@@ -1715,15 +1715,15 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new(0,GameSound.SOUND_OBSERVE_HUSTLER, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_TWO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_OBSERVE_HUSTLER */ 
             new(0,GameSound.SOUND_USE_SOAP_HUSTLER_1, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_SOAP_HUSTLER_1 */ 
             new(1,GameSound.SOUND_USE_SOAP_HUSTLER_2, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_SOAP_HUSTLER_2 */ 
-            new(0,GameSound.SOUND_USE_BROKEN_KEY_1, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_1 */ 
-            new(1,GameSound.SOUND_USE_BROKEN_KEY_2, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_2 */ 
-            new(0,GameSound.SOUND_USE_BROKEN_KEY_3, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_3 */ 
-            new(1,GameSound.SOUND_USE_BROKEN_KEY_4, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_4 */ 
-            new(1,GameSound.SOUND_USE_BROKEN_KEY_5, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_5 */ 
-            new(0,GameSound.SOUND_USE_BROKEN_KEY_6, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_6 */ 
-            new(1,GameSound.SOUND_USE_BROKEN_KEY_7, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_7 */ 
-            new(0,GameSound.SOUND_USE_BROKEN_KEY_8, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_8 */ 
-            new(1,GameSound.SOUND_USE_BROKEN_KEY_9, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_9 */ 
+            new(0,GameSound.SOUND_USE_BROKEN_KEY_HUSTLER_1, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_HUSTLER_1 */ 
+            new(1,GameSound.SOUND_USE_BROKEN_KEY_HUSTLER_2, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_HUSTLER_2 */ 
+            new(0,GameSound.SOUND_USE_BROKEN_KEY_HUSTLER_3, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_HUSTLER_3 */ 
+            new(1,GameSound.SOUND_USE_BROKEN_KEY_HUSTLER_4, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_HUSTLER_4 */ 
+            new(1,GameSound.SOUND_USE_BROKEN_KEY_HUSTLER_5, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_HUSTLER_5 */ 
+            new(0,GameSound.SOUND_USE_BROKEN_KEY_HUSTLER_6, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_HUSTLER_6 */ 
+            new(1,GameSound.SOUND_USE_BROKEN_KEY_HUSTLER_7, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_HUSTLER_7 */ 
+            new(0,GameSound.SOUND_USE_BROKEN_KEY_HUSTLER_8, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_HUSTLER_8 */ 
+            new(1,GameSound.SOUND_USE_BROKEN_KEY_HUSTLER_9, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_HUSTLER_9 */ 
             new(0,GameSound.SOUND_NONE, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_LAST */ 
             /* > ATG 3 END < */
         };

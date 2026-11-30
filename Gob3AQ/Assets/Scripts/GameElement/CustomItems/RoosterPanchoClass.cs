@@ -6,7 +6,6 @@ using Gob3AQ.VARMAP.Types;
 using System;
 using System.Collections.Generic;
 using System.Runtime.InteropServices;
-using UnityEditor.Animations;
 using UnityEngine;
 
 namespace Gob3AQ.GameElement.Extension.RoosterPancho

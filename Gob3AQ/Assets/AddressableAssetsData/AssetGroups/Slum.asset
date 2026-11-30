@@ -55,6 +55,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1255ee7c596a4fe4d98549ead644aa7d
+    m_Address: SOUND_USE_BROKEN_KEY_5_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 12caa3f23f4c0d8469625ea8aec7a771
     m_Address: SOUND_MATRIARCH_WHATSCOOKING_1_SPANISH
     m_ReadOnly: 0
@@ -65,8 +70,18 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1394e409d7aa409439e584fb3ee3e328
+    m_Address: SOUND_USE_SOAP_HUSTLER_1_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1495cb1dfdb658d4982acc623e8e9477
     m_Address: SOUND_OBSERVE_PANCHO_IN_INVENTORY_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1521238cb4829b94ca9a211a175ac23b
+    m_Address: SOUND_OBSERVE_HUSTLER_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -270,6 +285,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 70ecedce3a5b46641a6fbcb95545d0ab
+    m_Address: SOUND_USE_SOAP_HUSTLER_2_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 72d2bc349fb32dd4b842bb2896e35866
     m_Address: SOUND_DIALOG_HUSTLER_SERVICE_OFFER_3_SPANISH
     m_ReadOnly: 0
@@ -277,6 +297,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 7604dbd2896514a4a97d339f4c6bb29b
     m_Address: ANIMATION_SLUM_KIDS_STEADY_LISTEN
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 771e3cd1fff051140945bea16225a51c
+    m_Address: SOUND_USE_BROKEN_KEY_9_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -375,6 +400,16 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a14129f23ddd52b4786433f9d9b47170
+    m_Address: SOUND_USE_BROKEN_KEY_6_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a144adbb10a0e56419a2293a4c66daf5
+    m_Address: SOUND_USE_BROKEN_KEY_4_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a17d8e36f31882f4d88768e720a959c3
     m_Address: SPRITE_ROOSTER_PANCHO_STEADY_ANIM
     m_ReadOnly: 0
@@ -387,6 +422,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a2701e2d3f53d4449ab4b631fadb2c4c
     m_Address: ANIMATION_HUSTLER_STEADY
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a2ac4eb6901712c41ab7a6fb7361cb22
+    m_Address: SOUND_USE_BROKEN_KEY_8_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -407,6 +447,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a7f37648ac7d2ed4fa0cb760a304263b
     m_Address: ANIMATION_ROOSTER_PANCHO_FLYING_LEFT_EXEC1_2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aa64d21255f1abb4189210ae906c4e28
+    m_Address: SOUND_USE_BROKEN_KEY_3_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -465,6 +510,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c031306202c008f4292c6cef04f9e793
+    m_Address: SOUND_USE_BROKEN_KEY_1_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c0f1a661979cf2a49a2e1436b7d1bb33
     m_Address: SPRITE_MATRIARCH_STEADY
     m_ReadOnly: 0
@@ -502,6 +552,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: cf4fe79960337304e8a4cd3a00bb88c0
     m_Address: SOUND_SLUM_KIDS_INTRO_2_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d11365c9767eaad44a1e1916b71e8feb
+    m_Address: SOUND_USE_BROKEN_KEY_7_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -617,6 +672,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: f7637dd5431ca6a46be6ee843adb988b
     m_Address: SCENE_SLUM_FACTORY
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb3cf7d5715f4c1449cc8a7c62addf45
+    m_Address: SOUND_USE_BROKEN_KEY_2_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

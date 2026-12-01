@@ -1219,7 +1219,7 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new( /* DIALOG_OPTION_HUSTLER_BROKEN_KEY */
             new GameEventCombi[1]{new(GameEvent.EVENT_BATTERY_MISSION_STARTED, false)},
             MomentType.MOMENT_ANY,
-            new GameAction[1]{GameAction.ACTION_EVENT_BATTERY_MISSION_STARTED},
+            new GameAction[2]{GameAction.ACTION_EVENT_BATTERY_MISSION_STARTED, GameAction.ACTION_MEMENTO_SLUM_PEOPLE_4},
             DialogType.DIALOG_HUSTLER,false,
             new DialogPhrase[9]{DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_1, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_2, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_3, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_4, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_5, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_6, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_7, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_8, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_9}
             ),
@@ -1724,6 +1724,7 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new(1,GameSound.SOUND_USE_BROKEN_KEY_HUSTLER_7, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_HUSTLER_7 */ 
             new(0,GameSound.SOUND_USE_BROKEN_KEY_HUSTLER_8, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_HUSTLER_8 */ 
             new(1,GameSound.SOUND_USE_BROKEN_KEY_HUSTLER_9, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_HUSTLER_9 */ 
+            new(0,GameSound.SOUND_NONE, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_MEMENTO_SLUM_PEOPLE_4 */ 
             new(0,GameSound.SOUND_NONE, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_LAST */ 
             /* > ATG 3 END < */
         };

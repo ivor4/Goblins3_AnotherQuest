@@ -2126,7 +2126,7 @@ namespace Gob3AQ.Brain.ItemsInteraction
             /* MEMENTO_PARENT_SLUM_PEOPLE */
             new(
             NameType.NAME_MEMENTO_SLUM_PEOPLE,GameSprite.SPRITE_MEMENTO_SLUM_PEOPLE,GameItem.ITEM_IDEA_SLUM_PEOPLE,CharacterType.CHARACTER_MAIN,
-            new Memento[3]{Memento.MEMENTO_SLUM_PEOPLE_1, Memento.MEMENTO_SLUM_PEOPLE_2, Memento.MEMENTO_SLUM_PEOPLE_3}
+            new Memento[4]{Memento.MEMENTO_SLUM_PEOPLE_1, Memento.MEMENTO_SLUM_PEOPLE_2, Memento.MEMENTO_SLUM_PEOPLE_3, Memento.MEMENTO_SLUM_PEOPLE_4}
             ),
 
             /* MEMENTO_PARENT_POOR_MAN_WC */
@@ -2179,6 +2179,8 @@ namespace Gob3AQ.Brain.ItemsInteraction
             new(MementoParent.MEMENTO_PARENT_SLUM_PEOPLE,DialogPhrase.PHRASE_MEMENTO_SLUM_PEOPLE_2,false),
             /* MEMENTO_SLUM_PEOPLE_3 */
             new(MementoParent.MEMENTO_PARENT_SLUM_PEOPLE,DialogPhrase.PHRASE_MEMENTO_SLUM_PEOPLE_3,false),
+            /* MEMENTO_SLUM_PEOPLE_4 */
+            new(MementoParent.MEMENTO_PARENT_SLUM_PEOPLE,DialogPhrase.PHRASE_MEMENTO_SLUM_PEOPLE_4,false),
             /* MEMENTO_POOR_MAN_WC_1 */
             new(MementoParent.MEMENTO_PARENT_POOR_MAN_WC,DialogPhrase.PHRASE_MEMENTO_POOR_MAN_WC_1,false),
             /* MEMENTO_POOR_MAN_WC_2 */
@@ -5404,6 +5406,12 @@ namespace Gob3AQ.Brain.ItemsInteraction
             CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
             DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_HUSTLER,DialogOption.DIALOG_OPTION_HUSTLER_BROKEN_KEY,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_MEMENTO_SLUM_PEOPLE_4 */
+            false,ActionType.ACTION_TYPE_MEMENTO,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_SLUM_PEOPLE_4,
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
 
             new( /* ACTION_LAST */
             false,ActionType.ACTION_TYPE_NONE,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,

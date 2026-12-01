@@ -200,7 +200,7 @@ namespace Gob3AQ.GameElement.PlayableChar
         private void Execute_Play()
         {
             UpdateSortingOrder();
-            SetBlur(Mathf.Clamp(1.0f - actualWaypointSizeFactor, 0.0f, 1.0f));
+            //SetBlur(Mathf.Clamp(1.0f - actualWaypointSizeFactor, 0.0f, 1.0f));
             SetAvailable((physicalstate == GameElementPhysicalState.PHYSICAL_STATE_STANDING) || (physicalstate == GameElementPhysicalState.PHYSICAL_STATE_WALKING));
         }
         #endregion

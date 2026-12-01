@@ -59,7 +59,7 @@ namespace Gob3AQ.GameMenu.UICanvas
 
     public class UICanvasClass : MonoBehaviour
     {
-        private const string SEPARATOR = "\n\n_____________________________\n\n";
+        private const string SEPARATOR = "\n\n____________________________\n\n";
         private static readonly Color CLEAR_WHITE = new Color(1f, 1f, 1f, 0f);
 
         private GameObject UICanvas_loadingObj;

@@ -94,16 +94,16 @@ namespace Gob3AQ.GameMenu.UICanvas
 
         private GameObject cursor;
         private GameObject cursor_subobj;
-        private GameObject cursor_textobj;
-        private RectTransform cursor_text_rect;
-        private float cursor_text_rect_initialX;
+        private GameObject cursor_textobj_right;
+        private GameObject cursor_textobj_left;
         private GameObject cursor_userInteractionSel;
         private UIUserInteractionSelClass cursor_userInteraction_cls;
         private RectTransform cursor_rect;
 
         private Image cursor_spr;
         private Image cursor_subobj_spr;
-        private TMP_Text cursor_textobj_text;
+        private TMP_Text cursor_textobj_right_text;
+        private TMP_Text cursor_textobj_left_text;
 
         private GameObject UICanvas_uppertoolbarObj;
         private Button tool_saveButton;
@@ -181,10 +181,10 @@ namespace Gob3AQ.GameMenu.UICanvas
             cursor_rect = cursor.GetComponent<RectTransform>();
             cursor_subobj = cursor.transform.Find("CursorObject").gameObject;
             cursor_subobj_spr = cursor_subobj.GetComponent<Image>();
-            cursor_textobj = cursor.transform.Find("CursorText").gameObject;
-            cursor_text_rect = cursor_textobj.GetComponent<RectTransform>();
-            cursor_text_rect_initialX = cursor_text_rect.localPosition.x;
-            cursor_textobj_text = cursor_textobj.transform.Find("Text").gameObject.GetComponent<TMP_Text>();
+            cursor_textobj_right = cursor.transform.Find("CursorTextRight").gameObject;
+            cursor_textobj_right_text = cursor_textobj_right.transform.Find("Text").gameObject.GetComponent<TMP_Text>();
+            cursor_textobj_left = cursor.transform.Find("CursorTextLeft").gameObject;
+            cursor_textobj_left_text = cursor_textobj_left.transform.Find("Text").gameObject.GetComponent<TMP_Text>();
             cursor_userInteractionSel = cursor.transform.Find("UserInteractionSel").gameObject;
             cursor_userInteraction_cls = cursor_userInteractionSel.GetComponent<UIUserInteractionSelClass>();
 
@@ -453,23 +453,24 @@ namespace Gob3AQ.GameMenu.UICanvas
 
             if (!active)
             {
-                cursor_textobj.SetActive(false);
+                cursor_textobj_right.SetActive(false);
+                cursor_textobj_right_text.text = string.Empty;
+                cursor_textobj_left.SetActive(false);
+                cursor_textobj_left_text.text = string.Empty;
             }
             else
             {
-                cursor_textobj_text.text = labelName;
-                cursor_textobj.SetActive(true);
-            }
-
-            LayoutRebuilder.ForceRebuildLayoutImmediate(cursor_text_rect);
-
-            if((mouseProps.posPixels.x + cursor_text_rect.sizeDelta.x + 100) > Screen.width)
-            {
-                cursor_text_rect.localPosition = new Vector2(-cursor_text_rect_initialX*2f, cursor_text_rect.localPosition.y);
-            }
-            else
-            {
-                cursor_text_rect.localPosition = new Vector2(cursor_text_rect_initialX, cursor_text_rect.localPosition.y);
+                if (mouseProps.posPixels.x >= (Screen.safeArea.width * 0.75f))
+                {
+                    cursor_textobj_left.SetActive(true);
+                    cursor_textobj_left_text.text = labelName;
+                }
+                else
+                {
+                    cursor_textobj_right.SetActive(true);
+                    cursor_textobj_right_text.text = labelName;
+                }
+               
             }
         }
 

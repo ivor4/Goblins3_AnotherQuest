@@ -260,6 +260,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b3c80381646bac44a15cd3d6a00ea34
+    m_Address: FOREGROUND_FACTORY_BEHIND_CAR
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 4cff7d3321ce1494687c84baca6af51a
     m_Address: SPRITE_ATLAS_MATRIARCH
     m_ReadOnly: 0

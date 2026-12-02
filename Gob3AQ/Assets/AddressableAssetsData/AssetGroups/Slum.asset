@@ -45,6 +45,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0cb8a666ffbd2aa4baa443cff28597da
+    m_Address: FOREGROUND_FACTORY_BEHIND_POLE_1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 103de3fb1bb05d7499e44f6c9120b67d
     m_Address: SPRITE_ROOSTER_PANCHO_CACKLE_ANIM
     m_ReadOnly: 0
@@ -112,6 +117,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1dc3608ba382313498998af881911904
     m_Address: ANIMATION_ROOSTER_PANCHO_TURNING_RIGHT
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2271ba3ce7101994683248961927cd37
+    m_Address: SPRITE_ATLAS_SLUM_FACTORY_BEHIND_1
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -205,6 +215,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3954aa30bd560c540b3dffa4dfb649b2
+    m_Address: FOREGROUND_FACTORY_BEHIND_POLE_3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3cc113aa39e6a3549ae92b109c5b94a3
     m_Address: TIMELINE_FISHERMEN_ROOSTER_GRAB
     m_ReadOnly: 0
@@ -255,6 +270,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5a6fc851674c0f54dbfe0d7a00a0eb75
+    m_Address: SCENE_SLUM_FACTORY_BEHIND
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 5b87713a38e725c47b596ccad1d2dad5
     m_Address: ANIMATION_ROOSTER_PANCHO_FLYING_EXEC1_2
     m_ReadOnly: 0
@@ -282,6 +302,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 67710876437cf7e4b8cb529a7be3a4d2
     m_Address: ANIMATION_MATRIARCH_LISTEN_EXEC1_2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d953bb629111bb4b834b860e1cb3ff7
+    m_Address: BACKGROUND_SLUM_FACTORY_BEHIND_DAY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -485,6 +510,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4070adcfb28cc846af2a7fe1386a7be
+    m_Address: FOREGROUND_FACTORY_BEHIND_POLE_2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b65d9f96e9a429e4daa7ee35ede9caa7
     m_Address: SPRITE_ATLAS_SLUM_FACTORY_2
     m_ReadOnly: 0
@@ -562,6 +592,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: d153a90d59a0f7e42946954539ebe8dd
     m_Address: BACKGROUND_SLUM_NEIGH_DAY
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d5019454adccc1146ab778717b6a0e65
+    m_Address: FOREGROUND_FACTORY_BEHIND_POLE_4
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

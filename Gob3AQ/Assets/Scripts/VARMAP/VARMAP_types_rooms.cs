@@ -37,6 +37,7 @@ namespace Gob3AQ.VARMAP.Types
         SLUM_FACTORY, 
         SLUM_NEIGH, 
         FISHERMEN_BHOOD, 
+        SLUM_FACTORY_BEHIND, 
         ROOM_LAST, 
         
 ROOMS_TOTAL 

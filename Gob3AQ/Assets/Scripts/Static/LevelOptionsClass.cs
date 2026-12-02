@@ -81,6 +81,7 @@ namespace Gob3AQ.Brain.LevelOptions
             "SCENE_SLUM_FACTORY",
             "SCENE_SLUM_NEIGH",
             "SCENE_FISHERMEN_BHOOD",
+            "SCENE_SLUM_FACTORY_BEHIND",
             ""
         };
 
@@ -121,7 +122,8 @@ namespace Gob3AQ.Brain.LevelOptions
             {Room.CITY1_STREET_1, GameFixedConfig.GAME_RECOMMENDED_ZOOM_EXTRA_Y_SIZE * 1.5f },
             {Room.CITY1_STREET_2, GameFixedConfig.GAME_RECOMMENDED_ZOOM_EXTRA_Y_SIZE * 1.5f },
             {Room.MANYO_1, GameFixedConfig.GAME_RECOMMENDED_THIGHT_EXTRA_Y_SIZE },
-            {Room.FISHERMEN_BHOOD, GameFixedConfig.GAME_RECOMMENDED_THIGHT_EXTRA_Y_SIZE }
+            {Room.FISHERMEN_BHOOD, GameFixedConfig.GAME_RECOMMENDED_THIGHT_EXTRA_Y_SIZE },
+            {Room.SLUM_FACTORY_BEHIND, GameFixedConfig.GAME_RECOMMENDED_ZOOM_EXTRA_Y_SIZE * 1.5f },
         };
 
         private static readonly IReadOnlyDictionary<Room, Tuple<GameEventCombi[],GameSound>> _ROOM_MUSIC_CONDITIONS = new Dictionary<Room, Tuple<GameEventCombi[], GameSound>>()
@@ -156,9 +158,10 @@ namespace Gob3AQ.Brain.LevelOptions
             {Room.CITY1_STREET_1, new InitialWalkInfo[]{new("alleyExit", "alleyExitWalk"), new("mapEntry", "mapEntryWalk")} },
             {Room.CITY1_STREET_2, new InitialWalkInfo[]{new("mapEntry", "mapEntryWalk")} },
             {Room.HIVE1_BACKALLEY, new InitialWalkInfo[]{new("alleyEntry", "alleyEntryWalk")} },
-            {Room.SLUM_FACTORY, new InitialWalkInfo[]{new("mapEntry", "mapEntryWalk"), new("neighExit", "mapEntryWalk"), new("fishermenExit", "mapEntryWalk") } },
+            {Room.SLUM_FACTORY, new InitialWalkInfo[]{new("mapEntry", "mapEntryWalk"), new("neighExit", "mapEntryWalk"), new("fishermenExit", "mapEntryWalk") , new("factoryExit", "mapEntryWalk") } },
             {Room.SLUM_NEIGH, new InitialWalkInfo[]{new("mapEntry", "mapEntryWalk")} },
-            {Room.FISHERMEN_BHOOD, new InitialWalkInfo[]{new("mapEntry", "mapEntryWalk")} }
+            {Room.FISHERMEN_BHOOD, new InitialWalkInfo[]{new("mapEntry", "mapEntryWalk")} },
+            {Room.SLUM_FACTORY_BEHIND, new InitialWalkInfo[]{new("mapEntry", "mapEntryWalk")} }
         };
 
         private static readonly IReadOnlyDictionary<int, Tuple<string, NameType>> _CHAPTER_TO_TITLE = new Dictionary<int, Tuple<string, NameType>>()

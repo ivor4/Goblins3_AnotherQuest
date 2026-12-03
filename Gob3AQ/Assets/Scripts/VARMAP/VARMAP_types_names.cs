@@ -103,6 +103,7 @@ namespace Gob3AQ.VARMAP.Types
         NAME_ROOSTER_PANCHO, 
         NAME_PORCH, 
         NAME_HUSTLER, 
+        NAME_BAD_DOG, 
         NAME_NPC_LAST, 
         
 NAME_TOTAL

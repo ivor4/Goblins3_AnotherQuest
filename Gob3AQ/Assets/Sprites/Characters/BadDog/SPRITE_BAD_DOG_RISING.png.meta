@@ -1,0 +1,379 @@
+fileFormatVersion: 2
+guid: ba6e38f92d882104e8ec1ddce6c21021
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1426569432608469174
+    second: SPRITE_BAD_DOG_RISING_0
+  - first:
+      213: -440483443650318107
+    second: SPRITE_BAD_DOG_RISING_1
+  - first:
+      213: -6921420160999274712
+    second: SPRITE_BAD_DOG_RISING_2
+  - first:
+      213: -4506850753584095613
+    second: SPRITE_BAD_DOG_RISING_3
+  - first:
+      213: 4385578961131627593
+    second: SPRITE_BAD_DOG_RISING_4
+  - first:
+      213: -1034597250532881407
+    second: SPRITE_BAD_DOG_RISING_5
+  - first:
+      213: 172252848709635371
+    second: SPRITE_BAD_DOG_RISING_6
+  - first:
+      213: 2185272996780934566
+    second: SPRITE_BAD_DOG_RISING_7
+  - first:
+      213: 2142244432674842180
+    second: SPRITE_BAD_DOG_RISING_8
+  - first:
+      213: 8792420596721822021
+    second: SPRITE_BAD_DOG_RISING_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SPRITE_BAD_DOG_RISING_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1740
+        width: 640
+        height: 580
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11034483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0fe0637513cc310800000000000000
+      internalID: 1426569432608469174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_BAD_DOG_RISING_1
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1740
+        width: 640
+        height: 580
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11034483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e038cb44a613e9f0800000000000000
+      internalID: -440483443650318107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_BAD_DOG_RISING_2
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1740
+        width: 640
+        height: 580
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11034483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827496ae80d22ff90800000000000000
+      internalID: -6921420160999274712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_BAD_DOG_RISING_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1160
+        width: 640
+        height: 580
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11034483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e1be03e137471c0800000000000000
+      internalID: -4506850753584095613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_BAD_DOG_RISING_4
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1160
+        width: 640
+        height: 580
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11034483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9446da054d4bcdc30800000000000000
+      internalID: 4385578961131627593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_BAD_DOG_RISING_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1160
+        width: 640
+        height: 580
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11034483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c446c384f54a1f0800000000000000
+      internalID: -1034597250532881407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_BAD_DOG_RISING_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 640
+        height: 580
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11034483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d03e2ad07f36200800000000000000
+      internalID: 172252848709635371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_BAD_DOG_RISING_7
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 580
+        width: 640
+        height: 580
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11034483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a581666636a35e10800000000000000
+      internalID: 2185272996780934566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_BAD_DOG_RISING_8
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 580
+        width: 640
+        height: 580
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11034483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44664af16f7cabd10800000000000000
+      internalID: 2142244432674842180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_BAD_DOG_RISING_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 640
+        height: 580
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11034483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549ae6fc2f3f40a70800000000000000
+      internalID: 8792420596721822021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e7140710d1131a9448797b903f1648af
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":4.0},"gridSpriteSize":{"x":640.0,"y":580.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.11034482717514038},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":1,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      SPRITE_BAD_DOG_RISING_0: 1426569432608469174
+      SPRITE_BAD_DOG_RISING_1: -440483443650318107
+      SPRITE_BAD_DOG_RISING_2: -6921420160999274712
+      SPRITE_BAD_DOG_RISING_3: -4506850753584095613
+      SPRITE_BAD_DOG_RISING_4: 4385578961131627593
+      SPRITE_BAD_DOG_RISING_5: -1034597250532881407
+      SPRITE_BAD_DOG_RISING_6: 172252848709635371
+      SPRITE_BAD_DOG_RISING_7: 2185272996780934566
+      SPRITE_BAD_DOG_RISING_8: 2142244432674842180
+      SPRITE_BAD_DOG_RISING_9: 8792420596721822021
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

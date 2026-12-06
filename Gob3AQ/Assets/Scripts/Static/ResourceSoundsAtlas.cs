@@ -480,6 +480,7 @@ namespace Gob3AQ.ResourceSoundsAtlas
             new(SoundEffect.EFFECT_NONE,"SOUND_USE_BROKEN_KEY_HUSTLER_2_SPANISH"), /* SOUND_USE_BROKEN_KEY_HUSTLER_2 */ 
             new(SoundEffect.EFFECT_NONE,"SOUND_USE_BROKEN_KEY_HUSTLER_1_SPANISH"), /* SOUND_USE_BROKEN_KEY_HUSTLER_1 */ 
             new(SoundEffect.EFFECT_NONE,"SOUND_OBSERVE_BAD_DOG_SPANISH"), /* SOUND_OBSERVE_BAD_DOG */ 
+            new(SoundEffect.EFFECT_NONE,"SOUND_BAD_DOG_BARKING"), /* SOUND_BAD_DOG_BARKING */ 
             new(SoundEffect.EFFECT_NONE,""), /* SOUND_LAST */ 
             /* > ATG 1 END < */
         };

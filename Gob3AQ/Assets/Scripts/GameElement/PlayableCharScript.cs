@@ -119,9 +119,9 @@ namespace Gob3AQ.GameElement.PlayableChar
 
         #region "Private Methods "
 
-        protected override void ReachedWaypointFunction(int wp_index)
+        protected override void ReachedWaypointFunction(int wp_index, bool isFinal)
         {
-            VARMAP_PlayerMaster.PLAYER_WAYPOINT_UPDATE(charType, wp_index);
+            VARMAP_PlayerMaster.PLAYER_WAYPOINT_UPDATE(charType, wp_index, isFinal);
             exposedWaypoint = wp_index;
         }
 
@@ -164,7 +164,7 @@ namespace Gob3AQ.GameElement.PlayableChar
                 }
                 else
                 {
-                    VARMAP_PlayerMaster.PLAYER_WAYPOINT_UPDATE(charType, wpStartIndex);
+                    VARMAP_PlayerMaster.PLAYER_WAYPOINT_UPDATE(charType, wpStartIndex, false);
                 }
             }
             else
@@ -181,7 +181,7 @@ namespace Gob3AQ.GameElement.PlayableChar
             PresetProgrammedPathStruct(actualWaypoint);
             SetSize(waypoints_infos[actualWaypoint].CharacterSizeFactor);
 
-            VARMAP_PlayerMaster.PLAYER_WAYPOINT_UPDATE(charType, actualWaypoint);
+            VARMAP_PlayerMaster.PLAYER_WAYPOINT_UPDATE(charType, actualWaypoint, false);
 
             mySpriteRenderer.flipX = waypoints_infos[actualWaypoint].FlipXForAction;
 

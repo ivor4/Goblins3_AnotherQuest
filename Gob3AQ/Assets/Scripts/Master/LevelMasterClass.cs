@@ -201,7 +201,7 @@ namespace Gob3AQ.LevelMaster
 
         
 
-        public static void PlayerWaypointUpdateService(CharacterType character, int waypointIndex)
+        public static void PlayerWaypointUpdateService(CharacterType character, int waypointIndex, bool isFinal)
         {
             if (!_singleton) return;
             if (_singleton.crossingDoor) return;
@@ -209,6 +209,14 @@ namespace Gob3AQ.LevelMaster
             WaypointIdTupleStruct wpTuple = new WaypointIdTupleStruct(WaypointIDTupleType.WAYPOINT_ID_TUPLE_INDEX, string.Empty, waypointIndex);
 
             VARMAP_LevelMaster.SET_ELEM_PLAYER_ACTUAL_WAYPOINT((int)character, in wpTuple);
+
+            /* Actions when reaching a waypoint which is not final and don't stop character */
+            WaypointInfo wpinfo = _singleton._WP_Info_List[waypointIndex];
+
+            if(!(wpinfo.StopCharacterOnAction || isFinal))
+            {
+                VARMAP_LevelMaster.TRY_UNCHAIN_CONDITION(wpinfo.ActionOnStepConditions, false, out _, out _, out _);
+            }
         }
 
         public static void ItemReachedWaypointService(GameItem item)
@@ -793,11 +801,12 @@ namespace Gob3AQ.LevelMaster
             /* Now interact if buffered */
             if (charPendingAction.pending)
             {
-                ReadOnlySpan<UnchainConditions> actionWhenCross = _WP_Info_List[_Player_List[(int)character].Waypoint].ActionOnStepConditions;
+                WaypointInfo wpinfo = _WP_Info_List[_Player_List[(int)character].Waypoint];
+                ReadOnlySpan<UnchainConditions> actionWhenCross = wpinfo.ActionOnStepConditions;
 
                 VARMAP_LevelMaster.TRY_UNCHAIN_CONDITION(actionWhenCross, false, out _, out bool somePerformed, out _);
 
-                if (!somePerformed && (usage.type != ItemInteractionType.INTERACTION_MOVE))
+                if ((!(somePerformed && wpinfo.StopCharacterOnAction)) && (usage.type != ItemInteractionType.INTERACTION_MOVE))
                 {
                     /* Check if it is available and is still in original position */
                     bool validTransaction = IsItemAvailable(usage.itemDest);
@@ -838,7 +847,7 @@ namespace Gob3AQ.LevelMaster
                 VARMAP_LevelMaster.TRY_UNCHAIN_CONDITION(wpInfo.ActionOnStepConditions, true, out _, out bool somePerformed, out _);
 
                 /* Make possible to scape backwards from an action triggered waypoint */
-                if (somePerformed && (iteratedWaypoint != waypointSrc)) break;
+                if (somePerformed && wpInfo.StopCharacterOnAction && (iteratedWaypoint != waypointSrc)) break;
                 
                 /* Point to next Waypoint */
                 iteratedWaypoint = _WP_Info_List[iteratedWaypoint].Solution.TravelTo[waypointDst];

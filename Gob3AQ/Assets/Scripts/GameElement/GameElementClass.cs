@@ -629,7 +629,7 @@ namespace Gob3AQ.GameElement
             if (crossed_distance >= actualProgrammedPath.wp_distance)
             {
                 /* Store WP Index */
-                ReachedWaypointFunction(actualProgrammedPath.target_index);
+                ReachedWaypointFunction(actualProgrammedPath.target_index, actualProgrammedPath.target_index == actualProgrammedPath.final_index);
 
                 /* If last segment or action triggered or next waypoint or really unreachable */
                 if (actualProgrammedPath.target_index == actualProgrammedPath.final_index)
@@ -663,7 +663,7 @@ namespace Gob3AQ.GameElement
             }
         }
 
-        protected virtual void ReachedWaypointFunction(int wp_index)
+        protected virtual void ReachedWaypointFunction(int wp_index, bool isFinal)
         {
             /* Fill in children */
         }

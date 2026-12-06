@@ -46,6 +46,7 @@ namespace Gob3AQ.Waypoint.Network
         public readonly WaypointReachability Reachability;
         public readonly WaypointSolution Solution;
         public readonly float CharacterSizeFactor;
+        public readonly bool StopCharacterOnAction;
         private readonly UnchainConditions[] crossingConditions;
         private readonly UnchainConditions[] actionOnStepConditions;
         public readonly bool FlipXForAction;
@@ -65,12 +66,13 @@ namespace Gob3AQ.Waypoint.Network
         }
 
         public WaypointInfo(Vector3 position, WaypointReachability reachability, WaypointSolution solution,
-            float characterSizeFactor, UnchainConditions[] crossingConditions, UnchainConditions[] actionOnStepConditions, bool flipXForAction, string tag)
+            float characterSizeFactor, bool stopOnAction, UnchainConditions[] crossingConditions, UnchainConditions[] actionOnStepConditions, bool flipXForAction, string tag)
         {
             Position = position;
             Reachability = reachability;
             Solution = solution;
             CharacterSizeFactor = characterSizeFactor;
+            StopCharacterOnAction = stopOnAction;
             this.crossingConditions = crossingConditions;
             this.actionOnStepConditions = actionOnStepConditions;
             FlipXForAction = flipXForAction;

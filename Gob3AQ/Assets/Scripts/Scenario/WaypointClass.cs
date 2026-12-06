@@ -32,6 +32,9 @@ namespace Gob3AQ.Waypoint
 
         [SerializeField]
         private UnchainConditions[] actionOnStepConditions;
+        
+        [SerializeField]
+        private bool stopCharacterOnAction;
 
         [SerializeField]
         private bool flipXForAction;
@@ -52,7 +55,7 @@ namespace Gob3AQ.Waypoint
 
         public WaypointInfo GetWaypointInfo(WaypointSolution solution)
         {
-            return new WaypointInfo(transform.position, reachability, solution, characterSizeFactor, crossingConditions, actionOnStepConditions, flipXForAction, wpTag);
+            return new WaypointInfo(transform.position, reachability, solution, characterSizeFactor, stopCharacterOnAction, crossingConditions, actionOnStepConditions, flipXForAction, wpTag);
         }
 
 

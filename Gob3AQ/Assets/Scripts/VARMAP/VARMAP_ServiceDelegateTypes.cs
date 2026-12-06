@@ -45,7 +45,7 @@ namespace Gob3AQ.VARMAP.Types.Delegates
     public delegate void DOOR_REGISTER_DELEGATE(GameItem doorItem, bool add, in DoorInfo doorInfo);
     public delegate void DIRECTOR_REGISTER_DELEGATE(GameAnimation animation, AnimationDirectorClass director, bool add);
     public delegate void OBTAIN_SCENARIO_ITEMS_DELEGATE(out IReadOnlyDictionary<GameItem, GameElementClass> dict);
-    public delegate void PLAYER_WAYPOINT_UPDATE_DELEGATE(CharacterType character, int wpIndex);
+    public delegate void PLAYER_WAYPOINT_UPDATE_DELEGATE(CharacterType character, int wpIndex, bool isFinal);
     public delegate void GET_WP_LIST_DELEGATE(out IReadOnlyList<WaypointInfo> infos);
     public delegate void GET_PLAYER_LIST_DELEGATE(out ReadOnlySpan<PlayableCharScript> list);
     public delegate void GET_NEAREST_WP_DELEGATE(Vector2 position, float maxRadius, out int candidate_index, out Vector2 candidate_pos);

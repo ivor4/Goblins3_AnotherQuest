@@ -50,6 +50,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0de878657bda3634394351259ac0045e
+    m_Address: ANIMATION_BAD_DOG_ARISE_STEADY
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 103de3fb1bb05d7499e44f6c9120b67d
     m_Address: SPRITE_ROOSTER_PANCHO_CACKLE_ANIM
     m_ReadOnly: 0
@@ -120,6 +125,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1d6c371c67980754bbf4d2cfea5d3d36
+    m_Address: SPRITE_BAD_DOG_ARISE_STEADY_ANIM
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1dc3608ba382313498998af881911904
     m_Address: ANIMATION_ROOSTER_PANCHO_TURNING_RIGHT
     m_ReadOnly: 0
@@ -167,6 +177,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 2cdbb0cce24a24947bc9822264d310a3
     m_Address: SOUND_SLUM_KIDS_LOOKING_FOR_1_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f1e4813688341842ad55c6280314361
+    m_Address: ANIMATION_BAD_DOG_BARKING
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -242,6 +257,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 44f1fe073c610244a9f18be5765eed95
     m_Address: ANIMATION_SLUM_NEIGH_POT
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 45a3ae9b52efb16408340a651dd4257b
+    m_Address: SOUND_BAD_DOG_BARKING
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -427,6 +447,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 98b3be25bf0b34b48b5feee760e6be94
     m_Address: ANIMATION_SLUM_FACTORY_PUDDLE
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9a6aa6aceeb0e004dba325e911f9ee17
+    m_Address: SPRITE_BAD_DOG_BARKING
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

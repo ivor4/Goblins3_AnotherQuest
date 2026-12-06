@@ -360,6 +360,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 738a399fe0ee1bd438b4458bdb345415
+    m_Address: SOUND_MAINCHAR_EVADE_BAD_DOG_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 7604dbd2896514a4a97d339f4c6bb29b
     m_Address: ANIMATION_SLUM_KIDS_STEADY_LISTEN
     m_ReadOnly: 0

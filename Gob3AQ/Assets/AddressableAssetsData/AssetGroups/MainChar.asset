@@ -125,6 +125,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d27df4d778ab944aaddee874bd3550b
+    m_Address: SPRITE_MAINCHAR_EVADE
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3e435fa0fdeacc944b3447eeef255ab9
     m_Address: ANIMATION_MAINCHAR_DRINKING_BEER
     m_ReadOnly: 0
@@ -622,6 +627,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ebba780be4b36db428f35faa8c125a22
     m_Address: SOUND_MAINCHAR_NONSENSE_TALK_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ee2c072d31739814498d08613b9d1c34
+    m_Address: ANIMATION_MAINCHAR_EVADE
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

@@ -104,6 +104,7 @@ namespace Gob3AQ.VARMAP.Types
         NAME_PORCH, 
         NAME_HUSTLER, 
         NAME_BAD_DOG, 
+        NAME_DOG_BOWL, 
         NAME_NPC_LAST, 
         
 NAME_TOTAL

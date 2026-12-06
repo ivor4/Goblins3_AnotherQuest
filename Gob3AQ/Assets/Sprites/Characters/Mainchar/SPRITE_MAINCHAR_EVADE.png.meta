@@ -1,0 +1,431 @@
+fileFormatVersion: 2
+guid: 3d27df4d778ab944aaddee874bd3550b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1080028801573136267
+    second: SPRITE_MAINCHAR_EVADE_0
+  - first:
+      213: -6261606577077205923
+    second: SPRITE_MAINCHAR_EVADE_1
+  - first:
+      213: 6482254152860716752
+    second: SPRITE_MAINCHAR_EVADE_2
+  - first:
+      213: 7999370976263174187
+    second: SPRITE_MAINCHAR_EVADE_3
+  - first:
+      213: 3808442406425916300
+    second: SPRITE_MAINCHAR_EVADE_4
+  - first:
+      213: 9047987043537982103
+    second: SPRITE_MAINCHAR_EVADE_5
+  - first:
+      213: 7914795773541317386
+    second: SPRITE_MAINCHAR_EVADE_6
+  - first:
+      213: 5878954417664599448
+    second: SPRITE_MAINCHAR_EVADE_7
+  - first:
+      213: 8704016432930268738
+    second: SPRITE_MAINCHAR_EVADE_8
+  - first:
+      213: 8360035917551733609
+    second: SPRITE_MAINCHAR_EVADE_9
+  - first:
+      213: 642796417212441961
+    second: SPRITE_MAINCHAR_EVADE_10
+  - first:
+      213: 225337624453165057
+    second: SPRITE_MAINCHAR_EVADE_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 111
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SPRITE_MAINCHAR_EVADE_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 520
+        height: 640
+      alignment: 9
+      pivot: {x: 0.3653846, y: 0.025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8725f809780dfe00800000000000000
+      internalID: 1080028801573136267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_MAINCHAR_EVADE_1
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 1280
+        width: 520
+        height: 640
+      alignment: 9
+      pivot: {x: 0.3653846, y: 0.025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54401a5efd4a19a0800000000000000
+      internalID: -6261606577077205923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_MAINCHAR_EVADE_2
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1280
+        width: 520
+        height: 640
+      alignment: 9
+      pivot: {x: 0.3653846, y: 0.025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de401dbec795f950800000000000000
+      internalID: 6482254152860716752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_MAINCHAR_EVADE_3
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 1280
+        width: 520
+        height: 640
+      alignment: 9
+      pivot: {x: 0.3653846, y: 0.025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b287cba3589730f60800000000000000
+      internalID: 7999370976263174187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_MAINCHAR_EVADE_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 520
+        height: 640
+      alignment: 9
+      pivot: {x: 0.3653846, y: 0.025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83fc8ec03e4ad430800000000000000
+      internalID: 3808442406425916300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_MAINCHAR_EVADE_5
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 640
+        width: 520
+        height: 640
+      alignment: 9
+      pivot: {x: 0.3653846, y: 0.025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7921b6e1748e09d70800000000000000
+      internalID: 9047987043537982103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_MAINCHAR_EVADE_6
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 640
+        width: 520
+        height: 640
+      alignment: 9
+      pivot: {x: 0.3653846, y: 0.025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b71b752d007dd60800000000000000
+      internalID: 7914795773541317386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_MAINCHAR_EVADE_7
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 640
+        width: 520
+        height: 640
+      alignment: 9
+      pivot: {x: 0.3653846, y: 0.025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895ac9315ed369150800000000000000
+      internalID: 5878954417664599448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_MAINCHAR_EVADE_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 520
+        height: 640
+      alignment: 9
+      pivot: {x: 0.3653846, y: 0.025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246a8f374d0eac870800000000000000
+      internalID: 8704016432930268738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_MAINCHAR_EVADE_9
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 0
+        width: 520
+        height: 640
+      alignment: 9
+      pivot: {x: 0.3653846, y: 0.025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b8d27af50d40470800000000000000
+      internalID: 8360035917551733609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_MAINCHAR_EVADE_10
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 0
+        width: 520
+        height: 640
+      alignment: 9
+      pivot: {x: 0.3653846, y: 0.025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96567de8febabe800800000000000000
+      internalID: 642796417212441961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_MAINCHAR_EVADE_11
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 0
+        width: 520
+        height: 640
+      alignment: 9
+      pivot: {x: 0.3653846, y: 0.025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100bf04206f802300800000000000000
+      internalID: 225337624453165057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: df750139c67c84641a50a86405e7ee7c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":3.0},"gridSpriteSize":{"x":520.0,"y":640.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.36538460850715639,"y":0.02500000037252903},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":1,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      SPRITE_MAINCHAR_EVADE_0: 1080028801573136267
+      SPRITE_MAINCHAR_EVADE_1: -6261606577077205923
+      SPRITE_MAINCHAR_EVADE_10: 642796417212441961
+      SPRITE_MAINCHAR_EVADE_11: 225337624453165057
+      SPRITE_MAINCHAR_EVADE_2: 6482254152860716752
+      SPRITE_MAINCHAR_EVADE_3: 7999370976263174187
+      SPRITE_MAINCHAR_EVADE_4: 3808442406425916300
+      SPRITE_MAINCHAR_EVADE_5: 9047987043537982103
+      SPRITE_MAINCHAR_EVADE_6: 7914795773541317386
+      SPRITE_MAINCHAR_EVADE_7: 5878954417664599448
+      SPRITE_MAINCHAR_EVADE_8: 8704016432930268738
+      SPRITE_MAINCHAR_EVADE_9: 8360035917551733609
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

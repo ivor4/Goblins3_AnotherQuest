@@ -259,8 +259,10 @@ namespace Gob3AQ.GameEventMaster
         public static void PerformActionService(ReadOnlySpan<GameAction> actions, Action callback)
         {
             if (!_singleton) return;
-            
-            for(int i=0; i < actions.Length; ++i)
+
+            bool somethingAdded = false;
+
+            for (int i=0; i < actions.Length; ++i)
             {
                 if (actions[i] != GameAction.ACTION_NONE)
                 {
@@ -268,13 +270,18 @@ namespace Gob3AQ.GameEventMaster
                         /* Only execute callback on last action, to avoid multiple calls when there are more than one action */
                         i < (actions.Length - 1) ? null : callback;
 
+                    somethingAdded = true;
+
                     _singleton._pendingActions.Add(new ActionOrder(actions[i], usedCallback));
                 }
             }
 
-            BusyState busyState = VARMAP_GameEventMaster.GET_SHADOW_BUSY_STATE();
-            busyState = UpdateBusyState(busyState, true, false);
-            VARMAP_GameEventMaster.SET_BUSY_STATE(busyState);
+            if (somethingAdded)
+            {
+                BusyState busyState = VARMAP_GameEventMaster.GET_SHADOW_BUSY_STATE();
+                busyState = UpdateBusyState(busyState, false, true);
+                VARMAP_GameEventMaster.SET_BUSY_STATE(busyState);
+            }
         }
 
         public static void NotifyEndedActionService(NotifyAction notify)

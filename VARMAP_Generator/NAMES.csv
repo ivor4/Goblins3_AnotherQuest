@@ -100,4 +100,5 @@
 98,NAME_CAR,Car,Coche
 99,NAME_CAR_BONNET,Bonnet,Capó
 100,NAME_CAR_BOOT_LID,Boot lid,Maletero
-101,NAME_NPC_LAST,Last,Ultimo
+101,NAME_WIRES,Wires,Cables
+102,NAME_NPC_LAST,Last,Ultimo

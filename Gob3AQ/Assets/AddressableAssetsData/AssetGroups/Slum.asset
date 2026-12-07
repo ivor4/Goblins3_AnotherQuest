@@ -370,6 +370,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 704054b1072099949a3a518f060f9698
+    m_Address: BACKGROUND_INSIDE_TRUNK_CAR_FACTORY
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 70ecedce3a5b46641a6fbcb95545d0ab
     m_Address: SOUND_USE_SOAP_HUSTLER_2_SPANISH
     m_ReadOnly: 0
@@ -452,6 +457,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 8a46f770a875c8b4faba1b4f39885e68
     m_Address: SPRITE_HUSTLER_STEADY
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8af7c663ac7611d479f9026b4925648f
+    m_Address: SPRITE_ATLAS_TRUNK_CAR_FACTORY_0
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -612,6 +622,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b6742121b15846143bc7bd6356752f3d
     m_Address: SPRITE_BAD_DOG_STEADY_ANIM
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b7c1ecf249d71a44ebdf631511a26612
+    m_Address: SCENE_TRUNK_CAR_FACTORY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -812,6 +827,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ee68bd5e63d55f94a978f4aafa2cee30
     m_Address: ANIMATION_ROOSTER_PANCHO_FLYING
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f5934e2751d40334e91f0616ca33b4b4
+    m_Address: SOUND_OBSERVE_CAR_BOOT_LID_WIRES_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

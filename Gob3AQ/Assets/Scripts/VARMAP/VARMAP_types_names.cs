@@ -108,6 +108,7 @@ namespace Gob3AQ.VARMAP.Types
         NAME_CAR, 
         NAME_CAR_BONNET, 
         NAME_CAR_BOOT_LID, 
+        NAME_WIRES, 
         NAME_NPC_LAST, 
         
 NAME_TOTAL

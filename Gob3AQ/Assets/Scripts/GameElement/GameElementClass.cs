@@ -291,8 +291,6 @@ namespace Gob3AQ.GameElement
                 {
                     requestAccepted = false;
                 }
-
-                
             }
             else
             {

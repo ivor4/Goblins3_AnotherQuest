@@ -482,6 +482,8 @@ namespace Gob3AQ.ResourceSoundsAtlas
             new(SoundEffect.EFFECT_NONE,"SOUND_OBSERVE_BAD_DOG_SPANISH"), /* SOUND_OBSERVE_BAD_DOG */ 
             new(SoundEffect.EFFECT_NONE,"SOUND_BAD_DOG_BARKING"), /* SOUND_BAD_DOG_BARKING */ 
             new(SoundEffect.EFFECT_NONE,"SOUND_MAINCHAR_EVADE_BAD_DOG_SPANISH"), /* SOUND_MAINCHAR_EVADE_BAD_DOG */ 
+            new(SoundEffect.EFFECT_NONE,"SOUND_OBSERVE_CAR_FACTORY_SPANISH"), /* SOUND_OBSERVE_CAR_FACTORY */ 
+            new(SoundEffect.EFFECT_NONE,"SOUND_NOT_INTERESTED_CONTENTS_CAR_SPANISH"), /* SOUND_NOT_INTERESTED_CONTENTS_CAR */ 
             new(SoundEffect.EFFECT_NONE,""), /* SOUND_LAST */ 
             /* > ATG 1 END < */
         };

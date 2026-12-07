@@ -15,6 +15,11 @@ MonoBehaviour:
   m_GroupName: Slum
   m_GUID: b078e17e8c639a444b8c6d021644c170
   m_SerializeEntries:
+  - m_GUID: 00d9ac1d2dc02ef49a40fea5b553ee3d
+    m_Address: SPRITE_CAR_FACTORY_BOOTLID_OPENED
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 03e150e0e55ec7741a97800888f5e5ed
     m_Address: ANIMATION_SLUM_KIDS_SLAP
     m_ReadOnly: 0
@@ -27,6 +32,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 075d995aa6e0a3f44a45cc44fa91a897
     m_Address: ANIMATION_ROOSTER_PANCHO_STEADY
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 087804624c55d0843bbfaa6ba77d28a5
+    m_Address: ANIMATION_CAR_FACTORY_BOOTLID_OPENED
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -132,6 +142,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1dc3608ba382313498998af881911904
     m_Address: ANIMATION_ROOSTER_PANCHO_TURNING_RIGHT
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1e27d1adae7210a40a2b5bf37c6e6542
+    m_Address: ANIMATION_CAR_FACTORY_BOOTLID_CLOSED
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -325,6 +340,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 63059be544084d54da0e8ad479afb426
+    m_Address: SOUND_OBSERVE_CAR_FACTORY_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 64dd1d6e6ebb2a648bb0fa50333f5d00
     m_Address: ANIMATION_SLUM_NEIGH_CLOTHES_2
     m_ReadOnly: 0
@@ -387,6 +407,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 7a35bcfdbb393d04994d71fab5406289
     m_Address: ANIMATION_ROOSTER_PANCHO_SCOUTING
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7acc84deab60b20418b6540367306aa1
+    m_Address: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -535,6 +560,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aa0c9df174579934caadc57971a98ae4
+    m_Address: ANIMATION_CAR_FACTORY_BOOTLID_OPENING
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: aa64d21255f1abb4189210ae906c4e28
     m_Address: SOUND_USE_BROKEN_KEY_HUSTLER_3_SPANISH
     m_ReadOnly: 0
@@ -585,6 +615,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b7ef6d3d56f3bb64caede7c01a442cb0
+    m_Address: ANIMATOR_CAR_FACTORY_BOOTLID
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b7f03691191591545868b0eb21670cb7
     m_Address: SPRITE_SLUM_KIDS_STEADY
     m_ReadOnly: 0
@@ -627,6 +662,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c572ddcefcf53064e9088a623b539b56
     m_Address: SOUND_MAINCHAR_DELIVER_ROOSTER_TO_KIDS_1_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c7ce8188c7e362048b69ae986121ba21
+    m_Address: SOUND_NOT_INTERESTED_CONTENTS_CAR_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

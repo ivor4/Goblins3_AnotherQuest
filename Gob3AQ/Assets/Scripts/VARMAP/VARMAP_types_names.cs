@@ -105,6 +105,9 @@ namespace Gob3AQ.VARMAP.Types
         NAME_HUSTLER, 
         NAME_BAD_DOG, 
         NAME_DOG_BOWL, 
+        NAME_CAR, 
+        NAME_CAR_BONNET, 
+        NAME_CAR_BOOT_LID, 
         NAME_NPC_LAST, 
         
 NAME_TOTAL

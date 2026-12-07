@@ -601,7 +601,7 @@ namespace Gob3AQ.ResourceAtlas
             new GameSprite[1]{GameSprite.BACKGROUND_SLUM_FACTORY_BEHIND_DAY},
             new GameSound[1]{GameSound.MUSIC_SLUM_AND_FACTORY},
             new ReadOnlyHashSet<GameSprite>(new HashSet<GameSprite>(1){GameSprite.BACKGROUND_SLUM_FACTORY_BEHIND_DAY}), 
-            new ReadOnlyHashSet<GameItem>(new HashSet<GameItem>(4){GameItem.ITEM_PLAYER_MAIN, GameItem.ITEM_GENERIC_DOOR1, GameItem.ITEM_BAD_DOG, GameItem.ITEM_DOG_BOWL}), 
+            new ReadOnlyHashSet<GameItem>(new HashSet<GameItem>(7){GameItem.ITEM_PLAYER_MAIN, GameItem.ITEM_GENERIC_DOOR1, GameItem.ITEM_BAD_DOG, GameItem.ITEM_DOG_BOWL, GameItem.ITEM_CAR_FACTORY, GameItem.ITEM_CAR_FACTORY_BONNET, GameItem.ITEM_CAR_FACTORY_BOOT_LID}), 
             new ReadOnlyHashSet<DetailType>(new HashSet<DetailType>(1){DetailType.PREFAB_NONE}), 
             new ReadOnlyHashSet<GameSound>(new HashSet<GameSound>(1){GameSound.MUSIC_SLUM_AND_FACTORY}), 
             new ReadOnlyHashSet<UnchainConditions>(new HashSet<UnchainConditions>(1){UnchainConditions.UNCHAIN_NONE}), 

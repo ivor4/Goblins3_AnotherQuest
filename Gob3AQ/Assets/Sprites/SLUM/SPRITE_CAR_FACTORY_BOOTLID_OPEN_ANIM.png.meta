@@ -1,0 +1,293 @@
+fileFormatVersion: 2
+guid: 7acc84deab60b20418b6540367306aa1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3663382674973782623
+    second: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_0
+  - first:
+      213: 225479429937227317
+    second: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_1
+  - first:
+      213: -679875189033813680
+    second: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_2
+  - first:
+      213: 490445766204201717
+    second: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_3
+  - first:
+      213: -4667748766131659399
+    second: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_4
+  - first:
+      213: 5515445766860183447
+    second: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_5
+  - first:
+      213: -8496564595190662383
+    second: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_6
+  - first:
+      213: -1290723577515700085
+    second: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_7
+  - first:
+      213: 2189637042827488739
+    second: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_8
+  - first:
+      213: -1311023628694095241
+    second: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_9
+  - first:
+      213: -8098918255569286933
+    second: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_10
+  - first:
+      213: -3056083935777440302
+    second: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 150
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 400
+        height: 260
+      alignment: 9
+      pivot: {x: 0.6, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad0ed5dddc092dc0800000000000000
+      internalID: -3663382674973782623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_1
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 520
+        width: 400
+        height: 260
+      alignment: 9
+      pivot: {x: 0.6, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536e09dc850112300800000000000000
+      internalID: 225479429937227317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 260
+        width: 400
+        height: 260
+      alignment: 9
+      pivot: {x: 0.6, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059b9022e199096f0800000000000000
+      internalID: -679875189033813680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_3
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 260
+        width: 400
+        height: 260
+      alignment: 9
+      pivot: {x: 0.6, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa123c63d96ec600800000000000000
+      internalID: 490445766204201717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 400
+        height: 260
+      alignment: 9
+      pivot: {x: 0.6, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d54fd5a33d83fb0800000000000000
+      internalID: -4667748766131659399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 400
+        height: 260
+      alignment: 9
+      pivot: {x: 0.6, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79712afe3bcca8c40800000000000000
+      internalID: 5515445766860183447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2201285a4fd42314b939284f3e0a04fa
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":3.0},"gridSpriteSize":{"x":400.0,"y":260.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.6000000238418579,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":1,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_0: -3663382674973782623
+      SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_1: 225479429937227317
+      SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_2: -679875189033813680
+      SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_3: 490445766204201717
+      SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_4: -4667748766131659399
+      SPRITE_CAR_FACTORY_BOOTLID_OPEN_ANIM_5: 5515445766860183447
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

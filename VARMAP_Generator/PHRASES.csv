@@ -491,4 +491,6 @@
 489,PHRASE_MEMENTO_SLUM_PEOPLE_4,0,SOUND_NONE,ANIMATION_TRIGGER_ZERO,ANIMATION_TRIGGER_ZERO,ANIMATION_TRIGGER_ZERO,El trapichero me pide que consiga de vuelta una batería de coche que le pertenecía,El trapichero me pide que consiga de vuelta una batería de coche que le pertenecía
 490,PHRASE_OBSERVE_BAD_DOG,0,SOUND_OBSERVE_BAD_DOG,ANIMATION_TRIGGER_TALK_TWO,ANIMATION_TRIGGER_ZERO,ANIMATION_TRIGGER_ZERO,Un chucho pichucho con cara de pocos amigos,Un chucho pichucho con cara de pocos amigos
 491,PHRASE_MAINCHAR_EVADE_BAD_DOG,0,SOUND_MAINCHAR_EVADE_BAD_DOG,ANIMATION_TRIGGER_TALK_TWO,ANIMATION_TRIGGER_ZERO,ANIMATION_TRIGGER_ZERO,¡Vaya con el perro!,¡Vaya con el perro!
-492,PHRASE_DIALOG_LAST,0,SOUND_NONE,ANIMATION_TRIGGER_TALK_ONE,ANIMATION_TRIGGER_ZERO,ANIMATION_TRIGGER_ZERO,Last one,Last one
+492,PHRASE_OBSERVE_CAR_FACTORY,0,SOUND_OBSERVE_CAR_FACTORY,ANIMATION_TRIGGER_TALK_TWO,ANIMATION_TRIGGER_ZERO,ANIMATION_TRIGGER_ZERO,Un coche aparcado. Aún se me hace raro ver cómo han proliferado en los últimos años. Es un cuatro caballos,Un coche aparcado. Aún se me hace raro ver cómo han proliferado en los últimos años. Es un cuatro caballos
+493,PHRASE_NOT_INTERESTED_CONTENTS_CAR,0,SOUND_NOT_INTERESTED_CONTENTS_CAR,ANIMATION_TRIGGER_TALK_TWO,ANIMATION_TRIGGER_ZERO,ANIMATION_TRIGGER_ZERO,No tengo ningún interés en mirar lo que hay en ese coche,No tengo ningún interés en mirar lo que hay en ese coche
+494,PHRASE_DIALOG_LAST,0,SOUND_NONE,ANIMATION_TRIGGER_TALK_ONE,ANIMATION_TRIGGER_ZERO,ANIMATION_TRIGGER_ZERO,Last one,Last one

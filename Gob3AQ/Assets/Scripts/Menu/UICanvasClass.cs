@@ -464,11 +464,15 @@ namespace Gob3AQ.GameMenu.UICanvas
                 {
                     cursor_textobj_left.SetActive(true);
                     cursor_textobj_left_text.text = labelName;
+                    cursor_textobj_right.SetActive(false);
+                    cursor_textobj_right_text.text = string.Empty;
                 }
                 else
                 {
                     cursor_textobj_right.SetActive(true);
                     cursor_textobj_right_text.text = labelName;
+                    cursor_textobj_left.SetActive(false);
+                    cursor_textobj_left_text.text = string.Empty;
                 }
                
             }

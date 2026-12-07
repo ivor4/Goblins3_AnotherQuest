@@ -97,4 +97,7 @@
 95,NAME_HUSTLER,Hustler,Trapichero
 96,NAME_BAD_DOG,Bad dog,Perro malo
 97,NAME_DOG_BOWL,Dog bowl,Cuenco de perro
-98,NAME_NPC_LAST,Last,Ultimo
+98,NAME_CAR,Car,Coche
+99,NAME_CAR_BONNET,Bonnet,Capó
+100,NAME_CAR_BOOT_LID,Boot lid,Maletero
+101,NAME_NPC_LAST,Last,Ultimo

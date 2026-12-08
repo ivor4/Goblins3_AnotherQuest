@@ -1,4 +1,5 @@
 using Gob3AQ.FixedConfig;
+using Gob3AQ.GameElement.SpritePolygonSwitcher;
 using Gob3AQ.PlayerMaster;
 using Gob3AQ.ResourceAnimationsAtlas;
 using Gob3AQ.ResourceAtlas;
@@ -65,6 +66,7 @@ namespace Gob3AQ.GameElement.PlayableChar
             myCollider = topParent.GetComponent<Collider2D>();
             myRigidbody = topParent.GetComponent<Rigidbody2D>();
             myAnimator = topParent.GetComponent<Animator>();
+            spritePolygonSwitcher = topParent.GetComponent<SpritePolygonSwitcherClass>();
 
             propertyBlock = new MaterialPropertyBlock();
 

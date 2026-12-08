@@ -1,4 +1,5 @@
 using Gob3AQ.Brain.ItemsInteraction;
+using Gob3AQ.GameElement.SpritePolygonSwitcher;
 using Gob3AQ.ResourceAtlas;
 using Gob3AQ.VARMAP.ItemMaster;
 using Gob3AQ.VARMAP.Types;
@@ -30,6 +31,7 @@ namespace Gob3AQ.GameElement.Item.Door
             mySpriteRenderer = topParent.GetComponent<SpriteRenderer>();
             myCollider = topParent.GetComponent<Collider2D>();
             myRigidbody = topParent.GetComponent<Rigidbody2D>();
+            spritePolygonSwitcher = topParent.GetComponent<SpritePolygonSwitcherClass>();
 
             _doorInfo = new DoorInfo(_roomLeadTo, _waypointLeadTo);
 

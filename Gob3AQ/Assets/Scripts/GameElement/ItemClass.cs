@@ -1,5 +1,6 @@
 using Gob3AQ.Brain.ItemsInteraction;
 using Gob3AQ.GameElement.Animation;
+using Gob3AQ.GameElement.SpritePolygonSwitcher;
 using Gob3AQ.ItemMaster;
 using Gob3AQ.ResourceAtlas;
 using Gob3AQ.ResourceSprites;
@@ -70,6 +71,7 @@ namespace Gob3AQ.GameElement.Item
             myCollider = topParent.GetComponent<Collider2D>();
             myRigidbody = topParent.GetComponent<Rigidbody2D>();
             myAnimator = topParent.GetComponent<Animator>();
+            spritePolygonSwitcher = topParent.GetComponent<SpritePolygonSwitcherClass>();
             spriteMask = topParent.GetComponent<SpriteMask>();
 
             if (myAnimator.runtimeAnimatorController)

@@ -3,6 +3,7 @@ using Gob3AQ.FixedConfig;
 using Gob3AQ.GameElement.Clickable;
 using Gob3AQ.GameElement.Extension;
 using Gob3AQ.GameElement.Notification;
+using Gob3AQ.GameElement.SpritePolygonSwitcher;
 using Gob3AQ.ResourceAnimationsAtlas;
 using Gob3AQ.ResourceDialogs;
 using Gob3AQ.ResourceSprites;
@@ -99,6 +100,7 @@ namespace Gob3AQ.GameElement
         protected bool registered;
         protected bool loaded;
         private IGameElementExtension geExtension;
+        protected SpritePolygonSwitcherClass spritePolygonSwitcher;
         private ulong finalWalkCooldownTimestamp;
         private bool isAvailable;
         private bool isActive_int;
@@ -487,7 +489,13 @@ namespace Gob3AQ.GameElement
             AnimationTrigger prevAnimationTrigger = actualAnimationTrigger;
             
             actualAnimationTrigger = ResourceAnimationsAtlasClass.STATE_HASH_TO_TRIGGER.GetValueOrDefault(stateInfo.tagHash, AnimationTrigger.ANIMATION_TRIGGER_ZERO);
-            
+
+            /* Change polygon collider shape (in case) */
+            if(spritePolygonSwitcher)
+            {
+                spritePolygonSwitcher.ApplyState(actualAnimationTrigger);
+            }
+
             prevAnimationNormalizedTime = 0f;
 
             bool decremented;

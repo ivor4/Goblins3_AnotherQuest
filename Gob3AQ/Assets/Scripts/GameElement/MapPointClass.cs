@@ -1,5 +1,6 @@
 using Gob3AQ.GameElement;
 using Gob3AQ.GameElement.Item;
+using Gob3AQ.GameElement.SpritePolygonSwitcher;
 using Gob3AQ.ItemMaster;
 using Gob3AQ.VARMAP.ItemMaster;
 using Gob3AQ.VARMAP.Types;
@@ -36,6 +37,7 @@ namespace Gob3AQ.GameElement.MapPoint
             mySpriteRenderer = topParent.GetComponent<SpriteRenderer>();
             myCollider = topParent.GetComponent<Collider2D>();
             myRigidbody = topParent.GetComponent<Rigidbody2D>();
+            spritePolygonSwitcher = topParent.GetComponent<SpritePolygonSwitcherClass>();
         }
 
         // Start is called once before the first execution of Update after the MonoBehaviour is created

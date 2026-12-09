@@ -15,6 +15,11 @@ MonoBehaviour:
   m_GroupName: Slum
   m_GUID: b078e17e8c639a444b8c6d021644c170
   m_SerializeEntries:
+  - m_GUID: 00b157d8102a6254c8f2bb7638050037
+    m_Address: ANIMATION_ROOSTER_PANCHO_PECKING
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 00d9ac1d2dc02ef49a40fea5b553ee3d
     m_Address: SPRITE_CAR_FACTORY_BOOTLID_OPENED
     m_ReadOnly: 0
@@ -255,8 +260,18 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3beee9c2717c4434a8a49184f682f629
+    m_Address: SPRITE_ROOSTER_PANCHO_PECKING
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3cc113aa39e6a3549ae92b109c5b94a3
     m_Address: TIMELINE_FISHERMEN_ROOSTER_GRAB
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3cf589a16465ba7438a4518203e8f4ca
+    m_Address: FOREGROUND_FACTORY_BEHIND_BUSH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -365,6 +380,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6a564893c8efa5a4f9da005dcd01d750
+    m_Address: SOUND_MAINCHAR_COMMENT_ROOSTER_DOG_FIGHT_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 6d953bb629111bb4b834b860e1cb3ff7
     m_Address: BACKGROUND_SLUM_FACTORY_BEHIND_DAY
     m_ReadOnly: 0
@@ -387,6 +407,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 738a399fe0ee1bd438b4458bdb345415
     m_Address: SOUND_MAINCHAR_EVADE_BAD_DOG_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 755d0ce41e0faf944a8f3e6420e542ce
+    m_Address: SPRITE_BAD_DOG_TURN_RIGHT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -432,6 +457,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 7d9ef3e2d655b7641b400f48a57bc14d
     m_Address: ANIMATION_SLUM_NEIGH_CLOTHES_1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 80d9ce14bb56d3b4f9264fa797bcb0ab
+    m_Address: SOUND_NOT_RETURNING_ROOSTER_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -705,13 +735,28 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ce212289358b77f4db07de97f5dd6586
+    m_Address: SOUND_OBSERVE_DOG_BOWL_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: cf4fe79960337304e8a4cd3a00bb88c0
     m_Address: SOUND_SLUM_KIDS_INTRO_2_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d08d01b112ac46d4c91a98db40bbcecc
+    m_Address: SPRITE_BAD_DOG_TURN_BACKWARDS
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: d0b9850709d3c4e4eb3575da834adecf
     m_Address: ANIMATION_BAD_DOG_SITTING
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d0e0c09ebf8ecf449be1318f35c87a09
+    m_Address: TIMELINE_PLACE_ROOSTER_DOG_BOWL
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -827,6 +872,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ee68bd5e63d55f94a978f4aafa2cee30
     m_Address: ANIMATION_ROOSTER_PANCHO_FLYING
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f2d8cf003d5cefd4cb0b50a06cc5de23
+    m_Address: SPRITE_BAD_DOG_BACKWARDS_BARKING
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

@@ -563,31 +563,31 @@ namespace Gob3AQ.Brain.ItemsInteraction
 
             new( /* UNCHAIN_BAD_DOG_RAISE */
             true,false,false,new(GameEvent.EVENT_NONE, false), 
-            new GameEventCombi[2]{new(GameEvent.EVENT_BAD_DOG_ARISE, true), new(GameEvent.EVENT_BAD_DOG_FLEE, true)}, 
+            new GameEventCombi[2]{new(GameEvent.EVENT_BAD_DOG_ARISE, true), new(GameEvent.EVENT_DOG_FIGHTING_ROOSTER, true)}, 
             MomentType.MOMENT_MORNING, 
             new GameAction[3]{GameAction.ACTION_EVENT_BAD_DOG_ARISE, GameAction.ACTION_ANIMATE_BAD_DOG_PRESET_STEADY_ARISE, GameAction.ACTION_ANIMATE_BAD_DOG_RISE}), 
 
             new( /* UNCHAIN_BAD_DOG_SIT */
             true,false,false,new(GameEvent.EVENT_NONE, false), 
-            new GameEventCombi[2]{new(GameEvent.EVENT_BAD_DOG_FLEE, true), new(GameEvent.EVENT_BAD_DOG_ARISE, false)}, 
+            new GameEventCombi[2]{new(GameEvent.EVENT_DOG_FIGHTING_ROOSTER, true), new(GameEvent.EVENT_BAD_DOG_ARISE, false)}, 
             MomentType.MOMENT_MORNING, 
             new GameAction[3]{GameAction.ACTION_EVENT_CLEAR_BAD_DOG_ARISE, GameAction.ACTION_ANIMATE_BAD_DOG_PRESET_STEADY_SIT, GameAction.ACTION_ANIMATE_BAD_DOG_SIT}), 
 
             new( /* UNCHAIN_BAD_DOG_BARK */
             true,false,false,new(GameEvent.EVENT_NONE, false), 
-            new GameEventCombi[1]{new(GameEvent.EVENT_BAD_DOG_FLEE, true)}, 
+            new GameEventCombi[1]{new(GameEvent.EVENT_DOG_FIGHTING_ROOSTER, true)}, 
             MomentType.MOMENT_MORNING, 
             new GameAction[4]{GameAction.ACTION_ANIMATE_BAD_DOG_BARK, GameAction.ACTION_ANIMATE_MAINCHAR_EVADE, GameAction.ACTION_MOVE_MAINCHAR_TO_FALLBACK_REME, GameAction.ACTION_DIALOGUE_MAINCHAR_EVADE_BAD_DOG}), 
 
             new( /* UNCHAIN_CAN_GET_THROUGH_DOG */
             true,false,false,new(GameEvent.EVENT_NONE, false), 
-            new GameEventCombi[1]{new(GameEvent.EVENT_BAD_DOG_FLEE, false)}, 
+            new GameEventCombi[1]{new(GameEvent.EVENT_DOG_FIGHTING_ROOSTER, false)}, 
             MomentType.MOMENT_MORNING, 
             new GameAction[1]{GameAction.ACTION_NONE}), 
 
             new( /* UNCHAIN_BAD_DOG_START_ARISE */
             true,false,false,new(GameEvent.EVENT_NONE, false), 
-            new GameEventCombi[2]{new(GameEvent.EVENT_BAD_DOG_FLEE, true), new(GameEvent.EVENT_BAD_DOG_ARISE, false)}, 
+            new GameEventCombi[2]{new(GameEvent.EVENT_DOG_FIGHTING_ROOSTER, true), new(GameEvent.EVENT_BAD_DOG_ARISE, false)}, 
             MomentType.MOMENT_MORNING, 
             new GameAction[2]{GameAction.ACTION_ANIMATE_BAD_DOG_PRESET_STEADY_ARISE, GameAction.ACTION_ANIMATE_BAD_DOG_RISE}), 
 
@@ -596,6 +596,12 @@ namespace Gob3AQ.Brain.ItemsInteraction
             new GameEventCombi[1]{new(GameEvent.EVENT_CAR_FACTORY_BOOTLID_OPENED, false)}, 
             MomentType.MOMENT_ANY, 
             new GameAction[1]{GameAction.ACTION_ANIMATE_CAR_FACTORY_BOOTLID_OPENED}), 
+
+            new( /* UNCHAIN_CAN_GET_THROUGH_REME */
+            true,false,false,new(GameEvent.EVENT_NONE, false), 
+            new GameEventCombi[1]{new(GameEvent.EVENT_REME_MOVED, false)}, 
+            MomentType.MOMENT_ANY, 
+            new GameAction[1]{GameAction.ACTION_NONE}), 
 
             new( /* UNCHAIN_LAST */
             false,false,false,new(GameEvent.EVENT_NONE, false), 
@@ -1437,9 +1443,14 @@ namespace Gob3AQ.Brain.ItemsInteraction
             new GameAction[5]{GameAction.ACTION_ANIMATION_ROOSTER_GRAB, GameAction.ACTION_EVENT_PANCHO_CAUGHT, GameAction.ACTION_RESET_EVENT_PANCHO_GAME_STARTED, GameAction.ACTION_DESTROY_PANCHO_ROOSTER, GameAction.ACTION_OBTAIN_PANCHO_ITEM}), 
 
             new( /* COND_USE_ROOSTER_KIDS */
-            new GameEventCombi[2]{new(GameEvent.EVENT_PANCHO_DELIVERED_KIDS, true), new(GameEvent.EVENT_PANCHO_CAUGHT, false)}, 
+            new GameEventCombi[3]{new(GameEvent.EVENT_PANCHO_DELIVERED_KIDS, true), new(GameEvent.EVENT_PANCHO_CAUGHT, false), new(GameEvent.EVENT_BATTERY_TAKEN, false)}, 
             MomentType.MOMENT_MORNING,CharacterType.CHARACTER_MAIN,GameItem.ITEM_PICKABLE_ROOSTER_PANCHO,ItemInteractionType.INTERACTION_USE,"",
             new GameAction[9]{GameAction.ACTION_ANIMATION_ROOSTER_DELIVER, GameAction.ACTION_EVENT_PANCHO_DELIVERED_KIDS, GameAction.ACTION_LOSE_PANCHO_ITEM, GameAction.ACTION_MEMENTO_SLUM_PEOPLE_3, GameAction.ACTION_SPAWN_ROOSTER_PANCHO, GameAction.ACTION_UNCLICKABLE_ROOSTER, GameAction.ACTION_ANIMATE_SLUM_KIDS_SET_STEADY_LISTEN, GameAction.ACTION_ANIMATE_SLUM_KIDS_STEADY_TO_LISTEN, GameAction.ACTION_DIALOGUE_MAINCHAR_DELIVER_ROOSTER_TO_KIDS}), 
+
+            new( /* COND_USE_ROOSTER_KIDS_NOT */
+            new GameEventCombi[3]{new(GameEvent.EVENT_PANCHO_DELIVERED_KIDS, true), new(GameEvent.EVENT_PANCHO_CAUGHT, false), new(GameEvent.EVENT_BATTERY_TAKEN, true)}, 
+            MomentType.MOMENT_MORNING,CharacterType.CHARACTER_MAIN,GameItem.ITEM_PICKABLE_ROOSTER_PANCHO,ItemInteractionType.INTERACTION_USE,"",
+            new GameAction[1]{GameAction.ACTION_DIALOGUE_NOT_RETURNING_ROOSTER}), 
 
             new( /* COND_TALK_HUSTLER */
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
@@ -1500,6 +1511,16 @@ namespace Gob3AQ.Brain.ItemsInteraction
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
             MomentType.MOMENT_ANY,CharacterType.CHARACTER_MAIN,GameItem.ITEM_NONE,ItemInteractionType.INTERACTION_OBSERVE,"",
             new GameAction[1]{GameAction.ACTION_DIALOGUE_OBSERVE_CAR_BOOT_LID_WIRES}), 
+
+            new( /* COND_USE_ROOSTER_DOG_BOWL */
+            new GameEventCombi[2]{new(GameEvent.EVENT_DOG_FIGHTING_ROOSTER, true), new(GameEvent.EVENT_PANCHO_CAUGHT, false)}, 
+            MomentType.MOMENT_MORNING,CharacterType.CHARACTER_MAIN,GameItem.ITEM_PICKABLE_ROOSTER_PANCHO,ItemInteractionType.INTERACTION_USE,"",
+            new GameAction[3]{GameAction.ACTION_ANIMATION_ROOSTER_PLACE_DOG_BOWL, GameAction.ACTION_EVENT_DOG_FIGHTING_ROOSTER, GameAction.ACTION_DIALOGUE_MAINCHAR_COMMENT_ROOSTER_DOG_FIGHT}), 
+
+            new( /* COND_OBSERVE_DOG_BOWL */
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
+            MomentType.MOMENT_ANY,CharacterType.CHARACTER_MAIN,GameItem.ITEM_NONE,ItemInteractionType.INTERACTION_OBSERVE,"",
+            new GameAction[1]{GameAction.ACTION_DIALOGUE_OBSERVE_DOG_BOWL}), 
 
             new( /* COND_LAST */
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
@@ -2068,7 +2089,7 @@ namespace Gob3AQ.Brain.ItemsInteraction
             new ( /* ITEM_NPC_SLUM_KIDS */
             NameType.NAME_SLUM_KIDS,GameItemFamily.ITEM_FAMILY_TYPE_NPC,new(new HashSet<GameSprite>(1){GameSprite.SPRITE_SLUM_KIDS_STEADY}),
             GameSprite.SPRITE_SLUM_KIDS_STEADY,false,false,false,GameSprite.SPRITE_NONE,GamePickableItem.ITEM_PICK_NONE,DetailType.PREFAB_NONE,false,
-            new ActionConditions[3]{ActionConditions.COND_OBSERVE_SLUM_KIDS, ActionConditions.COND_TALK_SLUM_KIDS, ActionConditions.COND_USE_ROOSTER_KIDS}),
+            new ActionConditions[4]{ActionConditions.COND_OBSERVE_SLUM_KIDS, ActionConditions.COND_TALK_SLUM_KIDS, ActionConditions.COND_USE_ROOSTER_KIDS, ActionConditions.COND_USE_ROOSTER_KIDS_NOT}),
 
             new ( /* ITEM_IDEA_SLUM_PEOPLE */
             NameType.NAME_MEMENTO_SLUM_PEOPLE,GameItemFamily.ITEM_FAMILY_TYPE_IDEA,new(new HashSet<GameSprite>(1){GameSprite.SPRITE_MEMENTO_SLUM_PEOPLE}),
@@ -2098,7 +2119,7 @@ namespace Gob3AQ.Brain.ItemsInteraction
             new ( /* ITEM_DOG_BOWL */
             NameType.NAME_DOG_BOWL,GameItemFamily.ITEM_FAMILY_TYPE_OBJECT,new(new HashSet<GameSprite>(1){GameSprite.SPRITE_BLANK}),
             GameSprite.SPRITE_BLANK,false,false,false,GameSprite.SPRITE_NONE,GamePickableItem.ITEM_PICK_NONE,DetailType.PREFAB_NONE,false,
-            new ActionConditions[1]{ActionConditions.COND_OK}),
+            new ActionConditions[2]{ActionConditions.COND_USE_ROOSTER_DOG_BOWL, ActionConditions.COND_OBSERVE_DOG_BOWL}),
 
             new ( /* ITEM_CAR_FACTORY */
             NameType.NAME_CAR,GameItemFamily.ITEM_FAMILY_TYPE_OBJECT,new(new HashSet<GameSprite>(1){GameSprite.SPRITE_BLANK}),
@@ -5537,12 +5558,6 @@ namespace Gob3AQ.Brain.ItemsInteraction
             new GameEventCombi[1]{new(GameEvent.EVENT_BAD_DOG_ARISE, true)}, 
             DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
 
-            new( /* ACTION_EVENT_BAD_DOG_FLEE */
-            false,ActionType.ACTION_TYPE_EVENT,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,
-            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
-            new GameEventCombi[1]{new(GameEvent.EVENT_BAD_DOG_FLEE, false)}, 
-            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
-
             new( /* ACTION_ANIMATE_BAD_DOG_RISE */
             false,ActionType.ACTION_TYPE_TRIGGER_ITEM_ANIMATION,GameItem.ITEM_BAD_DOG,GameSprite.SPRITE_NONE,
             CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
@@ -5650,6 +5665,42 @@ namespace Gob3AQ.Brain.ItemsInteraction
             CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
             DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_SIMPLE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_OBSERVE_CAR_BOOT_LID_WIRES,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_EVENT_BATTERY_TAKEN */
+            false,ActionType.ACTION_TYPE_EVENT,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_BATTERY_TAKEN, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_EVENT_DOG_FIGHTING_ROOSTER */
+            false,ActionType.ACTION_TYPE_EVENT,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_DOG_FIGHTING_ROOSTER, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_DIALOGUE_NOT_RETURNING_ROOSTER */
+            false,ActionType.ACTION_TYPE_START_DIALOGUE,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_SIMPLE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NOT_RETURNING_ROOSTER,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_ANIMATION_ROOSTER_PLACE_DOG_BOWL */
+            true,ActionType.ACTION_TYPE_START_ANIMATION,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_PLACE_ROOSTER_DOG_BOWL,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_DIALOGUE_OBSERVE_DOG_BOWL */
+            false,ActionType.ACTION_TYPE_START_DIALOGUE,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_SIMPLE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_OBSERVE_DOG_BOWL,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_DIALOGUE_MAINCHAR_COMMENT_ROOSTER_DOG_FIGHT */
+            false,ActionType.ACTION_TYPE_START_DIALOGUE,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_SIMPLE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_MAINCHAR_COMMENT_ROOSTER_DOG_FIGHT,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
 
             new( /* ACTION_LAST */
             false,ActionType.ACTION_TYPE_NONE,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,

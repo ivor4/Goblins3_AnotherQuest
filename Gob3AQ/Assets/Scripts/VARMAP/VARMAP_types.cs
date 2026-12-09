@@ -454,6 +454,18 @@ namespace Gob3AQ.VARMAP.Types
         }
     }
 
+    public readonly struct AnimationConfig
+    {
+        public readonly bool causesAnimationMode;
+
+        public static readonly AnimationConfig EMPTY = new(false);
+
+        public AnimationConfig(bool causesAnimationMode)
+        {
+            this.causesAnimationMode = causesAnimationMode;
+        }
+    }
+
     public readonly struct SoundConfig
     {
         public readonly SoundEffect effect;

@@ -710,6 +710,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c6d0aa0dfe286f740b5bcf3f9b879145
+    m_Address: TIMELINE_DOG_FIGHT_ROOSTER
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c7ce8188c7e362048b69ae986121ba21
     m_Address: SOUND_NOT_INTERESTED_CONTENTS_CAR_SPANISH
     m_ReadOnly: 0
@@ -717,6 +722,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c9fddaf7b2e5a7341b4324e008997252
     m_Address: SOUND_MATRIARCH_RECIPE_1_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cac58c34645b5cd40b7abe6f6160353b
+    m_Address: SOUND_BAD_DOG_BARKING_SINGLE
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

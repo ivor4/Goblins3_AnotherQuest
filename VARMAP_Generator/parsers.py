@@ -449,6 +449,7 @@ def process_animations(ctx: CodeGenContext):
         if cols[0] == '':
             if zone == 1:
                 ctx.anim_types.insert_line(1, '\nANIMATION_TOTAL\n')
+                
             zone += 1
             ignoreNext = True
             continue
@@ -456,6 +457,9 @@ def process_animations(ctx: CodeGenContext):
         name = f"{cols[1]} = -1" if 'NONE' in cols[1] else cols[1]
         if zone == 1:
             ctx.anim_types.insert_line(1, f"{name}, \n")
+
+            if 'NONE' not in cols[1]:
+                ctx.animations_atlas.insert_line(1, f'new AnimationConfig({cols[2].lower()}), /* {cols[1]} */ \n')
         elif zone == 2:
             ctx.card_types.insert_line(1, f"{name}, \n")
             

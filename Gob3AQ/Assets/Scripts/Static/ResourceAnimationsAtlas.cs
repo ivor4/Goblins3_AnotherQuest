@@ -66,6 +66,28 @@ namespace Gob3AQ.ResourceAnimationsAtlas
         public static readonly int ANIMATION_INDEX_HASH = Animator.StringToHash("AnimationIndex");
         public static readonly int STEADY_INDEX_HASH = Animator.StringToHash("SteadyIndex");
 
+        public static ReadOnlySpan<AnimationConfig> ANIMATION_CONFIGS => _ANIMATION_CONFIGS;
+
+        private static readonly AnimationConfig[] _ANIMATION_CONFIGS = new AnimationConfig[(int)GameAnimation.ANIMATION_TOTAL]
+        {
+            /* > ATG 1 START < */
+            new AnimationConfig(true), /* ANIMATION_FLOORWASHER_JUG */ 
+            new AnimationConfig(true), /* ANIMATION_DETERGENT_JUG */ 
+            new AnimationConfig(true), /* ANIMATION_INSECTICIDE_JUG */ 
+            new AnimationConfig(true), /* ANIMATION_VARNISH_JUG */ 
+            new AnimationConfig(true), /* ANIMATION_RUST_JUG */ 
+            new AnimationConfig(true), /* ANIMATION_PLAYER_POUR_GREEN_MIX */ 
+            new AnimationConfig(true), /* ANIMATION_PLAYER_POUR_RED_MIX */ 
+            new AnimationConfig(true), /* ANIMATION_PLAYER_GRAB_FRONT */ 
+            new AnimationConfig(true), /* ANIMATION_ROACH_MOB */ 
+            new AnimationConfig(true), /* ANIMATION_GRAB_ROOSTER */ 
+            new AnimationConfig(true), /* ANIMATION_DELIVER_ROOSTER */ 
+            new AnimationConfig(true), /* ANIMATION_PLACE_ROOSTER_DOG_BOWL */ 
+            new AnimationConfig(false), /* ANIMATION_DOG_FIGHT_ROOSTER */ 
+            new AnimationConfig(false), /* ANIMATION_LAST */ 
+            /* > ATG 1 END < */
+        };
+
         public static bool IsTriggerSteady(AnimationTrigger trigger)
         {
             return trigger

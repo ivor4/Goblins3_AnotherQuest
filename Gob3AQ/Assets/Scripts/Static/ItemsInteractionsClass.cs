@@ -603,6 +603,12 @@ namespace Gob3AQ.Brain.ItemsInteraction
             MomentType.MOMENT_ANY, 
             new GameAction[1]{GameAction.ACTION_NONE}), 
 
+            new( /* UNCHAIN_DOG_FIGHT_ROOSTER */
+            true,false,false,new(GameEvent.EVENT_NONE, false), 
+            new GameEventCombi[1]{new(GameEvent.EVENT_DOG_FIGHTING_ROOSTER, false)}, 
+            MomentType.MOMENT_MORNING, 
+            new GameAction[1]{GameAction.ACTION_ANIMATION_DOG_FIGHT_ROOSTER}), 
+
             new( /* UNCHAIN_LAST */
             false,false,false,new(GameEvent.EVENT_NONE, false), 
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
@@ -1515,7 +1521,7 @@ namespace Gob3AQ.Brain.ItemsInteraction
             new( /* COND_USE_ROOSTER_DOG_BOWL */
             new GameEventCombi[2]{new(GameEvent.EVENT_DOG_FIGHTING_ROOSTER, true), new(GameEvent.EVENT_PANCHO_CAUGHT, false)}, 
             MomentType.MOMENT_MORNING,CharacterType.CHARACTER_MAIN,GameItem.ITEM_PICKABLE_ROOSTER_PANCHO,ItemInteractionType.INTERACTION_USE,"",
-            new GameAction[3]{GameAction.ACTION_ANIMATION_ROOSTER_PLACE_DOG_BOWL, GameAction.ACTION_EVENT_DOG_FIGHTING_ROOSTER, GameAction.ACTION_DIALOGUE_MAINCHAR_COMMENT_ROOSTER_DOG_FIGHT}), 
+            new GameAction[5]{GameAction.ACTION_ANIMATION_ROOSTER_PLACE_DOG_BOWL, GameAction.ACTION_EVENT_DOG_FIGHTING_ROOSTER, GameAction.ACTION_LOSE_PANCHO_ITEM, GameAction.ACTION_ANIMATION_DOG_FIGHT_ROOSTER, GameAction.ACTION_DIALOGUE_MAINCHAR_COMMENT_ROOSTER_DOG_FIGHT}), 
 
             new( /* COND_OBSERVE_DOG_BOWL */
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
@@ -5701,6 +5707,12 @@ namespace Gob3AQ.Brain.ItemsInteraction
             CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
             DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_SIMPLE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_MAINCHAR_COMMENT_ROOSTER_DOG_FIGHT,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_ANIMATION_DOG_FIGHT_ROOSTER */
+            false,ActionType.ACTION_TYPE_START_ANIMATION,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_DOG_FIGHT_ROOSTER,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
 
             new( /* ACTION_LAST */
             false,ActionType.ACTION_TYPE_NONE,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,

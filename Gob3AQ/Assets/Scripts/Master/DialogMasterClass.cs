@@ -2,6 +2,7 @@
 using Gob3AQ.FixedConfig;
 using Gob3AQ.GameElement.Animation;
 using Gob3AQ.GameMenu.UICanvas;
+using Gob3AQ.ResourceAnimationsAtlas;
 using Gob3AQ.ResourceDialogs;
 using Gob3AQ.ResourceDialogsAtlas;
 using Gob3AQ.VARMAP.DialogMaster;
@@ -582,16 +583,30 @@ namespace Gob3AQ.DialogMaster
 
                         director.Play(AnimationEndedCallback);
 
-                        VARMAP_DialogMaster.CHANGE_GAME_MODE(Game_Status.GAME_STATUS_PLAY_ANIMATION, out _);
+                        ref readonly AnimationConfig animationConfig = ref ResourceAnimationsAtlasClass.ANIMATION_CONFIGS[(int)animation_actual_performing];
+
+                        if (animationConfig.causesAnimationMode)
+                        {
+                            VARMAP_DialogMaster.CHANGE_GAME_MODE(Game_Status.GAME_STATUS_PLAY_ANIMATION, out _);
+                        }
                     }
                     break;
 
                 case AnimationTaskType.ANIMATION_STATE_WAITING_FOR_END:
-                    animation_actualTaskType = AnimationTaskType.ANIMATION_STATE_NONE;
-                    animation_actual_performing = GameAnimation.ANIMATION_NONE;
-                    VARMAP_DialogMaster.NOTIFY_ENDED_ACTION(NotifyAction.NOTIFY_ANIMATION);
+                    {
+                        GameAnimation prevAnimation = animation_actual_performing;
 
-                    VARMAP_DialogMaster.CHANGE_GAME_MODE(Game_Status.GAME_STATUS_PLAY, out _);
+                        animation_actualTaskType = AnimationTaskType.ANIMATION_STATE_NONE;
+                        animation_actual_performing = GameAnimation.ANIMATION_NONE;
+                        VARMAP_DialogMaster.NOTIFY_ENDED_ACTION(NotifyAction.NOTIFY_ANIMATION);
+
+                        ref readonly AnimationConfig animationConfig = ref ResourceAnimationsAtlasClass.ANIMATION_CONFIGS[(int)prevAnimation];
+
+                        if (animationConfig.causesAnimationMode)
+                        {
+                            VARMAP_DialogMaster.CHANGE_GAME_MODE(Game_Status.GAME_STATUS_PLAY, out _);
+                        }
+                    }
                     break;
 
                 default:

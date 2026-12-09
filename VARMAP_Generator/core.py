@@ -91,6 +91,7 @@ class CodeGenContext:
         self.sprite_atlas = ATGFile(config.SPRITE_ATLAS_PATH, 1)
         self.sound_atlas = ATGFile(config.SOUND_ATLAS_PATH, 1)
         self.room_atlas = ATGFile(config.ROOM_ATLAS_PATH, 1)
+        self.animations_atlas = ATGFile(config.ANIMATIONS_ATLAS_PATH, 1)
         
         self.modules = []
         self.module_lines = []

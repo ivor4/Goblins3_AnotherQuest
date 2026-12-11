@@ -83,6 +83,7 @@ namespace Gob3AQ.Brain.LevelOptions
             "SCENE_FISHERMEN_BHOOD",
             "SCENE_SLUM_FACTORY_BEHIND",
             "SCENE_TRUNK_CAR_FACTORY",
+            "SCENE_MOTOR_CAR_FACTORY",
             ""
         };
 
@@ -108,6 +109,7 @@ namespace Gob3AQ.Brain.LevelOptions
             {Room.UNDER_BED, Array.Empty<PrefabEnum>() },
             {Room.HIVE1_LAB, Array.Empty<PrefabEnum>() },
             {Room.TRUNK_CAR_FACTORY, Array.Empty<PrefabEnum>() },
+            {Room.MOTOR_CAR_FACTORY, Array.Empty<PrefabEnum>() },
         };
 
         private static readonly HashSet<Room> _ROOM_AVOIDS_DIALOG_ZOOM = new HashSet<Room>()
@@ -115,7 +117,8 @@ namespace Gob3AQ.Brain.LevelOptions
             Room.UNDER_BED,
             Room.HIVE1_LAB,
             Room.MAP_1,
-            Room.TRUNK_CAR_FACTORY
+            Room.TRUNK_CAR_FACTORY,
+            Room.MOTOR_CAR_FACTORY
         };
 
         private static readonly IReadOnlyDictionary<Room, float> _ROOM_ZOOM_Y_EXTRA_FACTOR = new Dictionary<Room, float>()

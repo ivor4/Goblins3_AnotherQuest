@@ -577,7 +577,7 @@ namespace Gob3AQ.Brain.ItemsInteraction
             true,false,false,new(GameEvent.EVENT_NONE, false), 
             new GameEventCombi[1]{new(GameEvent.EVENT_DOG_FIGHTING_ROOSTER, true)}, 
             MomentType.MOMENT_MORNING, 
-            new GameAction[4]{GameAction.ACTION_ANIMATE_BAD_DOG_BARK, GameAction.ACTION_ANIMATE_MAINCHAR_EVADE, GameAction.ACTION_MOVE_MAINCHAR_TO_FALLBACK_REME, GameAction.ACTION_DIALOGUE_MAINCHAR_EVADE_BAD_DOG}), 
+            new GameAction[5]{GameAction.ACTION_ANIMATE_BAD_DOG_BARK, GameAction.ACTION_ANIMATE_MAINCHAR_EVADE, GameAction.ACTION_MOVE_MAINCHAR_TO_FALLBACK_REME, GameAction.ACTION_DIALOGUE_MAINCHAR_EVADE_BAD_DOG, GameAction.ACTION_EVENT_BAD_DOG_SCARED_MAINCHAR}), 
 
             new( /* UNCHAIN_CAN_GET_THROUGH_DOG */
             true,false,false,new(GameEvent.EVENT_NONE, false), 
@@ -608,6 +608,12 @@ namespace Gob3AQ.Brain.ItemsInteraction
             new GameEventCombi[1]{new(GameEvent.EVENT_DOG_FIGHTING_ROOSTER, false)}, 
             MomentType.MOMENT_MORNING, 
             new GameAction[1]{GameAction.ACTION_ANIMATION_DOG_FIGHT_ROOSTER}), 
+
+            new( /* UNCHAIN_CAR_FACTORY_BONNET_OPENED */
+            true,false,false,new(GameEvent.EVENT_NONE, false), 
+            new GameEventCombi[1]{new(GameEvent.EVENT_CAR_FACTORY_BONNET_OPENED, false)}, 
+            MomentType.MOMENT_ANY, 
+            new GameAction[1]{GameAction.ACTION_ANIMATE_CAR_FACTORY_BONNET_OPENED}), 
 
             new( /* UNCHAIN_LAST */
             false,false,false,new(GameEvent.EVENT_NONE, false), 
@@ -1471,12 +1477,12 @@ namespace Gob3AQ.Brain.ItemsInteraction
             new( /* COND_USE_SOAP_HUSTLER */
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
             MomentType.MOMENT_MORNING,CharacterType.CHARACTER_MAIN,GameItem.ITEM_SOAP_PICKABLE,ItemInteractionType.INTERACTION_USE,"",
-            new GameAction[1]{GameAction.ACTION_DIALOGUE_HUSTLER_SOAP}), 
+            new GameAction[2]{GameAction.ACTION_ANIMATE_MAINCHAR_SET_STEADY_BACKWARDS, GameAction.ACTION_DIALOGUE_HUSTLER_SOAP}), 
 
             new( /* COND_USE_BROKEN_KEY_HUSTLER */
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
             MomentType.MOMENT_MORNING,CharacterType.CHARACTER_MAIN,GameItem.ITEM_PICKABLE_HIVE_KEY_BROKEN,ItemInteractionType.INTERACTION_USE,"",
-            new GameAction[1]{GameAction.ACTION_DIALOGUE_HUSTLER_OPTION_BROKEN_KEY}), 
+            new GameAction[2]{GameAction.ACTION_ANIMATE_MAINCHAR_SET_STEADY_BACKWARDS, GameAction.ACTION_DIALOGUE_HUSTLER_OPTION_BROKEN_KEY}), 
 
             new( /* COND_OBSERVE_BAD_DOG */
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
@@ -1527,6 +1533,21 @@ namespace Gob3AQ.Brain.ItemsInteraction
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
             MomentType.MOMENT_ANY,CharacterType.CHARACTER_MAIN,GameItem.ITEM_NONE,ItemInteractionType.INTERACTION_OBSERVE,"",
             new GameAction[1]{GameAction.ACTION_DIALOGUE_OBSERVE_DOG_BOWL}), 
+
+            new( /* COND_TAKE_BONNET_CLOSED */
+            new GameEventCombi[2]{new(GameEvent.EVENT_BATTERY_MISSION_STARTED, false), new(GameEvent.EVENT_CAR_FACTORY_BONNET_OPENED, true)}, 
+            MomentType.MOMENT_MORNING,CharacterType.CHARACTER_MAIN,GameItem.ITEM_NONE,ItemInteractionType.INTERACTION_TAKE,"",
+            new GameAction[4]{GameAction.ACTION_ANIMATE_MAINCHAR_PICKING_SIDE, GameAction.ACTION_EVENT_CAR_FACTORY_BONNET_OPENED, GameAction.ACTION_ANIMATE_CAR_FACTORY_BONNET_PRESET_STEADY_OPENED, GameAction.ACTION_ANIMATE_CAR_FACTORY_BONNET_OPEN}), 
+
+            new( /* COND_TAKE_BONNET_OPENED */
+            new GameEventCombi[2]{new(GameEvent.EVENT_BATTERY_MISSION_STARTED, false), new(GameEvent.EVENT_CAR_FACTORY_BONNET_OPENED, false)}, 
+            MomentType.MOMENT_MORNING,CharacterType.CHARACTER_MAIN,GameItem.ITEM_NONE,ItemInteractionType.INTERACTION_TAKE,"",
+            new GameAction[4]{GameAction.ACTION_ANIMATE_MAINCHAR_PICKING_SIDE, GameAction.ACTION_EVENT_CLEAR_CAR_FACTORY_BONNET_OPENED, GameAction.ACTION_ANIMATE_CAR_FACTORY_BONNET_PRESET_STEADY_CLOSED, GameAction.ACTION_ANIMATE_CAR_FACTORY_BONNET_CLOSE}), 
+
+            new( /* COND_OBSERVE_BONNET_OPENED */
+            new GameEventCombi[2]{new(GameEvent.EVENT_BATTERY_MISSION_STARTED, false), new(GameEvent.EVENT_CAR_FACTORY_BONNET_OPENED, false)}, 
+            MomentType.MOMENT_MORNING,CharacterType.CHARACTER_MAIN,GameItem.ITEM_NONE,ItemInteractionType.INTERACTION_OBSERVE,"",
+            new GameAction[1]{GameAction.ACTION_CHANGE_SCENE_MOTOR_CAR_FACTORY}), 
 
             new( /* COND_LAST */
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
@@ -2135,7 +2156,7 @@ namespace Gob3AQ.Brain.ItemsInteraction
             new ( /* ITEM_CAR_FACTORY_BONNET */
             NameType.NAME_CAR_BONNET,GameItemFamily.ITEM_FAMILY_TYPE_OBJECT,new(new HashSet<GameSprite>(1){GameSprite.SPRITE_BLANK}),
             GameSprite.SPRITE_BLANK,false,false,false,GameSprite.SPRITE_NONE,GamePickableItem.ITEM_PICK_NONE,DetailType.PREFAB_NONE,false,
-            new ActionConditions[2]{ActionConditions.COND_OBSERVE_NOT_INTERESTED_CAR, ActionConditions.COND_TAKE_NOT_INTERESTED_CAR}),
+            new ActionConditions[5]{ActionConditions.COND_OBSERVE_NOT_INTERESTED_CAR, ActionConditions.COND_TAKE_NOT_INTERESTED_CAR, ActionConditions.COND_TAKE_BONNET_CLOSED, ActionConditions.COND_TAKE_BONNET_OPENED, ActionConditions.COND_OBSERVE_BONNET_OPENED}),
 
             new ( /* ITEM_CAR_FACTORY_BOOT_LID */
             NameType.NAME_CAR_BOOT_LID,GameItemFamily.ITEM_FAMILY_TYPE_OBJECT,new(new HashSet<GameSprite>(1){GameSprite.SPRITE_CAR_FACTORY_BOOTLID_OPENED}),
@@ -5713,6 +5734,60 @@ namespace Gob3AQ.Brain.ItemsInteraction
             CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
             DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_DOG_FIGHT_ROOSTER,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_EVENT_BAD_DOG_SCARED_MAINCHAR */
+            false,ActionType.ACTION_TYPE_EVENT,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_BAD_DOG_SCARED_MAINCHAR, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_EVENT_CAR_FACTORY_BONNET_OPENED */
+            false,ActionType.ACTION_TYPE_EVENT,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_CAR_FACTORY_BONNET_OPENED, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_EVENT_CLEAR_CAR_FACTORY_BONNET_OPENED */
+            false,ActionType.ACTION_TYPE_EVENT,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_CAR_FACTORY_BONNET_OPENED, true)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_ANIMATE_CAR_FACTORY_BONNET_OPEN */
+            false,ActionType.ACTION_TYPE_TRIGGER_ITEM_ANIMATION,GameItem.ITEM_CAR_FACTORY_BONNET,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_ONE,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_ANIMATE_CAR_FACTORY_BONNET_CLOSE */
+            false,ActionType.ACTION_TYPE_TRIGGER_ITEM_ANIMATION,GameItem.ITEM_CAR_FACTORY_BONNET,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_TWO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_ANIMATE_CAR_FACTORY_BONNET_OPENED */
+            false,ActionType.ACTION_TYPE_TRIGGER_ITEM_ANIMATION,GameItem.ITEM_CAR_FACTORY_BONNET,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_ANIMATE_CAR_FACTORY_BONNET_PRESET_STEADY_OPENED */
+            false,ActionType.ACTION_TYPE_TRIGGER_ITEM_ANIMATION,GameItem.ITEM_CAR_FACTORY_BONNET,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"storeOnly",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_ANIMATE_CAR_FACTORY_BONNET_PRESET_STEADY_CLOSED */
+            false,ActionType.ACTION_TYPE_TRIGGER_ITEM_ANIMATION,GameItem.ITEM_CAR_FACTORY_BONNET,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_ANY,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_TWO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.ROOM_NONE,"storeOnly",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
+
+            new( /* ACTION_CHANGE_SCENE_MOTOR_CAR_FACTORY */
+            false,ActionType.ACTION_TYPE_SCENE_CHANGE,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,
+            CharacterType.CHARACTER_NONE,Memento.MEMENTO_NONE,
+            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)}, 
+            DecisionType.DECISION_NONE,MomentType.MOMENT_MORNING,DialogType.DIALOG_NONE,DialogOption.DIALOG_OPTION_NONE,DialogPhrase.PHRASE_NONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,GameAnimation.ANIMATION_NONE,GameSound.SOUND_NONE,Room.MOTOR_CAR_FACTORY,"initial",null,null,0,0,CustomFunction.CUSTOM_FUNCTION_NONE,CardGameID.CARD_GAME_NONE), 
 
             new( /* ACTION_LAST */
             false,ActionType.ACTION_TYPE_NONE,GameItem.ITEM_NONE,GameSprite.SPRITE_NONE,

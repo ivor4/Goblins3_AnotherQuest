@@ -59,6 +59,8 @@ namespace Gob3AQ.GameElement
         protected bool reverseFlipX;
         [SerializeField]
         protected bool startUnspawned;
+        [SerializeField]
+        private int sortingOrderOffset;
 
 
         public GameItem ItemID => itemID;
@@ -457,7 +459,7 @@ namespace Gob3AQ.GameElement
         protected virtual void UpdateSortingOrder()
         {
             /* Set sorting order based on its actual Y */
-            mySpriteRenderer.sortingOrder = -(int)(mySpriteRenderer.bounds.min.y * 1000);
+            mySpriteRenderer.sortingOrder = (- (int)(mySpriteRenderer.bounds.min.y * 1000)) + sortingOrderOffset;
         }
 
 

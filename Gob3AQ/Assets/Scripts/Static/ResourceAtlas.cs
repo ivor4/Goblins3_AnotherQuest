@@ -605,7 +605,7 @@ namespace Gob3AQ.ResourceAtlas
             new ReadOnlyHashSet<DetailType>(new HashSet<DetailType>(1){DetailType.PREFAB_NONE}), 
             new ReadOnlyHashSet<GameSound>(new HashSet<GameSound>(1){GameSound.MUSIC_SLUM_AND_FACTORY}), 
             new ReadOnlyHashSet<UnchainConditions>(new HashSet<UnchainConditions>(1){UnchainConditions.UNCHAIN_NONE}), 
-            new ReadOnlyHashSet<UnchainConditions>(new HashSet<UnchainConditions>(3){UnchainConditions.UNCHAIN_BAD_DOG_START_ARISE, UnchainConditions.UNCHAIN_CAR_FACTORY_BOOTLID_OPENED, UnchainConditions.UNCHAIN_DOG_FIGHT_ROOSTER}), 
+            new ReadOnlyHashSet<UnchainConditions>(new HashSet<UnchainConditions>(4){UnchainConditions.UNCHAIN_BAD_DOG_START_ARISE, UnchainConditions.UNCHAIN_CAR_FACTORY_BOOTLID_OPENED, UnchainConditions.UNCHAIN_DOG_FIGHT_ROOSTER, UnchainConditions.UNCHAIN_CAR_FACTORY_BONNET_OPENED}), 
             new ReadOnlyHashSet<UnchainConditions>(new HashSet<UnchainConditions>(1){UnchainConditions.UNCHAIN_NONE}) 
             ),
 
@@ -614,6 +614,18 @@ namespace Gob3AQ.ResourceAtlas
             new GameSound[1]{GameSound.MUSIC_SLUM_AND_FACTORY},
             new ReadOnlyHashSet<GameSprite>(new HashSet<GameSprite>(1){GameSprite.BACKGROUND_INSIDE_TRUNK_CAR_FACTORY}), 
             new ReadOnlyHashSet<GameItem>(new HashSet<GameItem>(2){GameItem.ITEM_GENERIC_DOOR1, GameItem.ITEM_CAR_BOOT_LID_WIRES}), 
+            new ReadOnlyHashSet<DetailType>(new HashSet<DetailType>(1){DetailType.PREFAB_NONE}), 
+            new ReadOnlyHashSet<GameSound>(new HashSet<GameSound>(1){GameSound.MUSIC_SLUM_AND_FACTORY}), 
+            new ReadOnlyHashSet<UnchainConditions>(new HashSet<UnchainConditions>(1){UnchainConditions.UNCHAIN_NONE}), 
+            new ReadOnlyHashSet<UnchainConditions>(new HashSet<UnchainConditions>(1){UnchainConditions.UNCHAIN_NONE}), 
+            new ReadOnlyHashSet<UnchainConditions>(new HashSet<UnchainConditions>(1){UnchainConditions.UNCHAIN_NONE}) 
+            ),
+
+            new( /* MOTOR_CAR_FACTORY */
+            new GameSprite[1]{GameSprite.BACKGROUND_INSIDE_MOTOR_CAR_FACTORY},
+            new GameSound[1]{GameSound.MUSIC_SLUM_AND_FACTORY},
+            new ReadOnlyHashSet<GameSprite>(new HashSet<GameSprite>(1){GameSprite.BACKGROUND_INSIDE_MOTOR_CAR_FACTORY}), 
+            new ReadOnlyHashSet<GameItem>(new HashSet<GameItem>(1){GameItem.ITEM_GENERIC_DOOR1}), 
             new ReadOnlyHashSet<DetailType>(new HashSet<DetailType>(1){DetailType.PREFAB_NONE}), 
             new ReadOnlyHashSet<GameSound>(new HashSet<GameSound>(1){GameSound.MUSIC_SLUM_AND_FACTORY}), 
             new ReadOnlyHashSet<UnchainConditions>(new HashSet<UnchainConditions>(1){UnchainConditions.UNCHAIN_NONE}), 

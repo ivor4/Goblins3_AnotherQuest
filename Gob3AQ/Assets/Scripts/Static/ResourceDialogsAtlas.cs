@@ -448,7 +448,7 @@ namespace Gob3AQ.ResourceDialogsAtlas
 
             new( /* DIALOG_HUSTLER */
             new GameItem[2]{GameItem.ITEM_PLAYER_MAIN, GameItem.ITEM_HUSTLER},
-            new DialogOption[3]{DialogOption.DIALOG_OPTION_HUSTLER_OFFER, DialogOption.DIALOG_OPTION_HUSTLER_BROKEN_KEY, DialogOption.DIALOG_OPTION_HUSTLER_GOODBYE}
+            new DialogOption[4]{DialogOption.DIALOG_OPTION_HUSTLER_OFFER, DialogOption.DIALOG_OPTION_HUSTLER_BROKEN_KEY, DialogOption.DIALOG_OPTION_DOG_COMPLAIN, DialogOption.DIALOG_OPTION_HUSTLER_GOODBYE}
             ),
 
             new( /* DIALOG_HUSTLER_SOAP */
@@ -1212,7 +1212,7 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new( /* DIALOG_OPTION_HUSTLER_SOAP */
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)},
             MomentType.MOMENT_ANY,
-            new GameAction[1]{GameAction.ACTION_NONE},
+            new GameAction[1]{GameAction.ACTION_ANIMATE_MAINCHAR_SET_STEADY_NORMAL},
             DialogType.DIALOG_NONE,false,
             new DialogPhrase[2]{DialogPhrase.PHRASE_USE_SOAP_HUSTLER_1, DialogPhrase.PHRASE_USE_SOAP_HUSTLER_2}
             ),
@@ -1222,6 +1222,13 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new GameAction[2]{GameAction.ACTION_EVENT_BATTERY_MISSION_STARTED, GameAction.ACTION_MEMENTO_SLUM_PEOPLE_4},
             DialogType.DIALOG_HUSTLER,false,
             new DialogPhrase[9]{DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_1, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_2, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_3, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_4, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_5, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_6, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_7, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_8, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_9}
+            ),
+            new( /* DIALOG_OPTION_DOG_COMPLAIN */
+            new GameEventCombi[2]{new(GameEvent.EVENT_BAD_DOG_SCARED_MAINCHAR, false), new(GameEvent.EVENT_BATTERY_TAKEN, true)},
+            MomentType.MOMENT_ANY,
+            new GameAction[1]{GameAction.ACTION_NONE},
+            DialogType.DIALOG_HUSTLER,false,
+            new DialogPhrase[2]{DialogPhrase.PHRASE_DOG_COMPLAIN_1, DialogPhrase.PHRASE_DOG_COMPLAIN_2}
             ),
             new( /* DIALOG_OPTION_LAST */
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)},
@@ -1733,6 +1740,8 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new(0,GameSound.SOUND_NOT_RETURNING_ROOSTER, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_TWO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_NOT_RETURNING_ROOSTER */ 
             new(0,GameSound.SOUND_OBSERVE_DOG_BOWL, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_TWO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_OBSERVE_DOG_BOWL */ 
             new(0,GameSound.SOUND_MAINCHAR_COMMENT_ROOSTER_DOG_FIGHT, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_TWO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_MAINCHAR_COMMENT_ROOSTER_DOG_FIGHT */ 
+            new(0,GameSound.SOUND_DOG_COMPLAIN_1, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DOG_COMPLAIN_1 */ 
+            new(1,GameSound.SOUND_DOG_COMPLAIN_2, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DOG_COMPLAIN_2 */ 
             new(0,GameSound.SOUND_NONE, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_LAST */ 
             /* > ATG 3 END < */
         };

@@ -53,6 +53,11 @@ namespace Gob3AQ.GameElement.SpritePolygonSwitcher
                 points = new(polyCollider.GetPath(0))
             };
 
+            if(states == null)
+            {
+                states = new List<PolygonSavedState>();
+            }
+
             states.Add(newState);
 
             EditorUtility.SetDirty(this);

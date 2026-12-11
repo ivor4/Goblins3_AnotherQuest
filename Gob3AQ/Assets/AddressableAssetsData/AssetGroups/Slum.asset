@@ -170,6 +170,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 262015da04c2a20448e3c16a691b889b
+    m_Address: SPRITE_ATLAS_MOTOR_CAR_FACTORY_0
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 266fadd5f1ba40a459ea0dc84c5024cb
     m_Address: SPRITE_ROOSTER_PANCHO_STEADY
     m_ReadOnly: 0
@@ -257,6 +262,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3954aa30bd560c540b3dffa4dfb649b2
     m_Address: FOREGROUND_FACTORY_BEHIND_POLE_3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3be72be6d23724843b5d2252bb05af58
+    m_Address: ANIMATION_CAR_FACTORY_BONNET_OPENED
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -355,8 +365,18 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 614ed7d5d12e2754089fe90557bdc7e8
+    m_Address: SOUND_DOG_COMPLAIN_2_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 63059be544084d54da0e8ad479afb426
     m_Address: SOUND_OBSERVE_CAR_FACTORY_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 64d04e321a2732045a25debcc6a21023
+    m_Address: SPRITE_CAR_FACTORY_BONNET_OPEN_ANIM
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -485,6 +505,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 895b87cd5c467744aa8fb263352f216d
+    m_Address: BACKGROUND_INSIDE_MOTOR_CAR_FACTORY
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 8a46f770a875c8b4faba1b4f39885e68
     m_Address: SPRITE_HUSTLER_STEADY
     m_ReadOnly: 0
@@ -522,6 +547,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 9a6aa6aceeb0e004dba325e911f9ee17
     m_Address: SPRITE_BAD_DOG_BARKING
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ab29d4bf44c09c4fbcbc960b0b5929a
+    m_Address: SCENE_MOTOR_CAR_FACTORY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -595,6 +625,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a7c067ee0fb589549a55b02dfcd48ec8
+    m_Address: ANIMATION_CAR_FACTORY_BONNET_CLOSING
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a7f37648ac7d2ed4fa0cb760a304263b
     m_Address: ANIMATION_ROOSTER_PANCHO_FLYING_LEFT_EXEC1_2
     m_ReadOnly: 0
@@ -607,6 +642,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: aa64d21255f1abb4189210ae906c4e28
     m_Address: SOUND_USE_BROKEN_KEY_HUSTLER_3_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aacf795aa217f2346bb26a664c58065a
+    m_Address: ANIMATION_CAR_FACTORY_BONNET_OPENING
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -642,6 +682,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b4070adcfb28cc846af2a7fe1386a7be
     m_Address: FOREGROUND_FACTORY_BEHIND_POLE_2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b5ac5bb0273db6f43a6bd2fee80d45f4
+    m_Address: ANIMATION_CAR_FACTORY_BONNET_CLOSED
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -702,6 +747,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c417c447696d652489b92b1a107eea4d
     m_Address: ANIMATION_HUSTLER_TALKING_EXIT
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c4d7eafab071e7243a5f8cbcbecfd2a4
+    m_Address: ANIMATOR_CAR_FACTORY_BONNET
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -792,6 +842,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: d53c48f64ff2b104b859aabdf3eff17d
     m_Address: ANIMATION_MATRIARCH_STEADY_LISTEN
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d5705fcdbf34b154f938eaf9cb78f4de
+    m_Address: SOUND_DOG_COMPLAIN_1_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

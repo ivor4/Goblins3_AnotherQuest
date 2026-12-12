@@ -448,7 +448,7 @@ namespace Gob3AQ.ResourceDialogsAtlas
 
             new( /* DIALOG_HUSTLER */
             new GameItem[2]{GameItem.ITEM_PLAYER_MAIN, GameItem.ITEM_HUSTLER},
-            new DialogOption[4]{DialogOption.DIALOG_OPTION_HUSTLER_OFFER, DialogOption.DIALOG_OPTION_HUSTLER_BROKEN_KEY, DialogOption.DIALOG_OPTION_DOG_COMPLAIN, DialogOption.DIALOG_OPTION_HUSTLER_GOODBYE}
+            new DialogOption[5]{DialogOption.DIALOG_OPTION_HUSTLER_OFFER, DialogOption.DIALOG_OPTION_HUSTLER_BROKEN_KEY, DialogOption.DIALOG_OPTION_HUSTLER_DOG_COMPLAIN, DialogOption.DIALOG_OPTION_HUSTLER_CLAMPS_COMPLAIN, DialogOption.DIALOG_OPTION_HUSTLER_GOODBYE}
             ),
 
             new( /* DIALOG_HUSTLER_SOAP */
@@ -1223,12 +1223,19 @@ namespace Gob3AQ.ResourceDialogsAtlas
             DialogType.DIALOG_HUSTLER,false,
             new DialogPhrase[9]{DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_1, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_2, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_3, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_4, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_5, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_6, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_7, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_8, DialogPhrase.PHRASE_USE_BROKEN_KEY_HUSTLER_9}
             ),
-            new( /* DIALOG_OPTION_DOG_COMPLAIN */
+            new( /* DIALOG_OPTION_HUSTLER_DOG_COMPLAIN */
             new GameEventCombi[2]{new(GameEvent.EVENT_BAD_DOG_SCARED_MAINCHAR, false), new(GameEvent.EVENT_BATTERY_TAKEN, true)},
             MomentType.MOMENT_ANY,
             new GameAction[1]{GameAction.ACTION_NONE},
             DialogType.DIALOG_HUSTLER,false,
             new DialogPhrase[2]{DialogPhrase.PHRASE_DOG_COMPLAIN_1, DialogPhrase.PHRASE_DOG_COMPLAIN_2}
+            ),
+            new( /* DIALOG_OPTION_HUSTLER_CLAMPS_COMPLAIN */
+            new GameEventCombi[2]{new(GameEvent.EVENT_TRIED_REMOVE_BATTERY, false), new(GameEvent.EVENT_BATTERY_TAKEN, true)},
+            MomentType.MOMENT_ANY,
+            new GameAction[1]{GameAction.ACTION_NONE},
+            DialogType.DIALOG_HUSTLER,false,
+            new DialogPhrase[2]{DialogPhrase.PHRASE_CLAMPS_COMPLAIN_1, DialogPhrase.PHRASE_CLAMPS_COMPLAIN_2}
             ),
             new( /* DIALOG_OPTION_LAST */
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)},
@@ -1742,6 +1749,9 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new(0,GameSound.SOUND_MAINCHAR_COMMENT_ROOSTER_DOG_FIGHT, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_TWO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_MAINCHAR_COMMENT_ROOSTER_DOG_FIGHT */ 
             new(0,GameSound.SOUND_DOG_COMPLAIN_1, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DOG_COMPLAIN_1 */ 
             new(1,GameSound.SOUND_DOG_COMPLAIN_2, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DOG_COMPLAIN_2 */ 
+            new(0,GameSound.SOUND_CLAMPS_COMPLAIN_1, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_CLAMPS_COMPLAIN_1 */ 
+            new(1,GameSound.SOUND_CLAMPS_COMPLAIN_2, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_CLAMPS_COMPLAIN_2 */ 
+            new(0,GameSound.SOUND_TRIED_TAKE_BATTERY_CLAMPS, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_TRIED_TAKE_BATTERY_CLAMPS */ 
             new(0,GameSound.SOUND_NONE, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_LAST */ 
             /* > ATG 3 END < */
         };

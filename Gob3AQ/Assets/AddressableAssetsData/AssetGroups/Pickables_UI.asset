@@ -535,6 +535,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8a0dd5208a357c04bb01a0844dc7668a
+    m_Address: SPRITE_PICKABLE_CAR_BATTERY
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 8dc8e16f3015a2a419c09e36b6fcd825
     m_Address: ANIMATION_GENERIC_STEADY5
     m_ReadOnly: 0

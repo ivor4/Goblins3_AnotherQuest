@@ -615,6 +615,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a3c9048e50e6f2242bf0a10bf19ffcf7
+    m_Address: SOUND_CLAMPS_COMPLAIN_2_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a3f5e79f32a116d4296e1582a7756440
     m_Address: SOUND_MATRIARCH_RECIPE_2_SPANISH
     m_ReadOnly: 0
@@ -745,6 +750,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c25d26b9a3d19624fb3fa3bbd8707a8d
+    m_Address: SOUND_CLAMPS_COMPLAIN_1_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c417c447696d652489b92b1a107eea4d
     m_Address: ANIMATION_HUSTLER_TALKING_EXIT
     m_ReadOnly: 0
@@ -792,6 +802,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: cd74816e2af78b94381bc5afcb13f4f8
     m_Address: SPRITE_ROOSTER_PANCHO_SCOUTING_ANIM
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ce1178c9490a07c4d8fda8ee7456fb13
+    m_Address: SOUND_TRIED_TAKE_BATTERY_CLAMPS_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

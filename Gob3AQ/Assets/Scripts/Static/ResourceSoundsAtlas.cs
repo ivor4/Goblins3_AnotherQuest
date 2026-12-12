@@ -491,6 +491,9 @@ namespace Gob3AQ.ResourceSoundsAtlas
             new(SoundEffect.EFFECT_NONE,"SOUND_BAD_DOG_BARKING_SINGLE"), /* SOUND_BAD_DOG_BARKING_SINGLE */ 
             new(SoundEffect.EFFECT_NONE,"SOUND_DOG_COMPLAIN_2_SPANISH"), /* SOUND_DOG_COMPLAIN_2 */ 
             new(SoundEffect.EFFECT_NONE,"SOUND_DOG_COMPLAIN_1_SPANISH"), /* SOUND_DOG_COMPLAIN_1 */ 
+            new(SoundEffect.EFFECT_NONE,"SOUND_CLAMPS_COMPLAIN_2_SPANISH"), /* SOUND_CLAMPS_COMPLAIN_2 */ 
+            new(SoundEffect.EFFECT_NONE,"SOUND_CLAMPS_COMPLAIN_1_SPANISH"), /* SOUND_CLAMPS_COMPLAIN_1 */ 
+            new(SoundEffect.EFFECT_NONE,"SOUND_TRIED_TAKE_BATTERY_CLAMPS_SPANISH"), /* SOUND_TRIED_TAKE_BATTERY_CLAMPS */ 
             new(SoundEffect.EFFECT_NONE,""), /* SOUND_LAST */ 
             /* > ATG 1 END < */
         };

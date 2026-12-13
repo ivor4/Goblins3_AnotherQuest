@@ -605,7 +605,7 @@ namespace Gob3AQ.ResourceAtlas
             new ReadOnlyHashSet<DetailType>(new HashSet<DetailType>(1){DetailType.PREFAB_NONE}), 
             new ReadOnlyHashSet<GameSound>(new HashSet<GameSound>(1){GameSound.MUSIC_SLUM_AND_FACTORY}), 
             new ReadOnlyHashSet<UnchainConditions>(new HashSet<UnchainConditions>(1){UnchainConditions.UNCHAIN_NONE}), 
-            new ReadOnlyHashSet<UnchainConditions>(new HashSet<UnchainConditions>(4){UnchainConditions.UNCHAIN_BAD_DOG_START_ARISE, UnchainConditions.UNCHAIN_CAR_FACTORY_BOOTLID_OPENED, UnchainConditions.UNCHAIN_DOG_FIGHT_ROOSTER, UnchainConditions.UNCHAIN_CAR_FACTORY_BONNET_OPENED}), 
+            new ReadOnlyHashSet<UnchainConditions>(new HashSet<UnchainConditions>(6){UnchainConditions.UNCHAIN_BAD_DOG_START_ARISE, UnchainConditions.UNCHAIN_CAR_FACTORY_BOOTLID_OPENED, UnchainConditions.UNCHAIN_DOG_FIGHT_ROOSTER, UnchainConditions.UNCHAIN_CAR_FACTORY_BONNET_OPENED, UnchainConditions.UNCHAIN_DOG_FIGHT_AFTERMATH_DOG, UnchainConditions.UNCHAIN_DOG_FIGHT_AFTERMATH_PANCHO}), 
             new ReadOnlyHashSet<UnchainConditions>(new HashSet<UnchainConditions>(1){UnchainConditions.UNCHAIN_NONE}) 
             ),
 
@@ -625,11 +625,11 @@ namespace Gob3AQ.ResourceAtlas
             new GameSprite[1]{GameSprite.BACKGROUND_INSIDE_MOTOR_CAR_FACTORY},
             new GameSound[1]{GameSound.MUSIC_SLUM_AND_FACTORY},
             new ReadOnlyHashSet<GameSprite>(new HashSet<GameSprite>(1){GameSprite.BACKGROUND_INSIDE_MOTOR_CAR_FACTORY}), 
-            new ReadOnlyHashSet<GameItem>(new HashSet<GameItem>(1){GameItem.ITEM_GENERIC_DOOR1}), 
+            new ReadOnlyHashSet<GameItem>(new HashSet<GameItem>(3){GameItem.ITEM_GENERIC_DOOR1, GameItem.ITEM_PICKABLE_CAR_BATTERY, GameItem.ITEM_BATTERY_CLAMP}), 
             new ReadOnlyHashSet<DetailType>(new HashSet<DetailType>(1){DetailType.PREFAB_NONE}), 
             new ReadOnlyHashSet<GameSound>(new HashSet<GameSound>(1){GameSound.MUSIC_SLUM_AND_FACTORY}), 
             new ReadOnlyHashSet<UnchainConditions>(new HashSet<UnchainConditions>(1){UnchainConditions.UNCHAIN_NONE}), 
-            new ReadOnlyHashSet<UnchainConditions>(new HashSet<UnchainConditions>(1){UnchainConditions.UNCHAIN_NONE}), 
+            new ReadOnlyHashSet<UnchainConditions>(new HashSet<UnchainConditions>(2){UnchainConditions.UNCHAIN_DESPAWN_BATTERY_CLAMPS, UnchainConditions.UNCHAIN_DESPAWN_BATTERY_CAR}), 
             new ReadOnlyHashSet<UnchainConditions>(new HashSet<UnchainConditions>(1){UnchainConditions.UNCHAIN_NONE}) 
             ),
 

@@ -30,6 +30,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0514e08ef5b21dd4b83bbbfc3c082c26
+    m_Address: SOUND_OBSERVE_CAR_BATTERY_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 07316cf8f2331ec49b67e47e808e5c73
     m_Address: ANIMATOR_ROOSTER_PANCHO
     m_ReadOnly: 0
@@ -310,6 +315,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 48bf9b85a70a8b941b11cf0ba96d467c
+    m_Address: SOUND_COMMENT_BATTERY_OUT_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 49b4753105d7e9b42815e5ddca5dd956
     m_Address: ANIMATION_ROOSTER_PANCHO_FLYING_LEFT_EXIT
     m_ReadOnly: 0
@@ -375,6 +385,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 637a5b9c89dbf374b81cc8d3fc8e5258
+    m_Address: TIMELINE_AFTER_FIGHT_ROOSTER_GRAB
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 64d04e321a2732045a25debcc6a21023
     m_Address: SPRITE_CAR_FACTORY_BONNET_OPEN_ANIM
     m_ReadOnly: 0
@@ -400,8 +415,18 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 68efa6f06651e2541ab5e75931cde9e7
+    m_Address: SPRITE_BAD_DOG_RESTING_ANIM
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 6a564893c8efa5a4f9da005dcd01d750
     m_Address: SOUND_MAINCHAR_COMMENT_ROOSTER_DOG_FIGHT_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d570f0465bb2f24b89678827360bbd5
+    m_Address: ANIMATION_BAD_DOG_RESTING
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -517,6 +542,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 8af7c663ac7611d479f9026b4925648f
     m_Address: SPRITE_ATLAS_TRUNK_CAR_FACTORY_0
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e784793c86d53f4f9a9fd2359e3f9ac
+    m_Address: SOUND_COMMENT_BATTERY_TERMINALS_OUT_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -755,6 +785,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c31887aaa09c88b46a924334bfd678c2
+    m_Address: SPRITE_CAR_BATTERY_CLAMPS_REMOVED
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c417c447696d652489b92b1a107eea4d
     m_Address: ANIMATION_HUSTLER_TALKING_EXIT
     m_ReadOnly: 0
@@ -767,6 +802,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c572ddcefcf53064e9088a623b539b56
     m_Address: SOUND_MAINCHAR_DELIVER_ROOSTER_TO_KIDS_1_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c5977422ddb6c744fb7b1c31ee867877
+    m_Address: SPRITE_CAR_BATTERY_REMOVED
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

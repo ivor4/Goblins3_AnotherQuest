@@ -289,14 +289,7 @@ namespace Gob3AQ.GraphicsMaster
                         Room actualRoom = VARMAP_GraphicsMaster.GET_ACTUAL_ROOM();
                         ref readonly RoomInfo roomInfo = ref ResourceAtlasClass.GetRoomInfo(actualRoom);
 
-                        if(LevelOptionsClass.GetRoomUsesDialogZoom(actualRoom))
-                        {
-                            zoomRoomAcceptsRecommended = true;
-                        }
-                        else
-                        {
-                            zoomRoomAcceptsRecommended = false;
-                        }
+                        zoomRoomAcceptsRecommended = LevelOptionsClass.GetRoomUsesDialogZoom(actualRoom);
 
                         zoomRoomRecommendedExtraYSize = LevelOptionsClass.GetRoomZoomYExtraFactor(actualRoom);
 
@@ -473,7 +466,7 @@ namespace Gob3AQ.GraphicsMaster
                 _mouseDraggingCamera = false;
             }
 
-            if ((!zoomActive) && ((timestamp - lastZoomChangeTimestamp) >= GameFixedConfig.CAMERA_AUTO_RECOMMENDED_TIMEOUT_MS))
+            if (zoomRoomAcceptsRecommended && (!zoomActive) && ((timestamp - lastZoomChangeTimestamp) >= GameFixedConfig.CAMERA_AUTO_RECOMMENDED_TIMEOUT_MS))
             {
                 VARMAP_GraphicsMaster.ACTIVATE_FORCED_ZOOM_MODE(false, default, 1,1);
             }

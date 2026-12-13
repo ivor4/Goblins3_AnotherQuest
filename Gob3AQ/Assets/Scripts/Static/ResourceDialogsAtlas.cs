@@ -448,7 +448,7 @@ namespace Gob3AQ.ResourceDialogsAtlas
 
             new( /* DIALOG_HUSTLER */
             new GameItem[2]{GameItem.ITEM_PLAYER_MAIN, GameItem.ITEM_HUSTLER},
-            new DialogOption[5]{DialogOption.DIALOG_OPTION_HUSTLER_OFFER, DialogOption.DIALOG_OPTION_HUSTLER_BROKEN_KEY, DialogOption.DIALOG_OPTION_HUSTLER_DOG_COMPLAIN, DialogOption.DIALOG_OPTION_HUSTLER_CLAMPS_COMPLAIN, DialogOption.DIALOG_OPTION_HUSTLER_GOODBYE}
+            new DialogOption[6]{DialogOption.DIALOG_OPTION_HUSTLER_OFFER, DialogOption.DIALOG_OPTION_HUSTLER_BROKEN_KEY, DialogOption.DIALOG_OPTION_HUSTLER_DOG_COMPLAIN, DialogOption.DIALOG_OPTION_HUSTLER_CLAMPS_COMPLAIN, DialogOption.DIALOG_OPTION_DIALOG_HUSTLER_GIVE_BATTERY, DialogOption.DIALOG_OPTION_HUSTLER_GOODBYE}
             ),
 
             new( /* DIALOG_HUSTLER_SOAP */
@@ -1196,7 +1196,7 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new DialogPhrase[2]{DialogPhrase.PHRASE_DIALOG_HUSTLER_INTRO_1, DialogPhrase.PHRASE_DIALOG_HUSTLER_INTRO_2}
             ),
             new( /* DIALOG_OPTION_HUSTLER_OFFER */
-            new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)},
+            new GameEventCombi[1]{new(GameEvent.EVENT_BATTERY_MISSION_STARTED, true)},
             MomentType.MOMENT_ANY,
             new GameAction[1]{GameAction.ACTION_NONE},
             DialogType.DIALOG_HUSTLER,false,
@@ -1217,7 +1217,7 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new DialogPhrase[2]{DialogPhrase.PHRASE_USE_SOAP_HUSTLER_1, DialogPhrase.PHRASE_USE_SOAP_HUSTLER_2}
             ),
             new( /* DIALOG_OPTION_HUSTLER_BROKEN_KEY */
-            new GameEventCombi[1]{new(GameEvent.EVENT_BATTERY_MISSION_STARTED, false)},
+            new GameEventCombi[2]{new(GameEvent.EVENT_BATTERY_MISSION_STARTED, false), new(GameEvent.EVENT_BATTERY_TAKEN, true)},
             MomentType.MOMENT_ANY,
             new GameAction[1]{GameAction.ACTION_MEMENTO_SLUM_PEOPLE_4},
             DialogType.DIALOG_HUSTLER,false,
@@ -1236,6 +1236,13 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new GameAction[1]{GameAction.ACTION_NONE},
             DialogType.DIALOG_HUSTLER,false,
             new DialogPhrase[2]{DialogPhrase.PHRASE_CLAMPS_COMPLAIN_1, DialogPhrase.PHRASE_CLAMPS_COMPLAIN_2}
+            ),
+            new( /* DIALOG_OPTION_DIALOG_HUSTLER_GIVE_BATTERY */
+            new GameEventCombi[2]{new(GameEvent.EVENT_BATTERY_TAKEN, false), new(GameEvent.EVENT_BATTERY_DELIVERED, true)},
+            MomentType.MOMENT_ANY,
+            new GameAction[5]{GameAction.ACTION_ANIMATE_MAINCHAR_PICKING_BACKWARDS, GameAction.ACTION_LOSE_ITEM_BATTERY, GameAction.ACTION_EVENT_BATTERY_DELIVERED, GameAction.ACTION_ANIMATE_HUSTLER_MAINPULATE, GameAction.ACTION_ANIMATE_MAINCHAR_SET_STEADY_NORMAL},
+            DialogType.DIALOG_NONE,false,
+            new DialogPhrase[4]{DialogPhrase.PHRASE_DIALOG_HUSTLER_GIVE_BATTERY_1, DialogPhrase.PHRASE_DIALOG_HUSTLER_GIVE_BATTERY_2, DialogPhrase.PHRASE_DIALOG_HUSTLER_GIVE_BATTERY_3, DialogPhrase.PHRASE_DIALOG_HUSTLER_GIVE_BATTERY_4}
             ),
             new( /* DIALOG_OPTION_LAST */
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)},
@@ -1755,6 +1762,10 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new(0,GameSound.SOUND_OBSERVE_CAR_BATTERY, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_OBSERVE_CAR_BATTERY */ 
             new(0,GameSound.SOUND_COMMENT_BATTERY_TERMINALS_OUT, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_COMMENT_BATTERY_TERMINALS_OUT */ 
             new(0,GameSound.SOUND_COMMENT_BATTERY_OUT, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_COMMENT_BATTERY_OUT */ 
+            new(0,GameSound.SOUND_DIALOG_HUSTLER_GIVE_BATTERY_1, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_HUSTLER_GIVE_BATTERY_1 */ 
+            new(1,GameSound.SOUND_DIALOG_HUSTLER_GIVE_BATTERY_2, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_HUSTLER_GIVE_BATTERY_2 */ 
+            new(0,GameSound.SOUND_DIALOG_HUSTLER_GIVE_BATTERY_3, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_HUSTLER_GIVE_BATTERY_3 */ 
+            new(1,GameSound.SOUND_DIALOG_HUSTLER_GIVE_BATTERY_4, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_HUSTLER_GIVE_BATTERY_4 */ 
             new(0,GameSound.SOUND_NONE, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_LAST */ 
             /* > ATG 3 END < */
         };

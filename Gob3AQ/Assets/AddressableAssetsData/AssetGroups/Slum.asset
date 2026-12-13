@@ -75,6 +75,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0e2f1f410de7f194f9fc88eeb81b59a2
+    m_Address: SOUND_DIALOG_HUSTLER_GIVE_BATTERY_1_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 103de3fb1bb05d7499e44f6c9120b67d
     m_Address: SPRITE_ROOSTER_PANCHO_CACKLE_ANIM
     m_ReadOnly: 0
@@ -207,6 +212,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 2cdbb0cce24a24947bc9822264d310a3
     m_Address: SOUND_SLUM_KIDS_LOOKING_FOR_1_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f1b2b66628141a49bb36e84ce40195b
+    m_Address: SOUND_DIALOG_HUSTLER_GIVE_BATTERY_3_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -355,6 +365,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5a3b863cfb566fd45a8bd127aeebc288
+    m_Address: SPRITE_HUSTLER_MANIPULATE
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 5a6fc851674c0f54dbfe0d7a00a0eb75
     m_Address: SCENE_SLUM_FACTORY_BEHIND
     m_ReadOnly: 0
@@ -462,6 +477,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 7604dbd2896514a4a97d339f4c6bb29b
     m_Address: ANIMATION_SLUM_KIDS_STEADY_LISTEN
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 765710ecb24553d4091c51b71d9b6857
+    m_Address: SOUND_DIALOG_HUSTLER_GIVE_BATTERY_4_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -760,6 +780,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd018f8da2c66614aa7c9a83c0d37205
+    m_Address: ANIMATION_HUSTLER_MANIPULATE
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: bdab8efe00abfff44bc9569ad9c8f6fc
     m_Address: ANIMATOR_SLUM_NEIGH_FACHADE
     m_ReadOnly: 0
@@ -1022,6 +1047,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: fb3cf7d5715f4c1449cc8a7c62addf45
     m_Address: SOUND_USE_BROKEN_KEY_HUSTLER_2_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fbf00ef2fbc2e5742bc43d381c25ff1d
+    m_Address: SOUND_DIALOG_HUSTLER_GIVE_BATTERY_2_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

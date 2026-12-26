@@ -235,7 +235,9 @@ namespace Gob3AQ.InputMaster
             if (_singleton == this)
             {
                 _singleton = null;
+                inputActions.Player.DoubleClick.performed -= ReceiveDoubleClickEvent;
                 inputActions.Disable();
+                inputActions.Dispose();
                 VARMAP_InputMaster.UNREG_GAMESTATUS(_GameStatusChanged);
             }
         }

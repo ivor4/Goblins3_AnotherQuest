@@ -600,9 +600,8 @@ namespace Gob3AQ.GraphicsMaster
             destTexture.ReadPixels(new Rect(0, 0, rt.width, rt.height), 0, 0);
             destTexture.Apply();
 
-            Destroy(rt);
-
             RenderTexture.active = prevCameraTarget;
+            Destroy(rt);
         }
 
         private void UpdateLoadingFadeProgress(ulong timestamp)

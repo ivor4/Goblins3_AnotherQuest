@@ -484,6 +484,8 @@ namespace Gob3AQ.GameElement
                     geExtension.OnExtensionDestroy();
                 }
             }
+
+            registered = false;
         }
 
         public virtual void OnAnimationStart(AnimatorStateInfo stateInfo)

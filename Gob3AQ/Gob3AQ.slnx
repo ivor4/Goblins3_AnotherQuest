@@ -1,6 +1,6 @@
 ﻿<Solution>
   <Project Path="GameCode.csproj" />
   <Project Path="EditModeTests.csproj" />
-  <Project Path="Assembly-CSharp.csproj" />
   <Project Path="PlayModeTests.csproj" />
+  <Project Path="EditorCode.csproj" />
 </Solution>

@@ -98,7 +98,7 @@ namespace Gob3AQ.VARMAP.Initialization
 
                         int variable_length = indexable.GetElemSize();
 
-                        Span<byte> variable_bytes = stackalloc byte[variable_length];
+                        Span<byte> variable_bytes = new byte[variable_length];
                         ReadOnlySpan<byte> bytes_read = variable_bytes;
                         indexable.ParseToBytes(ref variable_bytes);
 

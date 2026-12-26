@@ -1,6 +1,4 @@
 ﻿using System;
-using UnityEditor;
-using UnityEngine;
 
 namespace Gob3AQ.VARMAP.Types.Parsers
 {
@@ -12,7 +10,7 @@ namespace Gob3AQ.VARMAP.Types.Parsers
         }
         public static void CharacterType_ParseFromBytes(ref CharacterType value, ref ReadOnlySpan<byte> reader)
         {
-            value = (CharacterType)reader[0];
+            value = (CharacterType)(sbyte)reader[0];
         }
 
         public static void GamePickableItem_ParseToBytes(in GamePickableItem value, ref Span<byte> writer)

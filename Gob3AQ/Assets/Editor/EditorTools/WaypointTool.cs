@@ -1,13 +1,10 @@
 #if UNITY_EDITOR
-using Gob3AQ.ResourceAtlas;
 using Gob3AQ.Waypoint.Network;
-using Gob3AQ.Waypoint;
-using System.Collections;
+using Gob3AQEditor.Resource;
 using System.Collections.Generic;
 using UnityEditor;
 using UnityEditor.EditorTools;
 using UnityEngine;
-using UnityEngine.ResourceManagement.AsyncOperations;
 
 namespace Gob3AQ.Waypoint.WaypointTool
 {
@@ -251,7 +248,7 @@ namespace Gob3AQ.Waypoint.WaypointTool
 
         private WaypointClass CreateWaypoint(Vector3 position, string name)
         {
-            GameObject prefab = ResourceAtlasClass.GetPrefabForEditor(PrefabForEditorEnum.PREFAB_EDITOR_WAYPOINT);
+            GameObject prefab = EditorResourceAtlas.GetPrefabForEditor(PrefabForEditorEnum.PREFAB_EDITOR_WAYPOINT);
 
             GameObject wpgameobject = (GameObject)PrefabUtility.InstantiatePrefab(prefab);
             wpgameobject.transform.position = position;

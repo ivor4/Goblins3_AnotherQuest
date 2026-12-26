@@ -1,6 +1,4 @@
-﻿using UnityEditor;
-using UnityEngine;
-using Gob3AQ.VARMAP.Enum;
+﻿using Gob3AQ.VARMAP.Enum;
 
 namespace Gob3AQ.VARMAP.SaveData
 {

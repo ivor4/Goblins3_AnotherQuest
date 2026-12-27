@@ -2,6 +2,7 @@ using Gob3AQ.Brain.ItemsInteraction;
 using Gob3AQ.GameElement.Animation;
 using Gob3AQ.GameElement.SpritePolygonSwitcher;
 using Gob3AQ.ItemMaster;
+using Gob3AQ.Libs.Random;
 using Gob3AQ.ResourceAtlas;
 using Gob3AQ.ResourceSprites;
 using Gob3AQ.VARMAP.ItemMaster;
@@ -10,7 +11,6 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using Random = UnityEngine.Random;
 
 
 namespace Gob3AQ.GameElement.Item
@@ -78,9 +78,10 @@ namespace Gob3AQ.GameElement.Item
             {
                 ulong actualTimestamp = VARMAP_ItemMaster.GET_ELAPSED_TIME_MS();
                 programmedAnimationsRt = new ItemProgrammedAnimationRuntime[programmedAnimations.Count];
-                for (int i = 0; i < programmedAnimations.Count; i++) { 
-                    programmedAnimationsRt[i] = new ItemProgrammedAnimationRuntime(programmedAnimations[i],
-                        actualTimestamp - (ulong)Random.Range(0, (int)programmedAnimations[i].everyMs));
+                for (int i = 0; i < programmedAnimations.Count; i++) {
+                    ulong randomOffset = (ulong)GameRandom.Animations.NextInt(0, (int)programmedAnimations[i].everyMs);
+                    ulong initialTimestamp = actualTimestamp >= randomOffset ? actualTimestamp - randomOffset : 0UL;
+                    programmedAnimationsRt[i] = new ItemProgrammedAnimationRuntime(programmedAnimations[i], initialTimestamp);
                 }
             }
 

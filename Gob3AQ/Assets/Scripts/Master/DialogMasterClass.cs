@@ -2,6 +2,7 @@
 using Gob3AQ.FixedConfig;
 using Gob3AQ.GameElement.Animation;
 using Gob3AQ.GameMenu.UICanvas;
+using Gob3AQ.Libs.Random;
 using Gob3AQ.ResourceAnimationsAtlas;
 using Gob3AQ.ResourceDialogs;
 using Gob3AQ.ResourceDialogsAtlas;
@@ -518,20 +519,13 @@ namespace Gob3AQ.DialogMaster
 
             if (leftIndexes.Count == 0)
             {
-                /* Refill and reshuffle */
+                /* Refill and reshuffle (unbiased Fisher-Yates using isolated Dialogs core) */
                 for (byte i = 0; i < dialogOptionConfig.Phrases.Length; i++)
                 {
-                    int j = UnityEngine.Random.Range(0, 2);
-
-                    if (j == 0)
-                    {
-                        leftIndexes.Insert(0, i);
-                    }
-                    else
-                    {
-                        leftIndexes.Add(i);
-                    }
+                    leftIndexes.Add(i);
                 }
+
+                GameRandom.Dialogs.Shuffle(leftIndexes);
             }
             int lastIndex = leftIndexes.Count - 1;
             int optionIndex = leftIndexes[lastIndex];

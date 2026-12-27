@@ -7,6 +7,7 @@ using System.Collections.Generic;
 using Gob3AQ.GameElement.Item.Card;
 using Gob3AQ.CardGameAtlas;
 using Gob3AQ.Libs.Arith;
+using Gob3AQ.Libs.Random;
 using UnityEngine;
 using System.Runtime.InteropServices;
 
@@ -332,7 +333,7 @@ namespace Gob3AQ.CardMaster
             }
             else
             {
-                currentPlayer = (int)(UnityEngine.Random.value * numPlayers) % numPlayers;
+                currentPlayer = GameRandom.Cards.NextInt(0, numPlayers);
             }
 
             /* Animate to show first player */
@@ -770,7 +771,7 @@ namespace Gob3AQ.CardMaster
 
         private void Game_Action_AI_Easy(int player, ulong timestamp)
         {
-            int chosenIndex = UnityEngine.Random.Range(0, playerHandCards[player].Count);
+            int chosenIndex = GameRandom.Cards.NextInt(0, playerHandCards[player].Count);
             Game_Action_PlaceCard(player, chosenIndex, timestamp);
         }
 
@@ -1275,17 +1276,11 @@ namespace Gob3AQ.CardMaster
             {
                 if (!alreadyTakenCards.Contains((CardType)i))
                 {
-                    int position = Mathf.RoundToInt(UnityEngine.Random.value * remainingDeckCards.Count);
-                    if (position >= remainingDeckCards.Count)
-                    {
-                        remainingDeckCards.Add(CardInfo.GAME_CARDS[i]);
-                    }
-                    else
-                    {
-                        remainingDeckCards.Insert(position, CardInfo.GAME_CARDS[i]);
-                    }
+                    remainingDeckCards.Add(CardInfo.GAME_CARDS[i]);
                 }
             }
+
+            GameRandom.Cards.Shuffle(remainingDeckCards);
         }
 
         private bool IsCardInPlayerHand(CardClass instance, int player, out int handIndex)
@@ -1329,7 +1324,7 @@ namespace Gob3AQ.CardMaster
 
         private void PlayRandomCardPlaceSound()
         {
-            int soundIndex = UnityEngine.Random.Range(0, CARD_PLACE_SOUNDS.Count);
+            int soundIndex = GameRandom.Audio.NextInt(0, CARD_PLACE_SOUNDS.Count);
             VARMAP_CardMaster.PLAY_SOUND(
                 CARD_PLACE_SOUNDS[soundIndex], null, false);
         }

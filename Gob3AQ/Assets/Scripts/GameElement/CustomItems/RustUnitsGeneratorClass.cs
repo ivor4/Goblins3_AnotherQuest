@@ -1,4 +1,5 @@
 using Gob3AQ.ItemMaster;
+using Gob3AQ.Libs.Random;
 using Gob3AQ.ResourceAtlas;
 using Gob3AQ.VARMAP.ItemMaster;
 using Gob3AQ.VARMAP.Types;
@@ -128,13 +129,14 @@ namespace Gob3AQ.GameElement.Extension.RustUnitsGenerator
             {
                 for (int i = 0; i < MAX_UNITS; ++i)
                 {
-                    GameObject unit = Instantiate(prefab, transform.position, Quaternion.Euler(0f, 0f, 180f*((Random.value*2f) - 1f)));
+                    float initialAngle = GameRandom.Visuals.Range(-180f, 180f);
+                    GameObject unit = Instantiate(prefab, transform.position, Quaternion.Euler(0f, 0f, initialAngle));
                     unit.name = $"RustUnit_{i}";
-                    float scale = (Random.value * 0.75f) + 0.25f;
+                    float scale = GameRandom.Visuals.Range(0.25f, 1.0f);
                     unit.transform.localScale = new Vector3(scale * unit.transform.localScale.x, scale * unit.transform.localScale.y, 1.0f);
                     unit.SetActive(false);
                     unit_pool.Add(unit);
-                    x_delta.Add((Random.value*2f - 1f)*0.5f);
+                    x_delta.Add(GameRandom.Visuals.Range(-0.5f, 0.5f));
                 }
             }
         }

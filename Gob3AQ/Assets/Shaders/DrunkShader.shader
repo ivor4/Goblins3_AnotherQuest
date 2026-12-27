@@ -2,54 +2,84 @@ Shader "Custom/DrunkShader"
 {
     Properties
     {
-        _MainTex ("Texture", 2D) = "white" {}
         _DistortionStrength ("Amplitud", Range(0, 0.1)) = 0.02
         _Frequency ("Frecuencia", Range(0, 20)) = 5
         _Speed ("Velocidad", Range(0, 10)) = 1
         _ColorTint ("Color de Fade", Color) = (0.05, 0.547, 0.202, 0.106)
+        _TopBarCutoff ("Zona Juego Altura Normalizada", Range(0, 1)) = 0.9166
     }
+
     SubShader
     {
+        Tags
+        {
+            "RenderType" = "Opaque"
+            "RenderPipeline" = "UniversalPipeline"
+        }
+
+        Cull Off
+        ZWrite Off
+        ZTest Always
+
         Pass
         {
-            CGPROGRAM
-            #pragma vertex vert_img
-            #pragma fragment frag
-            #include "UnityCG.cginc"
+            Name "DrunkFullScreenPass"
 
-            sampler2D _MainTex;
-            float _DistortionStrength;
-            float _Frequency;
-            float _Speed;
-            fixed4 _ColorTint;
+            HLSLPROGRAM
+            #pragma vertex Vert
+            #pragma fragment Frag
+            #pragma target 2.0
 
-            fixed4 frag (v2f_img i) : SV_Target
+            #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
+            #include "Packages/com.unity.render-pipelines.core/Runtime/Utilities/Blit.hlsl"
+
+            CBUFFER_START(UnityPerMaterial)
+                float _DistortionStrength;
+                float _Frequency;
+                float _Speed;
+                half4 _ColorTint;
+                float _TopBarCutoff;
+            CBUFFER_END
+
+            half4 Frag(Varyings input) : SV_Target
             {
-                // Crear distorsión ondulatoria
-                float2 uv = i.uv;
+                UNITY_SETUP_STEREO_EYE_INDEX_POST_VERTEX(input);
 
-                if(i.uv.y > 0.9166f)
+                float2 baseUV = input.texcoord;
+
+                // Altura normalizada desde la parte inferior (0 = abajo, 1 = arriba) independiente de API grafica
+                #if UNITY_UV_STARTS_AT_TOP
+                    float screenYFromBottom = 1.0 - baseUV.y;
+                #else
+                    float screenYFromBottom = baseUV.y;
+                #endif
+
+                if (screenYFromBottom > _TopBarCutoff)
                 {
-                    fixed4 col = tex2D(_MainTex, uv);
-                    return col;
+                    return SAMPLE_TEXTURE2D_X(_BlitTexture, sampler_LinearClamp, baseUV);
                 }
-                else
+
+                // Distorsion ondulatoria simetrica sobre las coordenadas originales
+                float2 uv = baseUV;
+                uv.x += sin(baseUV.y * _Frequency + _Time.y * _Speed) * _DistortionStrength;
+                uv.y += cos(baseUV.x * _Frequency + _Time.y * _Speed) * _DistortionStrength;
+
+                #if UNITY_UV_STARTS_AT_TOP
+                    float distortedYFromBottom = 1.0 - uv.y;
+                #else
+                    float distortedYFromBottom = uv.y;
+                #endif
+
+                if (uv.x < 0.0 || uv.x > 1.0 || uv.y < 0.0 || uv.y > 1.0 || distortedYFromBottom > _TopBarCutoff)
                 {
-                    uv.x += sin(uv.y * _Frequency + _Time.y * _Speed) * _DistortionStrength;
-                    uv.y += cos(uv.x * _Frequency + _Time.y * _Speed) * _DistortionStrength;
-
-                    if(uv.x < 0.0f || uv.x > 1.0f || uv.y < 0.0f || uv.y > 0.9166f)
-                    {
-                        return fixed4(0.0f, 0.0f, 0.0f, 1.0f);
-                    }
-
-                    fixed4 col = tex2D(_MainTex, uv);
-                
-                    // Aplicar el color de "fade" (mezcla)
-                    return lerp(col, _ColorTint, _ColorTint.a);
+                    return half4(0.0h, 0.0h, 0.0h, 1.0h);
                 }
+
+                half4 col = SAMPLE_TEXTURE2D_X(_BlitTexture, sampler_LinearClamp, uv);
+                col.rgb = lerp(col.rgb, _ColorTint.rgb, _ColorTint.a);
+                return col;
             }
-            ENDCG
+            ENDHLSL
         }
     }
 }

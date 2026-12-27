@@ -1,5 +1,5 @@
 using System.Collections.Generic;
-using UnityEngine;
+using Gob3AQ.Libs.Random;
 using Gob3AQ.VARMAP.Config;
 
 namespace Gob3AQ.VARMAP.Safe
@@ -49,10 +49,10 @@ namespace Gob3AQ.VARMAP.Safe
         {
             FATALERROR = false;
             int totalIds = (int)VARMAP_Config.VARMAP_SAFE_SLOTS;
-  
-            Random.InitState(System.DateTime.Now.Millisecond);
 
-            actualTick = (uint)Random.Range(1, int.MaxValue);
+            GameRandom.ReseedWithEntropy(RandomDomain.Safety);
+
+            actualTick = GameRandom.Safety.NextNonZeroUInt();
 
 
             if (VARMAP_Config.VARMAP_SAFE_RUBISH_BIN_SIZE > (VARMAP_Config.VARMAP_SAFE_SLOTS + 1))
@@ -71,7 +71,7 @@ namespace Gob3AQ.VARMAP.Safe
 
                 for (uint i = 0; i < VARMAP_Config.VARMAP_SAFE_RUBISH_BIN_SIZE; i++)
                 {
-                    RUBISH_BIN[i] = (uint)Random.Range(int.MinValue, int.MaxValue);
+                    RUBISH_BIN[i] = GameRandom.Safety.NextUInt();
                     free_slots.Add(i);
                 }
             }
@@ -93,9 +93,9 @@ namespace Gob3AQ.VARMAP.Safe
             {
                 if (usedBinSlots < VARMAP_Config.VARMAP_SAFE_SLOTS)
                 {
-                    uint randomnum = (uint)Random.Range(int.MinValue, int.MaxValue);
+                    uint randomnum = GameRandom.Safety.NextUInt();
 
-                    candidateSlotIndex = (int)(randomnum % free_slots.Count);
+                    candidateSlotIndex = GameRandom.Safety.NextInt(0, free_slots.Count);
                     candidateSlot = free_slots[candidateSlotIndex];
 
                     RUBISH_BIN[candidateSlot] = randomnum;
@@ -128,10 +128,10 @@ namespace Gob3AQ.VARMAP.Safe
 
             oldslotu = id_to_slot[id];
 
-            randomval = (uint)Random.Range(int.MinValue, int.MaxValue);
+            randomval = GameRandom.Safety.NextUInt();
 
             /* Get a new slot position in memory for new value */
-            newslotindex = (int)(randomval % free_slots.Count);
+            newslotindex = GameRandom.Safety.NextInt(0, free_slots.Count);
             candidateSlot = free_slots[newslotindex];
 
             /* Remove from free slots */
@@ -154,7 +154,7 @@ namespace Gob3AQ.VARMAP.Safe
             /* Change another different value in order to loggers see three involved variables */
             if (highSecurity)
             {
-                newslotindex = (int)((randomval^oldslotu) % free_slots.Count);
+                newslotindex = GameRandom.Safety.NextInt(0, free_slots.Count);
                 candidateSlot = free_slots[newslotindex];
                 RUBISH_BIN[candidateSlot] = securedValue^(~RUBISH_BIN[candidateSlot]);
             }
@@ -201,7 +201,7 @@ namespace Gob3AQ.VARMAP.Safe
 
         public static void IncrementTick()
         {
-            actualTick = (uint)Random.Range(1, int.MaxValue);
+            actualTick = GameRandom.Safety.NextNonZeroUInt();
         }
     }
 }

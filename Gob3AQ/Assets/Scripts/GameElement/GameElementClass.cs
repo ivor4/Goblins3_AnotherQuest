@@ -466,23 +466,21 @@ namespace Gob3AQ.GameElement
 
         public virtual void VirtualDestroy()
         {
-            SetAvailable(false);
-            SetClickable(false);
-            SetMotion(false);
-            SetVisible(false);
-
-            topParent.SetActive(false);
-
-            VARMAP_ItemMaster.UNREG_GAMESTATUS(ChangedGameStatus);
-
             if (registered)
             {
+                SetAvailable(false);
+                SetClickable(false);
+                SetMotion(false);
+                SetVisible(false);
+
+                topParent.SetActive(false);
+
+                VARMAP_ItemMaster.UNREG_GAMESTATUS(ChangedGameStatus);
+
+            
                 VARMAP_ItemMaster.ITEM_REGISTER(false, this);
 
-                if(geExtension != null)
-                {
-                    geExtension.OnExtensionDestroy();
-                }
+                geExtension?.OnExtensionDestroy();
             }
 
             registered = false;

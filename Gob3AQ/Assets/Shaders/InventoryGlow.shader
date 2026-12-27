@@ -8,7 +8,7 @@ Shader "Custom/2D Outline Vertex"
     {
         Tags { "RenderType"="Transparent" "Queue"="Transparent" }
         LOD 100
-        Cull Back // Importante: dibujar ambos lados del mesh
+        Cull Back
 
         // ===================================
         // PASS 1: EL BORDE BLANCO (Escalado)
@@ -16,7 +16,7 @@ Shader "Custom/2D Outline Vertex"
 
         Pass
         {
-            ZWrite Off // No escribir en el Z-Buffer, dibujar "detr·s"
+            ZWrite Off // No escribir en el Z-Buffer, dibujar "detr√°s"
             Blend SrcAlpha OneMinusSrcAlpha // Para que se vea la transparencia del sprite
 
             CGPROGRAM
@@ -52,7 +52,7 @@ Shader "Custom/2D Outline Vertex"
             {
                 fixed4 col = tex2D(_MainTex, i.uv);
                 col.rgb = _OutlineColor.rgb; // Cambiamos el color al del borde
-                clip(col.a - 0.5); // Solo dibujar pÌxeles con suficiente opacidad
+                clip(col.a - 0.5); // Solo dibujar p√≠xeles con suficiente opacidad
                 return col; // Siempre pinta del color del borde
             }
             ENDCG

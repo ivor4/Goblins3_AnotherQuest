@@ -39,7 +39,6 @@ namespace Gob3AQ.GraphicsMaster
         private Bounds _mouseScreenZoneLimit;
 
         private Camera mainCamera;
-        private CameraEffectsClass cameraEffects;
         private Transform mainCameraTransform;
         private GameObject background;
         private SpriteRenderer background_spr;
@@ -71,8 +70,6 @@ namespace Gob3AQ.GraphicsMaster
         private bool mouseWheelZoomDirectionUp;
         private ulong mouseWheelZoomStartTime;
         private float mouseWheelZoomStartOrthoSize;
-
-        private bool prevEffect;
 
 
         public static void ZoomSubscriptionService(bool subscribe, ZOOM_CHANGED_DELEGATE callback)
@@ -171,7 +168,6 @@ namespace Gob3AQ.GraphicsMaster
         {
             mainCamera = Camera.main;
             mainCameraTransform = mainCamera.transform;
-            cameraEffects = mainCamera.GetComponent<CameraEffectsClass>();
 
             uicanvas_cls = UICanvas.GetComponent<UICanvasClass>();
 
@@ -253,7 +249,6 @@ namespace Gob3AQ.GraphicsMaster
                     break;
                 case Game_Status.GAME_STATUS_PLAY:
                     ExecuteUpdatePlay(in mouse, in keys, actualTimestamp);
-                    UpdateCameraEffects();
                     break;
                 default:
                     break;
@@ -271,6 +266,9 @@ namespace Gob3AQ.GraphicsMaster
                 VARMAP_GraphicsMaster.UNREG_GAMESTATUS(_GameStatusChanged);
                 VARMAP_GraphicsMaster.UNREG_PICKABLE_ITEM_CHOSEN(_OnPickedItemChanged);
                 VARMAP_GraphicsMaster.UNREG_USER_INPUT_INTERACTION(_OnUserInputInteractionChanged);
+
+                Destroy(gameSnapshot);
+                Destroy(gameSnapshot_sprite);
             }
         }
 
@@ -515,51 +513,7 @@ namespace Gob3AQ.GraphicsMaster
             return roi;
         }
 
-        private void UpdateCameraEffects()
-        {
-            GameEventCombi flatEventCombi = new GameEventCombi(GameEvent.EVENT_NONE, false);
-            Span<GameEventCombi> eventCombi = MemoryMarshal.CreateSpan(ref flatEventCombi, 1);
-
-            eventCombi[0] = new GameEventCombi(GameEvent.EVENT_DRUNK_STATE, false);
-
-            VARMAP_GraphicsMaster.IS_EVENT_COMBI_OCCURRED(eventCombi, out bool drunk);
-
-
-
-            if (drunk)
-            {
-                eventCombi[0] = new GameEventCombi(GameEvent.EVENT_BEER_THIRD_ROUND, false);
-                VARMAP_GraphicsMaster.IS_EVENT_COMBI_OCCURRED(eventCombi, out bool drunk3);
-                eventCombi[0] = new GameEventCombi(GameEvent.EVENT_BEER_SECOND_ROUND, false);
-                VARMAP_GraphicsMaster.IS_EVENT_COMBI_OCCURRED(eventCombi, out bool drunk2);
-
-                if(drunk3)
-                {
-                    cameraEffects.ActivateDrunkEffect(3);
-                }
-                else if(drunk2)
-                {
-                    cameraEffects.ActivateDrunkEffect(2);
-                }
-                else
-                {
-                    cameraEffects.ActivateDrunkEffect(1);
-                }
-
-                prevEffect = true;
-
-            }
-            else if(VARMAP_GraphicsMaster.GET_ACTUAL_ROOM() is >= Room.DREAM_1_CORRIDOR and <= Room.DREAM_1_KITCHEN_NIGHT)
-            {
-                cameraEffects.ActivateDreamEffect();
-                prevEffect = true;
-            }
-            else if(prevEffect)
-            {
-                prevEffect = false;
-                cameraEffects.DeactivateEffects();
-            }
-        }
+   
 
         private void UpdateCursorBaseSprite()
         {
@@ -683,8 +637,6 @@ namespace Gob3AQ.GraphicsMaster
                 switch (newval)
                 {
                     case Game_Status.GAME_STATUS_CHANGING_ROOM:
-                        cameraEffects.DeactivateEffects();
-                        prevEffect = false;
                         _mouseDraggingCamera = false;
                         isPickableSelected = false;
                         isDoorHovered = false;

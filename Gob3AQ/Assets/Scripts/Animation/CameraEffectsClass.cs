@@ -42,8 +42,11 @@ public class CameraEffectsClass : MonoBehaviour
     private void Start()
     {
         activeEffectType = ActiveEffectType.ACTIVE_EFFECT_NONE;
+        _ = activeEffectType;
+        _ = drunkForce;
     }
 
+#if (false)
     private void OnRenderImage(RenderTexture source, RenderTexture destination)
     {
         switch(activeEffectType)
@@ -65,4 +68,5 @@ public class CameraEffectsClass : MonoBehaviour
                 break;
         }
     }
+#endif
 }

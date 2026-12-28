@@ -60,7 +60,7 @@ namespace Gob3AQ.Waypoint.WaypointTool
 
             if (GUILayout.Button("Attach all Waypoints", GUILayout.Width(200)))
             {
-                Object[] waypoints = FindObjectsByType(typeof(WaypointClass), FindObjectsSortMode.None);
+                Object[] waypoints = FindObjectsByType(typeof(WaypointClass));
                 List<WaypointClass> waypoint_list = new(waypoints.Length);
 
                 for(int i=0;i < waypoints.Length; i++)

@@ -53,17 +53,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Gob3AQ.SoundMaster.SoundMasterClass
   musicSource: {fileID: 5916767147447528150}
   pooledSources:
-  - {fileID: 4697110157504784534}
-  - {fileID: 3435351911829451295}
-  - {fileID: 5925042761498544551}
-  - {fileID: 4048265277724689683}
+  - {fileID: 7085152661278442743}
+  - {fileID: 923284511206432382}
+  - {fileID: 8161933181504136646}
+  - {fileID: 1968824903420209522}
   - {fileID: 925430346839081701}
   - {fileID: 5634290772949181134}
   normalMixer: {fileID: 24300002, guid: be25ff518129c4a4b9679258c6eaf6f4, type: 2}
   echoMixer: {fileID: -6163381814930955602, guid: be25ff518129c4a4b9679258c6eaf6f4, type: 2}
   chorusMixer: {fileID: 1201158788993081881, guid: be25ff518129c4a4b9679258c6eaf6f4, type: 2}
-  musicMixer: {fileID: 0}
-  reverbmixer: {fileID: 0}
+  musicMixer: {fileID: 3579877995639622772, guid: be25ff518129c4a4b9679258c6eaf6f4, type: 2}
+  reverbmixer: {fileID: -7498063816538895480, guid: be25ff518129c4a4b9679258c6eaf6f4, type: 2}
 --- !u!1001 &825440771292965450
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -255,9 +255,9 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 613414aab16a0cc429c2b0a401367921, type: 3}
---- !u!1 &4697110157504784534 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7366045774778918117, guid: 613414aab16a0cc429c2b0a401367921, type: 3}
+--- !u!82 &7085152661278442743 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 4991549251909519492, guid: 613414aab16a0cc429c2b0a401367921, type: 3}
   m_PrefabInstance: {fileID: 2816455486055206003}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &7714963228665904916 stripped
@@ -322,9 +322,9 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 613414aab16a0cc429c2b0a401367921, type: 3}
---- !u!1 &5925042761498544551 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7366045774778918117, guid: 613414aab16a0cc429c2b0a401367921, type: 3}
+--- !u!82 &8161933181504136646 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 4991549251909519492, guid: 613414aab16a0cc429c2b0a401367921, type: 3}
   m_PrefabInstance: {fileID: 3747145957845249346}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &8649031266806111781 stripped
@@ -461,9 +461,9 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5478349094945665895, guid: 613414aab16a0cc429c2b0a401367921, type: 3}
   m_PrefabInstance: {fileID: 5302322008677897978}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &3435351911829451295 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7366045774778918117, guid: 613414aab16a0cc429c2b0a401367921, type: 3}
+--- !u!82 &923284511206432382 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 4991549251909519492, guid: 613414aab16a0cc429c2b0a401367921, type: 3}
   m_PrefabInstance: {fileID: 5302322008677897978}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &6779923260451774966
@@ -528,8 +528,8 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5478349094945665895, guid: 613414aab16a0cc429c2b0a401367921, type: 3}
   m_PrefabInstance: {fileID: 6779923260451774966}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &4048265277724689683 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7366045774778918117, guid: 613414aab16a0cc429c2b0a401367921, type: 3}
+--- !u!82 &1968824903420209522 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 4991549251909519492, guid: 613414aab16a0cc429c2b0a401367921, type: 3}
   m_PrefabInstance: {fileID: 6779923260451774966}
   m_PrefabAsset: {fileID: 0}

@@ -15,8 +15,7 @@ namespace Gob3AQ.EditorTools.EnumSafety
     {
         Check,
         NumericToString,
-        StringToNumeric,
-        MigrateLegacyToSafe
+        StringToNumeric
     }
 
     public enum EnumSafetySeverity
@@ -89,7 +88,6 @@ namespace Gob3AQ.EditorTools.EnumSafety
     public static class EnumSafetyTool
     {
         private const string PlayAnimationSoundMethodName = nameof(SoundEventClass.PlayAnimationSound);
-        private const string SafeSuffix = "Safe";
         private const int MaxRecursionDepth = 8;
 
         private static readonly Dictionary<Type, Dictionary<string, int>> EnumNameToIntCache = new();
@@ -442,7 +440,6 @@ namespace Gob3AQ.EditorTools.EnumSafety
                             break;
 
                         case EnumSafetyOperation.NumericToString:
-                        case EnumSafetyOperation.MigrateLegacyToSafe:
                             if (string.IsNullOrEmpty(currentEnumName))
                             {
                                 report.Issues.Add(new EnumSafetyIssue
@@ -629,11 +626,8 @@ namespace Gob3AQ.EditorTools.EnumSafety
                     SerializedProperty safeProp = FindChildProperty(rootSo, parentProp, field.Name);
                     if (safeProp == null) continue;
 
-                    SerializedProperty legacyProp = FindMatchingLegacyProperty(type, field, enumType, false, rootSo, parentProp);
-
                     if (ProcessSafeEnumProperty(
                         safeProp,
-                        legacyProp,
                         enumType,
                         assetKind,
                         assetPath,
@@ -656,53 +650,12 @@ namespace Gob3AQ.EditorTools.EnumSafety
 
                     if (TryGetSafeEnumType(elemType, out Type elemEnumType))
                     {
-                        SerializedProperty legacyArrayProp = FindMatchingLegacyProperty(type, field, elemEnumType, true, rootSo, parentProp);
-
-                        if (operation == EnumSafetyOperation.MigrateLegacyToSafe && legacyArrayProp != null && legacyArrayProp.isArray)
-                        {
-                            if (MigrateLegacyArrayToSafeArray(
-                                legacyArrayProp,
-                                arrayProp,
-                                elemEnumType,
-                                assetKind,
-                                assetPath,
-                                hierarchyPath,
-                                componentName,
-                                report))
-                            {
-                                modified = true;
-                            }
-                            continue;
-                        }
-
-                        if (operation == EnumSafetyOperation.Check && legacyArrayProp != null && legacyArrayProp.isArray)
-                        {
-                            if (legacyArrayProp.arraySize != arrayProp.arraySize)
-                            {
-                                report.Issues.Add(new EnumSafetyIssue
-                                {
-                                    Severity = EnumSafetySeverity.Warning,
-                                    AssetKind = assetKind,
-                                    AssetPath = assetPath,
-                                    HierarchyPath = hierarchyPath,
-                                    ComponentName = componentName,
-                                    PropertyPath = arrayProp.propertyPath,
-                                    Message = $"Phase 1 legacy array '{legacyArrayProp.name}' size ({legacyArrayProp.arraySize}) != SafeEnum array '{arrayProp.name}' size ({arrayProp.arraySize}). Run Phase 1 Migration."
-                                });
-                            }
-                        }
-
                         for (int idx = 0; idx < arrayProp.arraySize; idx++)
                         {
                             SerializedProperty elemProp = arrayProp.GetArrayElementAtIndex(idx);
-                            SerializedProperty legacyElemProp =
-                                (legacyArrayProp != null && legacyArrayProp.isArray && idx < legacyArrayProp.arraySize)
-                                    ? legacyArrayProp.GetArrayElementAtIndex(idx)
-                                    : null;
 
                             if (ProcessSafeEnumProperty(
                                 elemProp,
-                                legacyElemProp,
                                 elemEnumType,
                                 assetKind,
                                 assetPath,
@@ -768,50 +721,8 @@ namespace Gob3AQ.EditorTools.EnumSafety
             return modified;
         }
 
-        private static bool MigrateLegacyArrayToSafeArray(
-            SerializedProperty legacyArrayProp,
-            SerializedProperty safeArrayProp,
-            Type enumType,
-            EnumSafetyAssetKind assetKind,
-            string assetPath,
-            string hierarchyPath,
-            string componentName,
-            EnumSafetyReport report)
-        {
-            bool modified = false;
-            int targetSize = legacyArrayProp.arraySize;
-
-            if (safeArrayProp.arraySize != targetSize)
-            {
-                safeArrayProp.arraySize = targetSize;
-                modified = true;
-            }
-
-            for (int i = 0; i < targetSize; i++)
-            {
-                SerializedProperty legacyElem = legacyArrayProp.GetArrayElementAtIndex(i);
-                SerializedProperty safeElem = safeArrayProp.GetArrayElementAtIndex(i);
-
-                if (MigrateSingleLegacyToSafe(
-                    legacyElem,
-                    safeElem,
-                    enumType,
-                    assetKind,
-                    assetPath,
-                    hierarchyPath,
-                    componentName,
-                    report))
-                {
-                    modified = true;
-                }
-            }
-
-            return modified;
-        }
-
         private static bool ProcessSafeEnumProperty(
             SerializedProperty safeProp,
-            SerializedProperty legacyProp,
             Type enumType,
             EnumSafetyAssetKind assetKind,
             string assetPath,
@@ -821,24 +732,6 @@ namespace Gob3AQ.EditorTools.EnumSafety
             bool isWrite,
             EnumSafetyReport report)
         {
-            if (operation == EnumSafetyOperation.MigrateLegacyToSafe)
-            {
-                if (legacyProp == null)
-                {
-                    return false;
-                }
-
-                return MigrateSingleLegacyToSafe(
-                    legacyProp,
-                    safeProp,
-                    enumType,
-                    assetKind,
-                    assetPath,
-                    hierarchyPath,
-                    componentName,
-                    report);
-            }
-
             SerializedProperty valueProp = safeProp.FindPropertyRelative("value");
             SerializedProperty nameProp = safeProp.FindPropertyRelative("name");
             if (valueProp == null || nameProp == null)
@@ -866,22 +759,6 @@ namespace Gob3AQ.EditorTools.EnumSafety
                         componentName,
                         safeProp.propertyPath,
                         report);
-
-                    // Phase 1 coexistence check: verify legacy field still agrees with SafeEnum.value
-                    if (legacyProp != null && legacyProp.intValue != intVal)
-                    {
-                        string legacyName = Enum.GetName(enumType, legacyProp.intValue) ?? "UNDEFINED";
-                        report.Issues.Add(new EnumSafetyIssue
-                        {
-                            Severity = EnumSafetySeverity.Warning,
-                            AssetKind = assetKind,
-                            AssetPath = assetPath,
-                            HierarchyPath = hierarchyPath,
-                            ComponentName = componentName,
-                            PropertyPath = safeProp.propertyPath,
-                            Message = $"Phase 1 divergence: legacy '{legacyProp.name}'={legacyProp.intValue} ('{legacyName}') != '{safeProp.name}'.value={intVal} ('{currentEnumName ?? "UNDEFINED"}'). Run Phase 1 Migration."
-                        });
-                    }
                     return false;
 
                 case EnumSafetyOperation.NumericToString:
@@ -955,61 +832,6 @@ namespace Gob3AQ.EditorTools.EnumSafety
             }
 
             return false;
-        }
-
-        private static bool MigrateSingleLegacyToSafe(
-            SerializedProperty legacyProp,
-            SerializedProperty safeProp,
-            Type enumType,
-            EnumSafetyAssetKind assetKind,
-            string assetPath,
-            string hierarchyPath,
-            string componentName,
-            EnumSafetyReport report)
-        {
-            SerializedProperty valueProp = safeProp.FindPropertyRelative("value");
-            SerializedProperty nameProp = safeProp.FindPropertyRelative("name");
-            if (valueProp == null || nameProp == null) return false;
-
-            report.FieldsChecked++;
-
-            int legacyInt = legacyProp.intValue;
-            string resolvedName = Enum.GetName(enumType, legacyInt);
-
-            if (string.IsNullOrEmpty(resolvedName))
-            {
-                report.Issues.Add(new EnumSafetyIssue
-                {
-                    Severity = EnumSafetySeverity.Error,
-                    AssetKind = assetKind,
-                    AssetPath = assetPath,
-                    HierarchyPath = hierarchyPath,
-                    ComponentName = componentName,
-                    PropertyPath = safeProp.propertyPath,
-                    Message = $"Legacy field '{legacyProp.propertyPath}' has undefined numeric value {legacyInt} for {enumType.Name}."
-                });
-                resolvedName = string.Empty;
-            }
-
-            bool changed = false;
-            if (valueProp.intValue != legacyInt)
-            {
-                valueProp.intValue = legacyInt;
-                changed = true;
-            }
-
-            if (!string.Equals(nameProp.stringValue, resolvedName, StringComparison.Ordinal))
-            {
-                nameProp.stringValue = resolvedName;
-                changed = true;
-            }
-
-            if (changed)
-            {
-                report.FieldsModified++;
-            }
-
-            return changed;
         }
 
         private static void ValidatePair(
@@ -1087,46 +909,6 @@ namespace Gob3AQ.EditorTools.EnumSafety
         #endregion
 
         #region Reflection & Enum Helpers
-
-        private static SerializedProperty FindMatchingLegacyProperty(
-            Type declaringOwnerType,
-            FieldInfo safeField,
-            Type enumType,
-            bool isCollection,
-            SerializedObject rootSo,
-            SerializedProperty parentProp)
-        {
-            if (!safeField.Name.EndsWith(SafeSuffix, StringComparison.Ordinal) || safeField.Name.Length <= SafeSuffix.Length)
-            {
-                return null;
-            }
-
-            string legacyName = safeField.Name.Substring(0, safeField.Name.Length - SafeSuffix.Length);
-            List<FieldInfo> fields = GetUnitySerializedFields(declaringOwnerType);
-
-            for (int i = 0; i < fields.Count; i++)
-            {
-                FieldInfo f = fields[i];
-                if (!string.Equals(f.Name, legacyName, StringComparison.Ordinal)) continue;
-
-                if (!isCollection)
-                {
-                    if (f.FieldType == enumType)
-                    {
-                        return FindChildProperty(rootSo, parentProp, legacyName);
-                    }
-                }
-                else
-                {
-                    if (TryGetCollectionElementType(f.FieldType, out Type legacyElemType) && legacyElemType == enumType)
-                    {
-                        return FindChildProperty(rootSo, parentProp, legacyName);
-                    }
-                }
-            }
-
-            return null;
-        }
 
         private static SerializedProperty FindChildProperty(SerializedObject rootSo, SerializedProperty parentProp, string fieldName)
         {

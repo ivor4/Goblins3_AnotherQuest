@@ -15,9 +15,6 @@ namespace Gob3AQ.GameElement.MapPoint
     public class MapPointClass : GameElementClass
     {
         [SerializeField]
-        private Room _roomLeadTo;
-
-        [SerializeField]
         private SafeEnum<Room> _roomLeadToSafe;
 
         [SerializeField]
@@ -32,7 +29,7 @@ namespace Gob3AQ.GameElement.MapPoint
         {
             base.Awake();
 
-            _doorInfo = new DoorInfo(_roomLeadTo, _waypointLeadTo);
+            _doorInfo = new DoorInfo(_roomLeadToSafe.Value, _waypointLeadTo);
 
             topParent = gameObject;
             topParentTransform = topParent.transform;
@@ -69,9 +66,9 @@ namespace Gob3AQ.GameElement.MapPoint
                 actualWaypoint = exposedWaypoint;
             }
 
-            VARMAP_ItemMaster.DOOR_REGISTER(itemID, true, in _doorInfo);
+            VARMAP_ItemMaster.DOOR_REGISTER(ItemID, true, in _doorInfo);
 
-            InteractionUsage usage = InteractionUsage.CreateCrossDoor(CharacterType.CHARACTER_BLANK, itemID, actualWaypoint);
+            InteractionUsage usage = InteractionUsage.CreateCrossDoor(CharacterType.CHARACTER_BLANK, ItemID, actualWaypoint);
             VARMAP_ItemMaster.PEEK_ITEM(in usage, out InteractionUsageOutcome outcome);
 
             /* Doors work in inverse way */
@@ -93,7 +90,7 @@ namespace Gob3AQ.GameElement.MapPoint
         {
             base.VirtualDestroy();
 
-            VARMAP_ItemMaster.DOOR_REGISTER(itemID, false, in _doorInfo);
+            VARMAP_ItemMaster.DOOR_REGISTER(ItemID, false, in _doorInfo);
         }
     }
 }

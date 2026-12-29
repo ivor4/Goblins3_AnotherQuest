@@ -8,7 +8,6 @@ namespace Gob3AQ.GameElement.Notification
     public class SoundMarker : Marker, INotification
     {
         public PropertyName id => new PropertyName("SoundMarker");
-        public GameSound sound;
         public SafeEnum<GameSound> soundSafe;
     }
 }

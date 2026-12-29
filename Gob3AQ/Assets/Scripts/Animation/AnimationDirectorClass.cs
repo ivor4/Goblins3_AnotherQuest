@@ -14,9 +14,6 @@ namespace Gob3AQ.GameElement.Animation
     public class AnimationDirectorClass : MonoBehaviour, INotificationReceiver
     {
         [SerializeField]
-        private GameAnimation ownedAnimation;
-
-        [SerializeField]
         private SafeEnum<GameAnimation> ownedAnimationSafe;
 
         private PlayableDirector director;
@@ -26,7 +23,7 @@ namespace Gob3AQ.GameElement.Animation
         {
             if (director.state == PlayState.Paused)
             {
-                switch (ownedAnimation)
+                switch (ownedAnimationSafe.Value)
                 {
                     case GameAnimation.ANIMATION_PLAYER_POUR_GREEN_MIX:
                     case GameAnimation.ANIMATION_PLAYER_POUR_RED_MIX:
@@ -58,13 +55,13 @@ namespace Gob3AQ.GameElement.Animation
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         private void Start()
         {
-            VARMAP_DialogMaster.DIRECTOR_REGISTER(ownedAnimation, this, true);
+            VARMAP_DialogMaster.DIRECTOR_REGISTER(ownedAnimationSafe.Value, this, true);
         }
 
 
         private void OnDestroy()
         {
-            VARMAP_DialogMaster.DIRECTOR_REGISTER(ownedAnimation, this, false);
+            VARMAP_DialogMaster.DIRECTOR_REGISTER(ownedAnimationSafe.Value, this, false);
         }
 
         public void OnNotify(Playable origin, INotification notification, object context)
@@ -74,11 +71,11 @@ namespace Gob3AQ.GameElement.Animation
 
             if (notification is SoundMarker soundMarker)
             {
-                VARMAP_DialogMaster.PLAY_SOUND(soundMarker.sound, null, false);
+                VARMAP_DialogMaster.PLAY_SOUND(soundMarker.soundSafe.Value, null, false);
             }
             else if(notification is SoundStopMarker soundStopMarker)
             {
-                VARMAP_DialogMaster.STOP_SOUND(soundStopMarker.sound);
+                VARMAP_DialogMaster.STOP_SOUND(soundStopMarker.soundSafe.Value);
             }
             else if(notification is ZoomMarker zoomMarker)
             {

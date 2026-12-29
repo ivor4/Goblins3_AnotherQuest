@@ -19,9 +19,7 @@ namespace Gob3AQ.GameElement.Item
     public struct ItemProgrammedAnimation
     {
         public ulong everyMs;
-        public AnimationTrigger conditionActualTrigger;
         public SafeEnum<AnimationTrigger> conditionActualTriggerSafe;
-        public AnimationTrigger destTrigger;
         public SafeEnum<AnimationTrigger> destTriggerSafe;
     }
 
@@ -50,9 +48,6 @@ namespace Gob3AQ.GameElement.Item
 
         [SerializeField]
         private List<ItemProgrammedAnimation> programmedAnimations;
-
-        [SerializeField]
-        private AnimationTrigger startingTrigger;
 
         [SerializeField]
         private SafeEnum<AnimationTrigger> startingTriggerSafe;
@@ -189,7 +184,7 @@ namespace Gob3AQ.GameElement.Item
                 mySpriteRenderer.flipX = waypoints_infos[actualWaypoint].FlipXForAction ^ reverseFlipX;
             }
 
-            ref readonly ItemInfo itemInfo = ref ItemsInteractionsClass.GetItemInfo(itemID);
+            ref readonly ItemInfo itemInfo = ref ItemsInteractionsClass.GetItemInfo(ItemID);
 
             loaded = true;
 
@@ -200,9 +195,9 @@ namespace Gob3AQ.GameElement.Item
             }
             else
             {
-                if (startingTrigger != AnimationTrigger.ANIMATION_TRIGGER_ZERO)
+                if (startingTriggerSafe.Value != AnimationTrigger.ANIMATION_TRIGGER_ZERO)
                 {
-                    PerformAnimation(startingTrigger, null, null, false, null, false);
+                    PerformAnimation(startingTriggerSafe.Value, null, null, false, null, false);
                     ExecuteQueuedTrigger();
                 }
             }
@@ -260,7 +255,7 @@ namespace Gob3AQ.GameElement.Item
             {
                 ref ItemProgrammedAnimationRuntime rt = ref programmedAnimationsRt[i];
 
-                if (rt.progAnim.conditionActualTrigger != actualAnimationTrigger)
+                if (rt.progAnim.conditionActualTriggerSafe.Value != actualAnimationTrigger)
                 {
                     /* Add delay */
                     rt.lastTimestampMs += delta;
@@ -271,7 +266,7 @@ namespace Gob3AQ.GameElement.Item
 
                 rt.lastTimestampMs = actualTimestamp;
 
-                PerformAnimation(rt.progAnim.destTrigger, null, null, false, null, false);
+                PerformAnimation(rt.progAnim.destTriggerSafe.Value, null, null, false, null, false);
                 chosenOne = true;
             }
 

@@ -16,9 +16,6 @@ namespace Gob3AQ.GameElement.SpriteMaskedMimic
     public class SpriteMaskedMimicClass : MonoBehaviour
     {
         [SerializeField]
-        private GameItem mimicTargetItem;
-
-        [SerializeField]
         private SafeEnum<GameItem> mimicTargetItemSafe;
 
         [SerializeField]
@@ -99,7 +96,7 @@ namespace Gob3AQ.GameElement.SpriteMaskedMimic
         {
             VARMAP_ItemMaster.OBTAIN_SCENARIO_ITEMS(out _levelItems);
 
-            if (_levelItems.TryGetValue(mimicTargetItem, out GameElementClass targetInstance))
+            if (_levelItems.TryGetValue(mimicTargetItemSafe.Value, out GameElementClass targetInstance))
             {
                 mimicTarget = targetInstance.transform.parent.gameObject;
                 targetSpriteRenderer = mimicTarget.GetComponent<SpriteRenderer>();
@@ -108,7 +105,7 @@ namespace Gob3AQ.GameElement.SpriteMaskedMimic
             }
             else
             {
-                Debug.LogError($"SpriteMaskedMimicClass: Target item {mimicTargetItem} not found in level items.");
+                Debug.LogError($"SpriteMaskedMimicClass: Target item {mimicTargetItemSafe.Value} not found in level items.");
             }
         }
 

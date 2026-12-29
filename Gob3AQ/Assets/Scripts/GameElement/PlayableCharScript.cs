@@ -20,12 +20,9 @@ namespace Gob3AQ.GameElement.PlayableChar
     {
         /* Fields */
         [SerializeField]
-        private CharacterType charType;
-
-        [SerializeField]
         private SafeEnum<CharacterType> charTypeSafe;
 
-        public CharacterType CharType => charType;
+        public CharacterType CharType => charTypeSafe.Value;
 
 
         private static readonly int BlurID = Shader.PropertyToID("_BlurAmount");
@@ -126,13 +123,13 @@ namespace Gob3AQ.GameElement.PlayableChar
 
         protected override void ReachedWaypointFunction(int wp_index, bool isFinal)
         {
-            VARMAP_PlayerMaster.PLAYER_WAYPOINT_UPDATE(charType, wp_index, isFinal);
+            VARMAP_PlayerMaster.PLAYER_WAYPOINT_UPDATE(CharType, wp_index, isFinal);
             exposedWaypoint = wp_index;
         }
 
         protected override void StartingNewSegment(ulong walkTime_ms, Bounds finalBounds)
         {
-            if(VARMAP_PlayerMaster.GET_PLAYER_SELECTED() == charType)
+            if(VARMAP_PlayerMaster.GET_PLAYER_SELECTED() == CharType)
             {
                 VARMAP_PlayerMaster.CHANGE_RECOMMENDED_ZOOM(in finalBounds, Math.Max(4000, walkTime_ms*4));
             }
@@ -155,7 +152,7 @@ namespace Gob3AQ.GameElement.PlayableChar
 
             if (!loadOk) return false;
 
-            ref readonly WaypointIdTupleStruct wpTuple = ref VARMAP_PlayerMaster.GET_ELEM_PLAYER_ACTUAL_WAYPOINT((int)charType);
+            ref readonly WaypointIdTupleStruct wpTuple = ref VARMAP_PlayerMaster.GET_ELEM_PLAYER_ACTUAL_WAYPOINT((int)CharType);
 
             int wpStartIndex;
 
@@ -165,11 +162,11 @@ namespace Gob3AQ.GameElement.PlayableChar
 
                 if(wpStartIndex == -1)
                 {
-                    Debug.LogError($"PlayableCharScript: Waypoint tag '{wpTuple.tag}' not found for character '{charType}'");
+                    Debug.LogError($"PlayableCharScript: Waypoint tag '{wpTuple.tag}' not found for character '{CharType}'");
                 }
                 else
                 {
-                    VARMAP_PlayerMaster.PLAYER_WAYPOINT_UPDATE(charType, wpStartIndex, false);
+                    VARMAP_PlayerMaster.PLAYER_WAYPOINT_UPDATE(CharType, wpStartIndex, false);
                 }
             }
             else
@@ -186,7 +183,7 @@ namespace Gob3AQ.GameElement.PlayableChar
             PresetProgrammedPathStruct(actualWaypoint);
             SetSize(waypoints_infos[actualWaypoint].CharacterSizeFactor);
 
-            VARMAP_PlayerMaster.PLAYER_WAYPOINT_UPDATE(charType, actualWaypoint, false);
+            VARMAP_PlayerMaster.PLAYER_WAYPOINT_UPDATE(CharType, actualWaypoint, false);
 
             mySpriteRenderer.flipX = waypoints_infos[actualWaypoint].FlipXForAction;
 

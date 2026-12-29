@@ -10,9 +10,6 @@ namespace Gob3AQ.GameMenu.DetailActiveElem
     public class DetailActiveElemScript : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler, IPointerClickHandler
     {
         [SerializeField]
-        private GameItem item;
-
-        [SerializeField]
         private SafeEnum<GameItem> itemSafe;
 
         private DISPLAYED_ITEM_CLICK _call_click;
@@ -23,20 +20,20 @@ namespace Gob3AQ.GameMenu.DetailActiveElem
             if (eventData.button == PointerEventData.InputButton.Left)
             {
                 eventData.Use();
-                _call_click?.Invoke(item);
+                _call_click?.Invoke(itemSafe.Value);
             }
         }
 
         public void OnPointerEnter(PointerEventData eventData)
         {
             eventData.Use();
-            _call_hover?.Invoke(item, true);
+            _call_hover?.Invoke(itemSafe.Value, true);
         }
 
         public void OnPointerExit(PointerEventData eventData)
         {
             eventData.Use();
-            _call_hover?.Invoke(item, false);
+            _call_hover?.Invoke(itemSafe.Value, false);
         }
 
 

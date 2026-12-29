@@ -28,13 +28,7 @@ namespace Gob3AQ.Waypoint
         private WaypointReachability reachability;
 
         [SerializeField]
-        private UnchainConditions[] crossingConditions;
-
-        [SerializeField]
         private SafeEnum<UnchainConditions>[] crossingConditionsSafe;
-
-        [SerializeField]
-        private UnchainConditions[] actionOnStepConditions;
 
         [SerializeField]
         private SafeEnum<UnchainConditions>[] actionOnStepConditionsSafe;
@@ -61,7 +55,36 @@ namespace Gob3AQ.Waypoint
 
         public WaypointInfo GetWaypointInfo(WaypointSolution solution)
         {
-            return new WaypointInfo(transform.position, reachability, solution, characterSizeFactor, stopCharacterOnAction, crossingConditions, actionOnStepConditions, flipXForAction, wpTag);
+            return new WaypointInfo(
+                transform.position,
+                reachability,
+                solution,
+                characterSizeFactor,
+                stopCharacterOnAction,
+                ExtractConditions(crossingConditionsSafe),
+                ExtractConditions(actionOnStepConditionsSafe),
+                flipXForAction,
+                wpTag);
+        }
+
+        /// <summary>
+        /// Should be called only on Awake (generates alloc)
+        /// </summary>
+        /// <param name="source"></param>
+        /// <returns></returns>
+        private static UnchainConditions[] ExtractConditions(SafeEnum<UnchainConditions>[] source)
+        {
+            if (source == null || source.Length == 0)
+            {
+                return Array.Empty<UnchainConditions>();
+            }
+
+            UnchainConditions[] result = new UnchainConditions[source.Length];
+            for (int i = 0; i < source.Length; i++)
+            {
+                result[i] = source[i].Value;
+            }
+            return result;
         }
 
 

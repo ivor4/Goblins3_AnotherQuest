@@ -15,7 +15,6 @@ namespace Gob3AQ.GameElement.SpritePolygonSwitcher
         [Serializable]
         public struct PolygonSavedState
         {
-            public AnimationTrigger trigger;
             public SafeEnum<AnimationTrigger> triggerSafe;
             public List<Vector2> points;
         }
@@ -38,7 +37,7 @@ namespace Gob3AQ.GameElement.SpritePolygonSwitcher
             _stateDict.Clear();
             foreach (var state in states)
             {
-                _stateDict[state.trigger] = state;
+                _stateDict[state.triggerSafe.Value] = state;
             }
         }
 
@@ -50,7 +49,6 @@ namespace Gob3AQ.GameElement.SpritePolygonSwitcher
 
             PolygonSavedState newState = new PolygonSavedState
             {
-                trigger = AnimationTrigger.ANIMATION_TRIGGER_ZERO,
                 triggerSafe = new SafeEnum<AnimationTrigger>(AnimationTrigger.ANIMATION_TRIGGER_ZERO),
                 points = new(polyCollider.GetPath(0))
             };

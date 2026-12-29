@@ -14,9 +14,6 @@ namespace Gob3AQ.GameElement.Item.Door
     public class DoorClass : GameElementClass
     {
         [SerializeField]
-        private Room _roomLeadTo;
-
-        [SerializeField]
         private SafeEnum<Room> _roomLeadToSafe;
 
         [SerializeField]
@@ -36,7 +33,7 @@ namespace Gob3AQ.GameElement.Item.Door
             myRigidbody = topParent.GetComponent<Rigidbody2D>();
             spritePolygonSwitcher = topParent.GetComponent<SpritePolygonSwitcherClass>();
 
-            _doorInfo = new DoorInfo(_roomLeadTo, _waypointLeadTo);
+            _doorInfo = new DoorInfo(_roomLeadToSafe.Value, _waypointLeadTo);
 
             SetVisible_Internal(false);
             SetClickable_Internal(false);
@@ -47,7 +44,7 @@ namespace Gob3AQ.GameElement.Item.Door
         {
             base.Start();
 
-            VARMAP_ItemMaster.DOOR_REGISTER(itemID, true, in _doorInfo);
+            VARMAP_ItemMaster.DOOR_REGISTER(ItemID, true, in _doorInfo);
 
             /* Execute on next Update */
             _ = StartCoroutine(Execute_Loading());
@@ -57,7 +54,7 @@ namespace Gob3AQ.GameElement.Item.Door
         {
             base.VirtualDestroy();
 
-            VARMAP_ItemMaster.DOOR_REGISTER(itemID, false, in _doorInfo);
+            VARMAP_ItemMaster.DOOR_REGISTER(ItemID, false, in _doorInfo);
         }
 
 
@@ -98,7 +95,7 @@ namespace Gob3AQ.GameElement.Item.Door
             }
 
             loaded = true;
-            ref readonly ItemInfo itemInfo = ref ItemsInteractionsClass.GetItemInfo(itemID);
+            ref readonly ItemInfo itemInfo = ref ItemsInteractionsClass.GetItemInfo(ItemID);
 
             /* Set to default sprite if no animator */
             if (itemInfo.defaultSprite != GameSprite.SPRITE_NONE)

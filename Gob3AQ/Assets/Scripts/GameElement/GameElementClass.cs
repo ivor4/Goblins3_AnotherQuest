@@ -42,9 +42,6 @@ namespace Gob3AQ.GameElement
 
 
         [SerializeField]
-        protected GameItem itemID;
-
-        [SerializeField]
         protected SafeEnum<GameItem> itemIDSafe;
 
         [SerializeField]
@@ -66,7 +63,7 @@ namespace Gob3AQ.GameElement
         private int sortingOrderOffset;
 
 
-        public GameItem ItemID => itemID;
+        public GameItem ItemID => itemIDSafe.Value;
 
         public Collider2D My2DCollider => myCollider;
         public Rigidbody2D MyRigidbody2D => myRigidbody;
@@ -138,13 +135,13 @@ namespace Gob3AQ.GameElement
             isUnspawned = false;
             isUnclickable = false;
 
-            ref readonly ItemInfo itemInfo = ref ItemsInteractionsClass.GetItemInfo(itemID);
+            ref readonly ItemInfo itemInfo = ref ItemsInteractionsClass.GetItemInfo(ItemID);
             labelName = ResourceDialogsClass.GetName(itemInfo.name);
             gameElementFamily = itemInfo.family;
 
             geExtension = GetComponent<IGameElementExtension>();
 
-            hoverInfo = new(itemID, gameElementFamily, labelName, exposedWaypoint, hoverPriority, false);
+            hoverInfo = new(ItemID, gameElementFamily, labelName, exposedWaypoint, hoverPriority, false);
         }
 
         protected virtual void Start()
@@ -456,7 +453,7 @@ namespace Gob3AQ.GameElement
             var compound = isAvailable;
             compound &= isClickable_ext & isClickable_int;
 
-            hoverInfo = new(itemID, gameElementFamily, labelName, exposedWaypoint, hoverPriority, compound);           
+            hoverInfo = new(ItemID, gameElementFamily, labelName, exposedWaypoint, hoverPriority, compound);           
         }
 
         protected virtual void UpdateSortingOrder()
@@ -656,7 +653,7 @@ namespace Gob3AQ.GameElement
                     ExecuteQueuedTrigger();
                     mySpriteRenderer.flipX = waypoints_infos[actualWaypoint].FlipXForAction ^ reverseFlipX;
 
-                    if (itemID == GameItem.ITEM_PINPOINT_MAP)
+                    if (ItemID == GameItem.ITEM_PINPOINT_MAP)
                     {
                         physicalstate = GameElementPhysicalState.PHYSICAL_STATE_WALKING_FINAL_COOLDOWN;
                         finalWalkCooldownTimestamp = VARMAP_ItemMaster.GET_ELAPSED_TIME_MS();
@@ -709,7 +706,7 @@ namespace Gob3AQ.GameElement
 
             AnimationTrigger walkdirTrigger;
 
-            if (itemID != GameItem.ITEM_PINPOINT_MAP)
+            if (ItemID != GameItem.ITEM_PINPOINT_MAP)
             {
                 float absDeltaX = Mathf.Abs(delta.x);               
 
@@ -766,7 +763,7 @@ namespace Gob3AQ.GameElement
 
         private void StartBufferedInteraction()
         {
-            VARMAP_ItemMaster.ITEM_REACHED_WAYPOINT(itemID);
+            VARMAP_ItemMaster.ITEM_REACHED_WAYPOINT(ItemID);
         }
 
         protected void SetSize(float size)

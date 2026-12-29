@@ -16,7 +16,6 @@ namespace Gob3AQ.GameElement.Decoration
     {
         [SerializeField] private GameSprite sprite;
 
-        [SerializeField] private AnimationTrigger startingTrigger;
         [SerializeField] private SafeEnum<AnimationTrigger> startingTriggerSafe;
         
         private Animator myAnimator;
@@ -47,16 +46,16 @@ namespace Gob3AQ.GameElement.Decoration
 
             if (myAnimator.runtimeAnimatorController)
             {
-                if (startingTrigger != AnimationTrigger.ANIMATION_TRIGGER_ZERO)
+                if (startingTriggerSafe.Value != AnimationTrigger.ANIMATION_TRIGGER_ZERO)
                 {
-                    if (ResourceAnimationsAtlasClass.IsTriggerSteady(startingTrigger))
+                    if (ResourceAnimationsAtlasClass.IsTriggerSteady(startingTriggerSafe.Value))
                     {
-                        myAnimator.SetInteger(ResourceAnimationsAtlasClass.STEADY_INDEX_HASH, (int)startingTrigger);
+                        myAnimator.SetInteger(ResourceAnimationsAtlasClass.STEADY_INDEX_HASH, (int)startingTriggerSafe.Value);
                     }
                     
                     myAnimator.ResetTrigger(ResourceAnimationsAtlasClass.TRANSITION_TRIGGER_HASH);
                     myAnimator.ResetTrigger(ResourceAnimationsAtlasClass.TRANSITION_TRIGGER_EXT_HASH);
-                    myAnimator.SetInteger(ResourceAnimationsAtlasClass.ANIMATION_INDEX_HASH, (int)startingTrigger);
+                    myAnimator.SetInteger(ResourceAnimationsAtlasClass.ANIMATION_INDEX_HASH, (int)startingTriggerSafe.Value);
                     myAnimator.SetTrigger(ResourceAnimationsAtlasClass.TRANSITION_TRIGGER_HASH);
                     myAnimator.SetTrigger(ResourceAnimationsAtlasClass.TRANSITION_TRIGGER_EXT_HASH);
                 }

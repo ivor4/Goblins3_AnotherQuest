@@ -70,25 +70,6 @@ namespace Gob3AQ.EditorTools.EnumSafety
             window.Repaint();
         }
 
-        [MenuItem("Tools/Enum Safety/[Phase 1] Migrate Legacy Fields -> SafeEnum", false, 60)]
-        public static void MenuMigrateLegacy()
-        {
-            if (!EditorUtility.DisplayDialog(
-                "[Phase 1] Migrate Legacy Fields -> SafeEnum",
-                "This will copy every legacy enum field value (plus its literal string name) into its companion '*Safe' field across ALL Prefabs, Scenes (Rooms), Timelines, and AnimationEvents.\n\n" +
-                "Legacy fields remain untouched during Phase 1.\n\n" +
-                "Continue?",
-                "Yes, Run Migration",
-                "Cancel"))
-            {
-                return;
-            }
-
-            var window = GetWindow<EnumSafetyWindow>("Enum Safety");
-            window._lastReport = EnumSafetyTool.Run(EnumSafetyOperation.MigrateLegacyToSafe);
-            window.Repaint();
-        }
-
         private void OnGUI()
         {
             EditorGUILayout.Space(6f);
@@ -126,15 +107,6 @@ namespace Gob3AQ.EditorTools.EnumSafety
                     MenuStringToNumeric();
                 }
             }
-
-            EditorGUILayout.Space(4f);
-            Color prevBg = GUI.backgroundColor;
-            GUI.backgroundColor = new Color(0.8f, 0.92f, 1f);
-            if (GUILayout.Button("[Phase 1] Migrate Legacy Fields -> SafeEnum (Safe Coexistence Copy)", GUILayout.Height(24f)))
-            {
-                MenuMigrateLegacy();
-            }
-            GUI.backgroundColor = prevBg;
         }
 
         private void DrawReport()

@@ -7,7 +7,7 @@ using Gob3AQ.VARMAP.Types;
 using Gob3AQ.VARMAP.Initialization;
 using Gob3AQ.VARMAP.Safe;
 using Gob3AQ.VARMAP.Debug;
-using Gob3AQ.VARMAP.Enum;
+using Gob3AQ.VARMAP.IDEnum;
 using Gob3AQ.VARMAP.Variable;
 using System;
 

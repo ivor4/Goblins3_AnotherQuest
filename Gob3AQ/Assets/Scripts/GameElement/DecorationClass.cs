@@ -17,6 +17,7 @@ namespace Gob3AQ.GameElement.Decoration
         [SerializeField] private GameSprite sprite;
 
         [SerializeField] private AnimationTrigger startingTrigger;
+        [SerializeField] private SafeEnum<AnimationTrigger> startingTriggerSafe;
         
         private Animator myAnimator;
 

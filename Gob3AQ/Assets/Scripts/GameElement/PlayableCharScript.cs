@@ -22,6 +22,9 @@ namespace Gob3AQ.GameElement.PlayableChar
         [SerializeField]
         private CharacterType charType;
 
+        [SerializeField]
+        private SafeEnum<CharacterType> charTypeSafe;
+
         public CharacterType CharType => charType;
 
 

@@ -210,7 +210,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Recorded (1)
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -520,6 +520,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 0
       attribute: 555744692
@@ -529,6 +530,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 0
       attribute: 0
@@ -538,6 +540,7 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping:
     - {fileID: -2096192708418885051, guid: 322c12352ce779e4fa66d731f592adb8, type: 3}
     - {fileID: 1468262255706734950, guid: 322c12352ce779e4fa66d731f592adb8, type: 3}
@@ -1041,7 +1044,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Recorded
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -1103,6 +1106,7 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping:
     - {fileID: -2921178688351635082, guid: 8076ee1930ce50f4f8fe1485dba5fc91, type: 3}
     - {fileID: -8377166773520469528, guid: 8076ee1930ce50f4f8fe1485dba5fc91, type: 3}
@@ -1226,7 +1230,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Recorded (2)
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -1306,6 +1310,7 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping:
     - {fileID: 1426569432608469174, guid: ba6e38f92d882104e8ec1ddce6c21021, type: 3}
     - {fileID: -440483443650318107, guid: ba6e38f92d882104e8ec1ddce6c21021, type: 3}
@@ -1369,6 +1374,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.Notification.SoundMarker
   m_Time: 0.4666666666666667
   sound: 432
+  soundSafe:
+    value: 432
+    name: SOUND_ROOSTER_FLAPPING
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0

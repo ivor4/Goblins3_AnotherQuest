@@ -90,7 +90,6 @@ Shader "Custom/LabLiquidSpriteShader"
                 Varyings output;
                 UNITY_SETUP_INSTANCE_ID(input);
                 UNITY_INITIALIZE_VERTEX_OUTPUT_STEREO(output);
-                SetUpSpriteInstanceProperties();
 
                 float3 posOS = UnityFlipSprite(input.positionOS, unity_SpriteProps.xy);
                 float3 posWS = TransformObjectToWorld(posOS);

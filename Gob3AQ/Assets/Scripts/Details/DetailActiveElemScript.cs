@@ -12,6 +12,9 @@ namespace Gob3AQ.GameMenu.DetailActiveElem
         [SerializeField]
         private GameItem item;
 
+        [SerializeField]
+        private SafeEnum<GameItem> itemSafe;
+
         private DISPLAYED_ITEM_CLICK _call_click;
         private DISPLAYED_ITEM_HOVER _call_hover;
 

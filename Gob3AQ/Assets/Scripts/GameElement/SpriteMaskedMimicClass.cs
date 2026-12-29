@@ -19,6 +19,9 @@ namespace Gob3AQ.GameElement.SpriteMaskedMimic
         private GameItem mimicTargetItem;
 
         [SerializeField]
+        private SafeEnum<GameItem> mimicTargetItemSafe;
+
+        [SerializeField]
         private SpriteMaskedMimicStruct[] spriteMappings;
 
         [SerializeField]

@@ -1,4 +1,4 @@
-﻿using Gob3AQ.VARMAP.Enum;
+﻿using Gob3AQ.VARMAP.IDEnum;
 
 namespace Gob3AQ.VARMAP.SaveData
 {

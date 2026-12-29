@@ -37,7 +37,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &6182320213997407505
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -94,6 +94,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!61 &5617225322369275968
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -180,9 +181,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: GameCode::MapPointClass
   itemID: 72
+  itemIDSafe:
+    value: 72
+    name: ITEM_MAP_POINT_PERIPH_NEIGH
   startingWaypoint: {fileID: 0}
   startingExposedWaypoint: {fileID: 0}
   hoverPriority: 0
   reverseFlipX: 0
+  startUnspawned: 0
+  sortingOrderOffset: 0
   _roomLeadTo: 4
+  _roomLeadToSafe:
+    value: 4
+    name: CITY1_STREET_1
   _waypointLeadTo: mapEntry

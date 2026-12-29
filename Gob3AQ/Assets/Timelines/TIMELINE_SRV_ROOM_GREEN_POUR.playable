@@ -48,7 +48,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Recorded
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -124,6 +124,7 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping:
     - {fileID: 4128811212061730634, guid: 66b1478234e71314f8a3ab8dbb7265f1, type: 3}
     - {fileID: -7005980140891085259, guid: 66b1478234e71314f8a3ab8dbb7265f1, type: 3}
@@ -185,6 +186,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.Notification.SoundMarker
   m_Time: 1.1
   sound: 361
+  soundSafe:
+    value: 361
+    name: SOUND_LIQUID_POUR_JUG
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0

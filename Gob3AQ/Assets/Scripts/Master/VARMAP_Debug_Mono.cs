@@ -2,7 +2,7 @@ using UnityEngine;
 using Gob3AQ.VARMAP.Debug;
 using Gob3AQ.VARMAP.Variable;
 using System.Collections.Generic;
-using Gob3AQ.VARMAP.Enum;
+using Gob3AQ.VARMAP.IDEnum;
 
 namespace Gob3AQ.VARMAP.Debug
 {

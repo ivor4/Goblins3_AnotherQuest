@@ -7,7 +7,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: PlayerAnimationWalkingSideEntry
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -61,6 +61,7 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping:
     - {fileID: 253768300444281846, guid: dfc4ebe6ffd010c49867fd8070781a01, type: 3}
     - {fileID: 8046933220956201167, guid: dfc4ebe6ffd010c49867fd8070781a01, type: 3}
@@ -99,7 +100,7 @@ AnimationClip:
   m_Events:
   - time: 0.56666666
     functionName: PlayAnimationSound
-    data: 
+    data: SOUND_FOOTSTEP_1
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0
     intParameter: 301

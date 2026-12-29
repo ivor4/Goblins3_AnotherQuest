@@ -2,7 +2,7 @@
 using System;
 using Gob3AQ.VARMAP.Types;
 using Gob3AQ.VARMAP.Safe;
-using Gob3AQ.VARMAP.Enum;
+using Gob3AQ.VARMAP.IDEnum;
 using UnityEngine;
 using System.IO;
 using System.Collections;

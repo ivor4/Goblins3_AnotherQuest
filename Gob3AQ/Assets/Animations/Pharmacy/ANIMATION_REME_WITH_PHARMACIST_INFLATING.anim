@@ -7,7 +7,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: ANIMATION_REME_WITH_PHARMACIST_INFLATING
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -81,6 +81,7 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping:
     - {fileID: 8529166274695146512, guid: 5d7f32d0d8156574b9b53d2f0c974608, type: 3}
     - {fileID: 1784696679266114970, guid: 5d7f32d0d8156574b9b53d2f0c974608, type: 3}
@@ -129,7 +130,7 @@ AnimationClip:
   m_Events:
   - time: 0.11666667
     functionName: PlayAnimationSound
-    data: 
+    data: SOUND_BULB_SQUEEZE
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0
     intParameter: 404

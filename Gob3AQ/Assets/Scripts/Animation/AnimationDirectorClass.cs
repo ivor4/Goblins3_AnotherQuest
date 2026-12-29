@@ -16,6 +16,9 @@ namespace Gob3AQ.GameElement.Animation
         [SerializeField]
         private GameAnimation ownedAnimation;
 
+        [SerializeField]
+        private SafeEnum<GameAnimation> ownedAnimationSafe;
+
         private PlayableDirector director;
         private Action endedCallback;
 

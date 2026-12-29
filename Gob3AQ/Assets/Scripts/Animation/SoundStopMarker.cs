@@ -9,5 +9,6 @@ namespace Gob3AQ.GameElement.Notification
     {
         public PropertyName id => new PropertyName("SoundStopMarker");
         public GameSound sound;
+        public SafeEnum<GameSound> soundSafe;
     }
 }

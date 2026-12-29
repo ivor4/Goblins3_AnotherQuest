@@ -240,6 +240,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Gob3AQ.GameElement.PlayableChar.PlayableCharScript
   itemID: 71
+  itemIDSafe:
+    value: 71
+    name: ITEM_PINPOINT_MAP
   startingWaypoint: {fileID: 0}
   startingExposedWaypoint: {fileID: 0}
   hoverPriority: 0
@@ -247,3 +250,6 @@ MonoBehaviour:
   startUnspawned: 0
   sortingOrderOffset: 0
   charType: 2
+  charTypeSafe:
+    value: 2
+    name: CHARACTER_BLANK

@@ -7,7 +7,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: PlayerAnimationWalkingCornerFront2
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -63,6 +63,7 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping:
     - {fileID: -8954551142191189167, guid: eb13f1bb86b54224d93453c37b36495c, type: 3}
     - {fileID: -2541454503961933679, guid: eb13f1bb86b54224d93453c37b36495c, type: 3}
@@ -102,7 +103,7 @@ AnimationClip:
   m_Events:
   - time: 0.56666666
     functionName: PlayAnimationSound
-    data: 
+    data: SOUND_FOOTSTEP_3
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0
     intParameter: 303

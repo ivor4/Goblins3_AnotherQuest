@@ -40,6 +40,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.Notification.SoundMarker
   m_Time: 0.4666666666666667
   sound: 432
+  soundSafe:
+    value: 432
+    name: SOUND_ROOSTER_FLAPPING
 --- !u!114 &-7637206064075143310
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -195,7 +198,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Recorded (1)
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -319,6 +322,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping: []
   m_AnimationClipSettings:
     serializedVersion: 2
@@ -722,7 +726,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Recorded
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -784,6 +788,7 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping:
     - {fileID: 7650613885034935101, guid: 96aa34e30fa1f9e4a8d07c1d47862803, type: 3}
     - {fileID: -4290217170422449959, guid: 96aa34e30fa1f9e4a8d07c1d47862803, type: 3}

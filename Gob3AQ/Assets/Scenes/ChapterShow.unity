@@ -147,6 +147,22 @@ PrefabInstance:
       propertyPath: charType
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 868018982199201452, guid: ddf3a02084a91ef4587db52f05a6b336, type: 3}
+      propertyPath: itemIDSafe.name
+      value: ITEM_BLANK
+      objectReference: {fileID: 0}
+    - target: {fileID: 868018982199201452, guid: ddf3a02084a91ef4587db52f05a6b336, type: 3}
+      propertyPath: itemIDSafe.value
+      value: 69
+      objectReference: {fileID: 0}
+    - target: {fileID: 868018982199201452, guid: ddf3a02084a91ef4587db52f05a6b336, type: 3}
+      propertyPath: charTypeSafe.name
+      value: CHARACTER_BLANK
+      objectReference: {fileID: 0}
+    - target: {fileID: 868018982199201452, guid: ddf3a02084a91ef4587db52f05a6b336, type: 3}
+      propertyPath: charTypeSafe.value
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 1016702263874495967, guid: ddf3a02084a91ef4587db52f05a6b336, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

@@ -634,6 +634,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.Animation.AnimationDirectorClass
   ownedAnimation: 12
+  ownedAnimationSafe:
+    value: 12
+    name: ANIMATION_DOG_FIGHT_ROOSTER
 --- !u!320 &453122468
 PlayableDirector:
   m_ObjectHideFlags: 0
@@ -827,13 +830,29 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: itemIDSafe.name
+      value: ITEM_CAR_FACTORY_BOOT_LID
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: startingTrigger
       value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: itemIDSafe.value
+      value: 119
       objectReference: {fileID: 0}
     - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: startingExposedWaypoint
       value: 
       objectReference: {fileID: 385735564}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: startingTriggerSafe.name
+      value: ANIMATION_TRIGGER_STEADY_TWO
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: startingTriggerSafe.value
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 3638331546681014208, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: m_Name
       value: ItemBootLid
@@ -1133,6 +1152,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.SpritePolygonSwitcher.SpritePolygonSwitcherClass
   states:
   - trigger: 30
+    triggerSafe:
+      value: 30
+      name: ANIMATION_TRIGGER_STEADY_TWO
     points:
     - {x: -0.24462533, y: -0.60469437}
     - {x: -0.087266445, y: -0.505949}
@@ -1145,6 +1167,9 @@ MonoBehaviour:
     - {x: -0.7190738, y: -0.7205584}
     - {x: -0.28054905, y: -0.7445607}
   - trigger: 29
+    triggerSafe:
+      value: 29
+      name: ANIMATION_TRIGGER_STEADY_ONE
     points:
     - {x: -0.24462533, y: -0.60469437}
     - {x: -0.087266445, y: -0.505949}
@@ -1192,6 +1217,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.Animation.AnimationDirectorClass
   ownedAnimation: 11
+  ownedAnimationSafe:
+    value: 11
+    name: ANIMATION_PLACE_ROOSTER_DOG_BOWL
 --- !u!320 &648414373
 PlayableDirector:
   m_ObjectHideFlags: 0
@@ -1256,6 +1284,14 @@ PrefabInstance:
       objectReference: {fileID: 22100000, guid: 07316cf8f2331ec49b67e47e808e5c73, type: 2}
     - target: {fileID: 2249408958904322250, guid: 331acc17f7e5eed41a3023e9619aa049, type: 3}
       propertyPath: startingTrigger
+      value: 29
+      objectReference: {fileID: 0}
+    - target: {fileID: 2249408958904322250, guid: 331acc17f7e5eed41a3023e9619aa049, type: 3}
+      propertyPath: startingTriggerSafe.name
+      value: ANIMATION_TRIGGER_STEADY_ONE
+      objectReference: {fileID: 0}
+    - target: {fileID: 2249408958904322250, guid: 331acc17f7e5eed41a3023e9619aa049, type: 3}
+      propertyPath: startingTriggerSafe.value
       value: 29
       objectReference: {fileID: 0}
     - target: {fileID: 4087509888552238112, guid: 331acc17f7e5eed41a3023e9619aa049, type: 3}
@@ -1379,6 +1415,14 @@ PrefabInstance:
       objectReference: {fileID: 22100000, guid: 07316cf8f2331ec49b67e47e808e5c73, type: 2}
     - target: {fileID: 2249408958904322250, guid: 331acc17f7e5eed41a3023e9619aa049, type: 3}
       propertyPath: startingTrigger
+      value: 29
+      objectReference: {fileID: 0}
+    - target: {fileID: 2249408958904322250, guid: 331acc17f7e5eed41a3023e9619aa049, type: 3}
+      propertyPath: startingTriggerSafe.name
+      value: ANIMATION_TRIGGER_STEADY_ONE
+      objectReference: {fileID: 0}
+    - target: {fileID: 2249408958904322250, guid: 331acc17f7e5eed41a3023e9619aa049, type: 3}
+      propertyPath: startingTriggerSafe.value
       value: 29
       objectReference: {fileID: 0}
     - target: {fileID: 4087509888552238112, guid: 331acc17f7e5eed41a3023e9619aa049, type: 3}
@@ -1621,6 +1665,14 @@ PrefabInstance:
       value: 116
       objectReference: {fileID: 0}
     - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: itemIDSafe.name
+      value: ITEM_DOG_BOWL
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: itemIDSafe.value
+      value: 116
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: startingExposedWaypoint
       value: 
       objectReference: {fileID: 1986840913}
@@ -1754,13 +1806,29 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: itemIDSafe.name
+      value: ITEM_PICKABLE_ROOSTER_PANCHO
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: startingTrigger
       value: 31
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: itemIDSafe.value
+      value: 112
       objectReference: {fileID: 0}
     - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: startingExposedWaypoint
       value: 
       objectReference: {fileID: 1986840913}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: startingTriggerSafe.name
+      value: ANIMATION_TRIGGER_STEADY_THREE
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: startingTriggerSafe.value
+      value: 31
+      objectReference: {fileID: 0}
     - target: {fileID: 3638331546681014208, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: m_Name
       value: ItemPancho
@@ -1935,6 +2003,18 @@ PrefabInstance:
       propertyPath: 'actionOnStepConditions.Array.data[0]'
       value: 74
       objectReference: {fileID: 0}
+    - target: {fileID: 1199191521139679277, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
+      propertyPath: actionOnStepConditionsSafe.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1199191521139679277, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
+      propertyPath: actionOnStepConditionsSafe.Array.data[0].name
+      value: UNCHAIN_BAD_DOG_BARK
+      objectReference: {fileID: 0}
+    - target: {fileID: 1199191521139679277, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
+      propertyPath: actionOnStepConditionsSafe.Array.data[0].value
+      value: 74
+      objectReference: {fileID: 0}
     - target: {fileID: 4331455057720831382, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
       propertyPath: m_Name
       value: WN_0_6
@@ -2049,6 +2129,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1199191521139679277, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
       propertyPath: 'actionOnStepConditions.Array.data[0]'
+      value: 72
+      objectReference: {fileID: 0}
+    - target: {fileID: 1199191521139679277, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
+      propertyPath: actionOnStepConditionsSafe.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1199191521139679277, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
+      propertyPath: actionOnStepConditionsSafe.Array.data[0].name
+      value: UNCHAIN_BAD_DOG_RAISE
+      objectReference: {fileID: 0}
+    - target: {fileID: 1199191521139679277, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
+      propertyPath: actionOnStepConditionsSafe.Array.data[0].value
       value: 72
       objectReference: {fileID: 0}
     - target: {fileID: 4331455057720831382, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
@@ -2297,6 +2389,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: itemID
+      value: 117
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: itemIDSafe.name
+      value: ITEM_CAR_FACTORY
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: itemIDSafe.value
       value: 117
       objectReference: {fileID: 0}
     - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
@@ -4252,13 +4352,29 @@ PrefabInstance:
       value: 115
       objectReference: {fileID: 0}
     - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: itemIDSafe.name
+      value: ITEM_BAD_DOG
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: startingTrigger
       value: 29
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: itemIDSafe.value
+      value: 115
       objectReference: {fileID: 0}
     - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: startingExposedWaypoint
       value: 
       objectReference: {fileID: 1143245190}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: startingTriggerSafe.name
+      value: ANIMATION_TRIGGER_STEADY_ONE
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: startingTriggerSafe.value
+      value: 29
+      objectReference: {fileID: 0}
     - target: {fileID: 3638331546681014208, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: m_Name
       value: ItemNPCBadDog
@@ -4446,6 +4562,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.SpritePolygonSwitcher.SpritePolygonSwitcherClass
   states:
   - trigger: 29
+    triggerSafe:
+      value: 29
+      name: ANIMATION_TRIGGER_STEADY_ONE
     points:
     - {x: 2.2475069, y: -0.42490995}
     - {x: 2.5474916, y: 0.1958003}
@@ -4463,6 +4582,9 @@ MonoBehaviour:
     - {x: 1.367444, y: -0.0834043}
     - {x: 1.5037957, y: -0.40292835}
   - trigger: 30
+    triggerSafe:
+      value: 30
+      name: ANIMATION_TRIGGER_STEADY_TWO
     points:
     - {x: 1.5808488, y: -0.10491499}
     - {x: 1.667506, y: 0.7024596}
@@ -4719,6 +4841,18 @@ PrefabInstance:
       propertyPath: 'actionOnStepConditions.Array.data[0]'
       value: 73
       objectReference: {fileID: 0}
+    - target: {fileID: 1199191521139679277, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
+      propertyPath: actionOnStepConditionsSafe.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1199191521139679277, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
+      propertyPath: actionOnStepConditionsSafe.Array.data[0].name
+      value: UNCHAIN_BAD_DOG_SIT
+      objectReference: {fileID: 0}
+    - target: {fileID: 1199191521139679277, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
+      propertyPath: actionOnStepConditionsSafe.Array.data[0].value
+      value: 73
+      objectReference: {fileID: 0}
     - target: {fileID: 4331455057720831382, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
       propertyPath: m_Name
       value: WN_0_0
@@ -4856,8 +4990,24 @@ PrefabInstance:
       value: factoryExit
       objectReference: {fileID: 0}
     - target: {fileID: 7285149739629647594, guid: 7d3dc241ee35f624293e1691ed3e54f0, type: 3}
+      propertyPath: itemIDSafe.name
+      value: ITEM_GENERIC_DOOR1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7285149739629647594, guid: 7d3dc241ee35f624293e1691ed3e54f0, type: 3}
+      propertyPath: itemIDSafe.value
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7285149739629647594, guid: 7d3dc241ee35f624293e1691ed3e54f0, type: 3}
       propertyPath: startingWaypoint
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 7285149739629647594, guid: 7d3dc241ee35f624293e1691ed3e54f0, type: 3}
+      propertyPath: _roomLeadToSafe.name
+      value: SLUM_FACTORY
+      objectReference: {fileID: 0}
+    - target: {fileID: 7285149739629647594, guid: 7d3dc241ee35f624293e1691ed3e54f0, type: 3}
+      propertyPath: _roomLeadToSafe.value
+      value: 28
       objectReference: {fileID: 0}
     - target: {fileID: 7285149739629647594, guid: 7d3dc241ee35f624293e1691ed3e54f0, type: 3}
       propertyPath: startingExposedWaypoint
@@ -5090,6 +5240,18 @@ PrefabInstance:
       propertyPath: 'crossingConditions.Array.data[0]'
       value: 75
       objectReference: {fileID: 0}
+    - target: {fileID: 1199191521139679277, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
+      propertyPath: crossingConditionsSafe.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1199191521139679277, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
+      propertyPath: crossingConditionsSafe.Array.data[0].name
+      value: UNCHAIN_CAN_GET_THROUGH_DOG
+      objectReference: {fileID: 0}
+    - target: {fileID: 1199191521139679277, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
+      propertyPath: crossingConditionsSafe.Array.data[0].value
+      value: 75
+      objectReference: {fileID: 0}
     - target: {fileID: 4331455057720831382, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
       propertyPath: m_Name
       value: WN_0_1
@@ -5217,6 +5379,14 @@ PrefabInstance:
     - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: hoverPriority
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: itemIDSafe.name
+      value: ITEM_CAR_FACTORY_BONNET
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
+      propertyPath: itemIDSafe.value
+      value: 118
       objectReference: {fileID: 0}
     - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: sortingOrderOffset
@@ -5525,6 +5695,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.SpritePolygonSwitcher.SpritePolygonSwitcherClass
   states:
   - trigger: 30
+    triggerSafe:
+      value: 30
+      name: ANIMATION_TRIGGER_STEADY_TWO
     points:
     - {x: 0.39065415, y: -0.0013531744}
     - {x: 0.53056836, y: -0.3768221}
@@ -5541,6 +5714,9 @@ MonoBehaviour:
     - {x: -0.42995775, y: 0.5659362}
     - {x: 0.19765194, y: 0.2611894}
   - trigger: 29
+    triggerSafe:
+      value: 29
+      name: ANIMATION_TRIGGER_STEADY_ONE
     points:
     - {x: 0.39617476, y: 0.21231951}
     - {x: 0.15405035, y: 0.3826838}
@@ -5602,6 +5778,18 @@ PrefabInstance:
       objectReference: {fileID: 2009584062}
     - target: {fileID: 1199191521139679277, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
       propertyPath: 'crossingConditions.Array.data[0]'
+      value: 75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1199191521139679277, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
+      propertyPath: crossingConditionsSafe.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1199191521139679277, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
+      propertyPath: crossingConditionsSafe.Array.data[0].name
+      value: UNCHAIN_CAN_GET_THROUGH_DOG
+      objectReference: {fileID: 0}
+    - target: {fileID: 1199191521139679277, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
+      propertyPath: crossingConditionsSafe.Array.data[0].value
       value: 75
       objectReference: {fileID: 0}
     - target: {fileID: 4331455057720831382, guid: a71b80ba85ae5ad48b6dc3bd265dbf3c, type: 3}
@@ -5695,6 +5883,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.Animation.AnimationDirectorClass
   ownedAnimation: 9
+  ownedAnimationSafe:
+    value: 9
+    name: ANIMATION_GRAB_ROOSTER
 --- !u!320 &2089042103
 PlayableDirector:
   m_ObjectHideFlags: 0

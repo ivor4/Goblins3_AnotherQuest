@@ -7,7 +7,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: ANIMATION_REME_WASHING_MOP
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -109,6 +109,7 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping:
     - {fileID: -5772602567517887766, guid: 86fc82cc45cf0694188196e2096d0966, type: 3}
     - {fileID: -5131015459442237412, guid: 86fc82cc45cf0694188196e2096d0966, type: 3}
@@ -171,7 +172,7 @@ AnimationClip:
   m_Events:
   - time: 0.43333334
     functionName: PlayAnimationSound
-    data: 
+    data: SOUND_MOP_2
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0
     intParameter: 300

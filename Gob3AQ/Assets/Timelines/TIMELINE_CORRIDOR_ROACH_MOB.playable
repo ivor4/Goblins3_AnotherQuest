@@ -379,6 +379,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.Notification.SoundMarker
   m_Time: 11.566666666666666
   sound: 377
+  soundSafe:
+    value: 377
+    name: SOUND_REME_RUNNING_DOWNSTAIRS
 --- !u!114 &-3434288424801110543
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -434,6 +437,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.Notification.SoundMarker
   m_Time: 4.316666666666666
   sound: 306
+  soundSafe:
+    value: 306
+    name: SOUND_MOP_STICK_ON_FLOOR
 --- !u!114 &-2836756614351255595
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -448,6 +454,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.Notification.SoundMarker
   m_Time: 7.6
   sound: 375
+  soundSafe:
+    value: 375
+    name: SOUND_SHOTGUN_RELOAD_AND_FIRE
 --- !u!114 &-1382533157481095491
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -479,7 +488,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Recorded
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -813,6 +822,7 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping:
     - {fileID: -3516152163893960828, guid: 4f7aea69bebd89f489a830cfb806976e, type: 3}
     - {fileID: 7129430454836786753, guid: 4f7aea69bebd89f489a830cfb806976e, type: 3}
@@ -1027,6 +1037,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.Notification.SoundMarker
   m_Time: 0
   sound: 373
+  soundSafe:
+    value: 373
+    name: SOUND_ROACH_SWARM
 --- !u!114 &1039357003296830395
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -1065,6 +1078,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.Notification.SoundMarker
   m_Time: 8.3
   sound: 375
+  soundSafe:
+    value: 375
+    name: SOUND_SHOTGUN_RELOAD_AND_FIRE
 --- !u!114 &2042943605989169101
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -1185,6 +1201,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.Notification.SoundMarker
   m_Time: 4.666666666666667
   sound: 374
+  soundSafe:
+    value: 374
+    name: SOUND_REME_SCREAMING
 --- !u!114 &7606200669134766543
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -1199,6 +1218,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.Notification.SoundMarker
   m_Time: 5.45
   sound: 375
+  soundSafe:
+    value: 375
+    name: SOUND_SHOTGUN_RELOAD_AND_FIRE
 --- !u!74 &7896997435673633439
 AnimationClip:
   m_ObjectHideFlags: 0
@@ -1206,7 +1228,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Recorded (1)
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -1414,6 +1436,7 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping:
     - {fileID: 7736585914651447830, guid: 60f32987d7deee9459a604555e9c342e, type: 3}
     - {fileID: -5726797586002648604, guid: 60f32987d7deee9459a604555e9c342e, type: 3}

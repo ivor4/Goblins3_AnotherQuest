@@ -20,7 +20,9 @@ namespace Gob3AQ.GameElement.Item
     {
         public ulong everyMs;
         public AnimationTrigger conditionActualTrigger;
+        public SafeEnum<AnimationTrigger> conditionActualTriggerSafe;
         public AnimationTrigger destTrigger;
+        public SafeEnum<AnimationTrigger> destTriggerSafe;
     }
 
     public struct ItemProgrammedAnimationRuntime
@@ -51,6 +53,9 @@ namespace Gob3AQ.GameElement.Item
 
         [SerializeField]
         private AnimationTrigger startingTrigger;
+
+        [SerializeField]
+        private SafeEnum<AnimationTrigger> startingTriggerSafe;
 
         private float actualZoomLevel;
 

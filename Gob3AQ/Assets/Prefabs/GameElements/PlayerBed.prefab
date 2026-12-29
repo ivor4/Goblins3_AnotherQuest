@@ -39,7 +39,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 33.66}
 --- !u!212 &262868182702391847
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -96,6 +96,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 1
+  m_BlendShapeWeights: []
 --- !u!70 &4801519446974137385
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -239,8 +240,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Gob3AQ.GameElement.PlayableChar.PlayableCharScript
   itemID: 61
+  itemIDSafe:
+    value: 61
+    name: ITEM_MAINCHAR_DREAM
   startingWaypoint: {fileID: 0}
   startingExposedWaypoint: {fileID: 0}
   hoverPriority: 0
   reverseFlipX: 0
+  startUnspawned: 0
+  sortingOrderOffset: 0
   charType: 1
+  charTypeSafe:
+    value: 1
+    name: CHARACTER_MAIN_DREAM

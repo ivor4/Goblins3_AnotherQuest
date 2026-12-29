@@ -7,7 +7,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: ANIMATION_REME_SWEEPING_EXEC1
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -55,6 +55,7 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping:
     - {fileID: -3544367856742338257, guid: 21beba4cf601a06419b558ca82ba605d, type: 3}
     - {fileID: -2468675787287658855, guid: 21beba4cf601a06419b558ca82ba605d, type: 3}
@@ -90,7 +91,7 @@ AnimationClip:
   m_Events:
   - time: 0.25
     functionName: PlayAnimationSound
-    data: 
+    data: SOUND_MOP_1
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0
     intParameter: 299

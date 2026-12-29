@@ -188,9 +188,25 @@ PrefabInstance:
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8172346656078410697, guid: efb31e18fedb4664d93ec7c0d62b5ceb, type: 3}
+      propertyPath: itemIDSafe.name
+      value: ITEM_MAP_POINT_CITY_CENTER
+      objectReference: {fileID: 0}
+    - target: {fileID: 8172346656078410697, guid: efb31e18fedb4664d93ec7c0d62b5ceb, type: 3}
+      propertyPath: itemIDSafe.value
+      value: 73
+      objectReference: {fileID: 0}
+    - target: {fileID: 8172346656078410697, guid: efb31e18fedb4664d93ec7c0d62b5ceb, type: 3}
       propertyPath: startingWaypoint
       value: 
       objectReference: {fileID: 644193124}
+    - target: {fileID: 8172346656078410697, guid: efb31e18fedb4664d93ec7c0d62b5ceb, type: 3}
+      propertyPath: _roomLeadToSafe.name
+      value: CITY1_STREET_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8172346656078410697, guid: efb31e18fedb4664d93ec7c0d62b5ceb, type: 3}
+      propertyPath: _roomLeadToSafe.value
+      value: 5
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1129,9 +1145,25 @@ PrefabInstance:
       value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 8172346656078410697, guid: efb31e18fedb4664d93ec7c0d62b5ceb, type: 3}
+      propertyPath: itemIDSafe.name
+      value: ITEM_MAP_POINT_SOUTH_NEIGH
+      objectReference: {fileID: 0}
+    - target: {fileID: 8172346656078410697, guid: efb31e18fedb4664d93ec7c0d62b5ceb, type: 3}
+      propertyPath: itemIDSafe.value
+      value: 74
+      objectReference: {fileID: 0}
+    - target: {fileID: 8172346656078410697, guid: efb31e18fedb4664d93ec7c0d62b5ceb, type: 3}
       propertyPath: startingWaypoint
       value: 
       objectReference: {fileID: 721956236}
+    - target: {fileID: 8172346656078410697, guid: efb31e18fedb4664d93ec7c0d62b5ceb, type: 3}
+      propertyPath: _roomLeadToSafe.name
+      value: CITY1_SOUTH_STREET_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8172346656078410697, guid: efb31e18fedb4664d93ec7c0d62b5ceb, type: 3}
+      propertyPath: _roomLeadToSafe.value
+      value: 9
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1972,7 +2004,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1428248318
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -2029,6 +2061,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!4 &1428248319
 Transform:
   m_ObjectHideFlags: 0
@@ -2105,9 +2138,25 @@ PrefabInstance:
       value: 28
       objectReference: {fileID: 0}
     - target: {fileID: 8172346656078410697, guid: efb31e18fedb4664d93ec7c0d62b5ceb, type: 3}
+      propertyPath: itemIDSafe.name
+      value: ITEM_MAP_POINT_SLUM_FACTORY
+      objectReference: {fileID: 0}
+    - target: {fileID: 8172346656078410697, guid: efb31e18fedb4664d93ec7c0d62b5ceb, type: 3}
+      propertyPath: itemIDSafe.value
+      value: 107
+      objectReference: {fileID: 0}
+    - target: {fileID: 8172346656078410697, guid: efb31e18fedb4664d93ec7c0d62b5ceb, type: 3}
       propertyPath: startingWaypoint
       value: 
       objectReference: {fileID: 432548882}
+    - target: {fileID: 8172346656078410697, guid: efb31e18fedb4664d93ec7c0d62b5ceb, type: 3}
+      propertyPath: _roomLeadToSafe.name
+      value: SLUM_FACTORY
+      objectReference: {fileID: 0}
+    - target: {fileID: 8172346656078410697, guid: efb31e18fedb4664d93ec7c0d62b5ceb, type: 3}
+      propertyPath: _roomLeadToSafe.value
+      value: 28
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

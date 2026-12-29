@@ -7,7 +7,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: PlayerAnimationWalkingFront2
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -55,6 +55,7 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping:
     - {fileID: -6779862127859771955, guid: 7fcf47bea09438d4aa168c977ea60161, type: 3}
     - {fileID: -3880237297749278769, guid: 7fcf47bea09438d4aa168c977ea60161, type: 3}
@@ -90,14 +91,14 @@ AnimationClip:
   m_Events:
   - time: 0.06666667
     functionName: PlayAnimationSound
-    data: 
+    data: SOUND_FOOTSTEP_3
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0
     intParameter: 303
     messageOptions: 0
   - time: 0.4
     functionName: PlayAnimationSound
-    data: 
+    data: SOUND_FOOTSTEP_4
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0
     intParameter: 304

@@ -14,6 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.Notification.SoundMarker
   m_Time: 0.26666666666666666
   sound: 465
+  soundSafe:
+    value: 465
+    name: SOUND_BAD_DOG_BARKING_SINGLE
 --- !u!114 &-7590612121647315803
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -114,7 +117,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Recorded
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -174,6 +177,7 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping:
     - {fileID: 3803071591028419042, guid: f2d8cf003d5cefd4cb0b50a06cc5de23, type: 3}
     - {fileID: -6861988180028859284, guid: f2d8cf003d5cefd4cb0b50a06cc5de23, type: 3}

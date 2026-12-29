@@ -45,6 +45,9 @@ namespace Gob3AQ.GameElement
         protected GameItem itemID;
 
         [SerializeField]
+        protected SafeEnum<GameItem> itemIDSafe;
+
+        [SerializeField]
         [Tooltip("Real waypoint (for movements")]
         protected WaypointClass startingWaypoint;
 

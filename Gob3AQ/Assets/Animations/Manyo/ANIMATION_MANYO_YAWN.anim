@@ -7,7 +7,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: ANIMATION_MANYO_YAWN
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -61,6 +61,7 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping:
     - {fileID: -983937284800569028, guid: ebfd59d2dd85dcb4a910b3d0595c2dcf, type: 3}
     - {fileID: 3719358045116292014, guid: ebfd59d2dd85dcb4a910b3d0595c2dcf, type: 3}
@@ -99,7 +100,7 @@ AnimationClip:
   m_Events:
   - time: 0.25
     functionName: PlayAnimationSound
-    data: 
+    data: SOUND_MANYO_OWNER_YAWN
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0
     intParameter: 388

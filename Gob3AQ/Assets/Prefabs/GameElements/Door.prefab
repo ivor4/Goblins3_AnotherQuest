@@ -37,7 +37,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &7615836467117073131
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -94,6 +94,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!61 &6056368312479276026
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -212,9 +213,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Gob3AQ.GameElement.Item.Door.DoorClass
   itemID: 7
+  itemIDSafe:
+    value: 7
+    name: ITEM_GENERIC_DOOR2
   startingWaypoint: {fileID: 0}
   startingExposedWaypoint: {fileID: 0}
   hoverPriority: 0
   reverseFlipX: 0
+  startUnspawned: 0
+  sortingOrderOffset: 0
   _roomLeadTo: 0
+  _roomLeadToSafe:
+    value: 0
+    name: HIVE1_ROOM_1
   _waypointLeadTo: 0

@@ -7,7 +7,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: ANIMATION_CAR_FACTORY_BONNET_CLOSING
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -55,6 +55,7 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping:
     - {fileID: -4292638218109321620, guid: 64d04e321a2732045a25debcc6a21023, type: 3}
     - {fileID: -9163201496041164677, guid: 64d04e321a2732045a25debcc6a21023, type: 3}
@@ -90,7 +91,7 @@ AnimationClip:
   m_Events:
   - time: 0.05
     functionName: PlayAnimationSound
-    data: 
+    data: SOUND_WARDROBE_OPEN_CLOSE
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0
     intParameter: 381

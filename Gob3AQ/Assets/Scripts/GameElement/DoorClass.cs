@@ -17,6 +17,9 @@ namespace Gob3AQ.GameElement.Item.Door
         private Room _roomLeadTo;
 
         [SerializeField]
+        private SafeEnum<Room> _roomLeadToSafe;
+
+        [SerializeField]
         private string _waypointLeadTo;
 
         private DoorInfo _doorInfo;

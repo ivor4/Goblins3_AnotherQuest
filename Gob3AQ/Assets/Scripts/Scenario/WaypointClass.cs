@@ -31,7 +31,13 @@ namespace Gob3AQ.Waypoint
         private UnchainConditions[] crossingConditions;
 
         [SerializeField]
+        private SafeEnum<UnchainConditions>[] crossingConditionsSafe;
+
+        [SerializeField]
         private UnchainConditions[] actionOnStepConditions;
+
+        [SerializeField]
+        private SafeEnum<UnchainConditions>[] actionOnStepConditionsSafe;
         
         [SerializeField]
         private bool stopCharacterOnAction;

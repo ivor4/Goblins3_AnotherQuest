@@ -1,4 +1,4 @@
-namespace Gob3AQ.VARMAP.Enum
+namespace Gob3AQ.VARMAP.IDEnum
 {
     public enum VARMAP_Variable_ID
     {

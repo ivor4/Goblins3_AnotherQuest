@@ -18,8 +18,8 @@ namespace Gob3AQ.VARMAP.Types
         [SerializeField]
         private string name;
 
-        public T Value => value;
-        public string Name => name;
+        public readonly T Value => value;
+        public readonly string Name => name;
 
         public SafeEnum(T value)
         {
@@ -33,7 +33,7 @@ namespace Gob3AQ.VARMAP.Types
             this.name = name ?? string.Empty;
         }
 
-        public bool IsSynced()
+        public readonly bool IsSynced()
         {
             string expectedName = Enum.GetName(typeof(T), value);
             return !string.IsNullOrEmpty(expectedName) && string.Equals(expectedName, name, StringComparison.Ordinal);
@@ -42,7 +42,7 @@ namespace Gob3AQ.VARMAP.Types
         public static implicit operator T(SafeEnum<T> safeEnum) => safeEnum.value;
         public static implicit operator SafeEnum<T>(T enumValue) => new SafeEnum<T>(enumValue);
 
-        public bool Equals(SafeEnum<T> other)
+        public readonly bool Equals(SafeEnum<T> other)
         {
             return EqualityComparer.Equals(value, other.value);
         }

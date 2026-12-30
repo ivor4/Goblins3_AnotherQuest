@@ -1,15 +1,16 @@
-#if UNITY_EDITOR
-
 using UnityEngine;
 
+#if UNITY_EDITOR
 using UnityEditor;
+#endif
 
 namespace Gob3AQ.EditorTools
 {
-    public class GizmoTextoRaton : MonoBehaviour
+    public class GizmouseTool : MonoBehaviour
     {
         [SerializeField] private bool featureEnabled = true;
 
+#if UNITY_EDITOR
         private void OnDrawGizmos()
         {
             if (featureEnabled)
@@ -33,6 +34,6 @@ namespace Gob3AQ.EditorTools
                 }
             }
         }
+#endif
     }
 }
-#endif

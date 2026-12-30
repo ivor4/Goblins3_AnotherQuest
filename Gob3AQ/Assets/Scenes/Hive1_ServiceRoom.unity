@@ -389,7 +389,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: startingTriggerSafe.value
-      value: 29
+      value: 45
       objectReference: {fileID: 0}
     - target: {fileID: 3638331546681014208, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: m_Name
@@ -573,7 +573,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 071171ea34d49334998950ccc0e089b5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.Animation.AnimationDirectorClass
-  ownedAnimation: 7
   ownedAnimationSafe:
     value: 7
     name: ANIMATION_PLAYER_GRAB_FRONT
@@ -738,7 +737,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 071171ea34d49334998950ccc0e089b5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.Animation.AnimationDirectorClass
-  ownedAnimation: 6
   ownedAnimationSafe:
     value: 6
     name: ANIMATION_PLAYER_POUR_RED_MIX
@@ -1189,7 +1187,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: startingTriggerSafe.value
-      value: 29
+      value: 45
       objectReference: {fileID: 0}
     - target: {fileID: 3638331546681014208, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: m_Name
@@ -1973,7 +1971,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: startingTriggerSafe.value
-      value: 31
+      value: 47
       objectReference: {fileID: 0}
     - target: {fileID: 3638331546681014208, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: m_Name
@@ -2190,7 +2188,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: startingTriggerSafe.value
-      value: 30
+      value: 46
       objectReference: {fileID: 0}
     - target: {fileID: 3638331546681014208, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: m_Name
@@ -4285,7 +4283,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 071171ea34d49334998950ccc0e089b5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: GameCode::Gob3AQ.GameElement.Animation.AnimationDirectorClass
-  ownedAnimation: 5
   ownedAnimationSafe:
     value: 5
     name: ANIMATION_PLAYER_POUR_GREEN_MIX
@@ -4386,7 +4383,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2757196565734091061, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: startingTriggerSafe.value
-      value: 29
+      value: 45
       objectReference: {fileID: 0}
     - target: {fileID: 3638331546681014208, guid: 77649d9e5fce8cb4eaeb5018a1407b86, type: 3}
       propertyPath: m_Name

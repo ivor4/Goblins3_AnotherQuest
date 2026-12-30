@@ -20,929 +20,1213 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 034a8721d527a864fae30c801f40bc6d
     m_Address: ANIMATION_GENERIC_CYCLE6_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 03ad98d8c28461647bbe286f63a545c2
     m_Address: SPRITE_PICKABLE_UMBRELLA
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 04c7b89f19cd8aa4397d86fd57c17eb2
     m_Address: SPRITE_CURSOR_NORMAL
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 04ff09b7f1448b34ca0a354dc7b72272
     m_Address: ANIMATION_GENERIC_CYCLE4_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 05fe7af81b85d72479a54f5d880146af
     m_Address: ANIMATION_GENERIC_STEADY2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 0918755f45729dc4b8ff11aa427fced2
     m_Address: ANIMATION_GENERIC_WALKINGSIDE_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 0927956e5347c1e448036ffeca798dcc
     m_Address: SPRITE_ATLAS_UI_0
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 099843d222e0b65439f7c3b3992e6a4c
     m_Address: ANIMATION_GENERIC_ACTION15
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 09dac3770112ded40bc9964f5efcc6b0
     m_Address: ANIMATION_GENERIC_CYCLE2_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 0bfb17cd0658d254cbc38cf90dac55f8
     m_Address: ANIMATION_GENERIC_TALK8_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 0d06a50c9d2f9a64d9f2de863cbc5453
     m_Address: ANIMATION_GENERIC_TALK1_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 0d7eae30dfd3f554ea0fedbd65a10fdd
     m_Address: ANIMATION_GENERIC_CYCLE3_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 1381b49dc69512d4fb544f0a9c02a71d
     m_Address: ANIMATION_GENERIC_WALKINGBACK_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 144477c160060fa4f99b1a32443bd52f
     m_Address: ANIMATION_GENERIC_CYCLE10_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 1473dd84f824d184bb26616c2e461c49
     m_Address: ANIMATION_GENERIC_CYCLE1_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 15a4b7e7fda94b64eab978ead72d3486
     m_Address: SPRITE_MEMENTO_SLUM_PEOPLE
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 15aa323ef5b8b3749a1add88a95187ca
     m_Address: ANIMATION_GENERIC_ACTION16
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 15b3414ffb6233d4cb2cfca2f9073f96
     m_Address: ANIMATION_GENERIC_CYCLE7_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 193e6729001ddde468c7a06458a53874
     m_Address: SPRITE_PICKABLE_TAR_CAN
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 19986b55f08c1ee40bf2a05f3fdde491
     m_Address: ANIMATION_GENERIC_CYCLE6_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 1ab30f54b5ab23a4398ef082090f846e
     m_Address: ANIMATION_GENERIC_WALKINGCORNERFRONT_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 1c906d7fae146384daeed05b5b0335fb
     m_Address: ANIMATION_GENERIC_CYCLE12_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 1d59016cc083d91469631edaf9bf01b8
     m_Address: ANIMATION_GENERIC_WALKINGCORNERBACK_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 1de81577bb373c540931f21613aab96a
     m_Address: ANIMATION_GENERIC_TALK7_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 1e7e1ec921e7bbe468cae6a2e7e756e9
     m_Address: ANIMATION_GENERIC_CYCLE11_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 1f691ec5725623d40af53215a3e70b1d
     m_Address: SPRITE_PICKABLE_EXTRAPERLO_FOLDED
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 1fd55d19a55300c4892859497945b35c
     m_Address: ANIMATION_GENERIC_CYCLE4_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 21172697fefd52c43b5644efdccbe786
     m_Address: SPRITE_PICKABLE_ROOSTER
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 2360d360a61a4e94c9a7cc0f6eb08cfb
     m_Address: ANIMATION_GENERIC_WALKINGFRONT_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 23a39bcddd533dd45840274ed2f0aaa4
     m_Address: SPRITE_PICKABLE_MIX_JAR_IMPERFECT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 244155a4ebf69b643bf47640bd7d1cba
     m_Address: ANIMATION_GENERIC_CYCLE2_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 25c11296fd19d314b9f4341d874f34ee
     m_Address: ANIMATION_GENERIC_WALKINGSIDE_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 2764ecce1d6fc7e47875eca2c50141dd
     m_Address: SPRITE_PICKABLE_HIVE_ROOM_KEY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 278594b5d91ff8c46b75938190adfe40
     m_Address: SPRITE_ICON_PUSH_COMPLETE_MEMENTO
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 27a69597165a3994e8972b4d3cb6e286
     m_Address: SPRITE_CURSOR_USING
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 27b1fccc1d851054c86ba42c740ba27c
     m_Address: ANIMATION_GENERIC_ACTION12
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 2842c2eaf7b75a445a5c4f5fe8e58001
     m_Address: ANIMATION_GENERIC_TALK4_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 29f9b79c3a1f10444ab6cca36f122177
+    m_Address: ANIMATION_GENERIC_ACTION23
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 2c5ab6e424bc59241b60a8c315037168
     m_Address: SPRITE_INVENTORY_ARROW
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 2f94822e102449642a657f4bd15e96a6
     m_Address: SPRITE_PICKABLE_GUMBALL
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 30bf4ccfcd20d32468d9d2ff0e75414a
     m_Address: ANIMATION_GENERIC_CYCLE2_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 31ef354024c0ca347a5568ebe27d6c64
     m_Address: ANIMATION_GENERIC_CYCLE8_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 340733fbe3da135488c6225db8f58d45
     m_Address: SOUND_CHAPTER_IN
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 35380e0a7d6ae6143a0366335d8747d1
+    m_Address: ANIMATION_GENERIC_ACTION18
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 361cb3baf3a31e94599974759abfc6c2
     m_Address: SPRITE_PICKABLE_RUST_POWDER
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 36b9f2d54e3be5040825ee63ad96f275
     m_Address: SPRITE_PICKABLE_EXTRAPERLO
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 36bc8a6ae28eb6e4eab7ab3be1777c9d
     m_Address: ANIMATION_GENERIC_CYCLE12_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 3844379f626403c4387c7feaf989d98b
     m_Address: ANIMATION_GENERIC_WALKINGFRONT_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 38f923fe989751146b96e4e3ba3d0c41
     m_Address: ANIMATION_GENERIC_TALK4_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 393d09a6bd3452042becccec36fc630e
     m_Address: SPRITE_ICON_INVENTORY_ITEM
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 3970f1e30ecbc8d4dba2fc8890482fa9
     m_Address: SCENE_CHAPTER_SHOW
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 39dcb40ef47cbb24194391b7378fe280
     m_Address: ANIMATION_GENERIC_TALK6_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 3b84f04e0e03290408b99c46cf9f1ed3
     m_Address: ANIMATION_GENERIC_TALK4_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 3d8c158a82cadbb46b5d28e97777e1e6
     m_Address: ANIMATION_GENERIC_TALK6_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 3dcf764d7bbddd34ba7e40ca20bbfd57
+    m_Address: ANIMATION_GENERIC_ACTION28
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 3e687b61fb72a4747a704163bea09bac
+    m_Address: ANIMATION_GENERIC_ACTION26
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 3f306576ba404ff4ba2134bdbd885853
     m_Address: ANIMATION_GENERIC_TALK8_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 3fcc51660d89f634881a6274b72b6de7
     m_Address: SPRITE_PICKABLE_COIN25
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 439a2e8a24544b94baf917835cfd1e49
     m_Address: ANIMATION_GENERIC_CYCLE12_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 44dd5cf2c293af544a1dfe2337bfc7a9
+    m_Address: ANIMATION_GENERIC_ACTION21
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 45eaf886244ac9b4aa411861960566f0
     m_Address: ANIMATION_GENERIC_CYCLE11_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 4a514282af0373b4ea2d573ab65ebee2
     m_Address: ANIMATION_GENERIC_WALKINGBACK_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 4c367f1104d573148b998efb1ce072f3
     m_Address: ANIMATION_GENERIC_TALK8_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 4e43a8b2e9b2eee47b171aa9997434da
     m_Address: SPRITE_INTERNAL_SQUARE
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 4ebc44b86d2c8454683ac46935fd5453
     m_Address: ANIMATION_GENERIC_CYCLE11_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 514e69963b49ec042bb8117efc4d1ec1
     m_Address: SPRITE_PICKABLE_MIX_JAR_PERFECT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 51bbdafd163e5474db42748a91d1b60a
     m_Address: ANIMATION_GENERIC_CYCLE8_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 524e1edb99744954f93669bb0473c8be
     m_Address: ANIMATION_GENERIC_TALK7_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 53cd6cf4f129526499e7827f376d4ec7
     m_Address: SOUND_OBSERVE_ITEM_EXTRAPERLO_INVITATION_DETAIL_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 546c7d45917a59a4ba7221c136ffc55d
     m_Address: SPRITE_PICKABLE_OLIVE
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 547cdf5fd2ca96c4daf892076adaba75
     m_Address: SPRITE_PICKABLE_CARDS
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 556c66ba82cb9bb43bd1b8accb92e6b9
+    m_Address: ANIMATION_GENERIC_ACTION27
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 5663b8b53813a1f4480f4df1bebbde7f
     m_Address: ANIMATION_GENERIC_CYCLE10_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 57c47ebb82e9a8540a94322a911272fb
     m_Address: ANIMATION_GENERIC_TALK1_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 5a375450962d40e48a24f614e62e2b44
     m_Address: SPRITE_ICON_TICK
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 5aafac219b22d764fa7079d5fa88ce3d
     m_Address: MATERIAL_INVENTORY_GLOW
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 5b5dfcd027b7896458e987d88903a354
     m_Address: ANIMATION_GENERIC_CYCLE7_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 5be509b3785d9724999b5e22c81c2da5
     m_Address: ANIMATION_GENERIC_WALKINGCORNERFRONT_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 5c3b06a5fa05c7d40b15b17f8ddc918a
     m_Address: ANIMATION_GENERIC_ACTION14
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 5d12b30a0f6549e419ab1b965de9a1d2
     m_Address: ANIMATION_GENERIC_CYCLE2_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 5ff887a4219de6c44a5d0ac01e30a7d9
     m_Address: ANIMATION_GENERIC_TALK2_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 6318f73906ad06d45bee8a7d66bf2b7a
     m_Address: ANIMATION_GENERIC_STEADY6
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 65bdd31f021d5544aa74fa29a5dbd16c
     m_Address: SPRITE_BOOK_MEMENTOS
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 65e313ed732dd95429b91949e02f8ef3
     m_Address: ANIMATOR_GENERIC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 66ddf8fad8e72d24c9ba63aba9390b71
     m_Address: ANIMATION_GENERIC_CYCLE3_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 6832582878325f946aa734f079b1fc04
     m_Address: SPRITE_MEMENTO_JOB
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 683acd9dba469744ba54cb1175dbac08
     m_Address: ANIMATION_GENERIC_TALK7_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 68c58a3c127ad7945b6915e42a24cecb
     m_Address: SPRITE_CURSOR_DRAG
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 6b0df5024b8476d40b67b51324657ce0
     m_Address: SPRITE_PICKABLE_SOAP
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 6b524ed850de4324bba8a902cdbff3aa
     m_Address: ANIMATION_GENERIC_CYCLE12_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 6d4c638ee3fae2e40ba727c48632d17d
     m_Address: SPRITE_MEMENTO_RECIPE
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 6ea9c4c55a5be4e4382f19256b9ad177
     m_Address: ANIMATION_GENERIC_ACTION3
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 703ca40569b04b440ae66071a0a63b90
     m_Address: SPRITE_ICON_INVENTORY_IDEA
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 735d847d790ea0b4687bd5d5e115b68f
+    m_Address: ANIMATION_GENERIC_ACTION24
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 735e34fe6385dfa41a2acc3c64358118
     m_Address: ANIMATION_GENERIC_CYCLE9_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 7486a7d1b7423a2489b88f4f8b7fe57a
     m_Address: SPRITE_PICKABLE_BLADDER
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 76bc13e93659fdf4d9f15a97ad2fd242
     m_Address: MATERIAL_DRUNK
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 76c855ecacafc7b4c9ad5e7d51e58d88
     m_Address: ANIMATION_GENERIC_TALK5_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 780d4d3f356854443b75f0a25338fde9
     m_Address: SPRITE_MEMENTO_ROACHES
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 78cb0d348791b504797f6d5fbd0c7c36
     m_Address: ANIMATION_GENERIC_CYCLE11_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 79782664e4e26924bb490127b697aebd
     m_Address: ANIMATION_GENERIC_TALK3_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 79c0cc1434a29af489607d1705621870
     m_Address: MATERIAL_DREAM
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 7bf91e7bd64390645a86a28cdad96ffc
     m_Address: ANIMATION_GENERIC_CYCLE9_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 7d4a9390f43eb604d8678dc039dfaf12
     m_Address: ANIMATION_GENERIC_TALK1_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 81a75175603c2d3438e3c866f0329847
     m_Address: ANIMATION_GENERIC_CYCLE8_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 823903dfb7eccff43ba00561932cf98e
     m_Address: ANIMATION_GENERIC_TALK3_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 84832c5046d226543bcd18a13feae68c
     m_Address: ANIMATION_GENERIC_TALK3_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 86eee8bac22d652469628f5476104a4b
     m_Address: ANIMATION_GENERIC_TALK5_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 8746bdee810ede74b8a1383e37301450
     m_Address: ANIMATION_GENERIC_WALKINGSIDE_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 887a02d55de807c4787ec7cb7f0dcee9
     m_Address: ANIMATION_GENERIC_STEADY1
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 8a0dd5208a357c04bb01a0844dc7668a
     m_Address: SPRITE_PICKABLE_CAR_BATTERY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 8dc8e16f3015a2a419c09e36b6fcd825
     m_Address: ANIMATION_GENERIC_STEADY5
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 9140c4a547a34cf47a35f15f326cf7a2
     m_Address: ANIMATION_GENERIC_TALK7_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 91aba39a14447974cad3915051302505
+    m_Address: ANIMATION_GENERIC_ACTION20
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 91deb8e26aa10724eac57107d7df6a58
     m_Address: ANIMATION_GENERIC_TALK1_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 921b68d7c2d9dfe4dab7f10b00c0e26c
     m_Address: ANIMATION_GENERIC_WALKINGCORNERBACK_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 9241b5357491ea14f9bca2953d47bd28
     m_Address: SPRITE_MEMENTO_HIVE_LAB
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 92d845b6379f4fd45bb81c5c91f0fb6f
     m_Address: SCENE_BASE
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 949a936ad24ebc347a95fbfd7a8a68d8
     m_Address: ANIMATION_GENERIC_WALKINGSIDE_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 94f8547ad390d1347ab4c70f4acca1c7
     m_Address: ANIMATION_GENERIC_ACTION4
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 983fba91bfab9a9408a934b137c5fc1c
     m_Address: ANIMATION_GENERIC_CYCLE3_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 9bf03051fa7c2b540ad55fad9fdc8acf
     m_Address: ANIMATION_GENERIC_ACTION6
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 9caed9c8209f061409be0ce2a19d0b95
+    m_Address: ANIMATION_GENERIC_ACTION32
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 9d0b6af85fc5bb6428ffcc968ad819e0
     m_Address: ANIMATION_GENERIC_ACTION10
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 9d4683565c2be974eb0454f7bda45952
     m_Address: ANIMATION_GENERIC_TALK2_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 9ecbce3f3171a6d49a313f7e563f1a99
     m_Address: ANIMATION_GENERIC_ACTION1
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 9f3638a194a618049a55df91374b20eb
     m_Address: ANIMATION_GENERIC_TALK4_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: a11a479360ffd3643a6520f536038622
     m_Address: ANIMATION_GENERIC_CYCLE1_EXEC_2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: a2bc0e5b445bd3c4c8ff7c222e96c983
+    m_Address: ANIMATION_GENERIC_ACTION29
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: a2cd7ddb59358e44cb67531803e25fc3
     m_Address: ANIMATION_GENERIC_CYCLE1_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: a31a39c890e38e246b9fd0bbdc8a8c67
     m_Address: SPRITE_PICKABLE_MIX_JAR
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: a3d1a760842c0ba45b1df0955c707ec6
     m_Address: ANIMATION_GENERIC_ACTION5
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: a70f2be970ec0474b90f5946145b1304
+    m_Address: ANIMATION_GENERIC_ACTION22
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: a77d9eee897345e43b815765789a63e3
     m_Address: ANIMATION_GENERIC_WALKINGBACK_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: a8524890b78ce90498a33d5593e8f619
     m_Address: ANIMATION_GENERIC_WALKINGFRONT_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: a963745ba279422409c0462263d79c36
     m_Address: ANIMATION_GENERIC_TALK3_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: a9b592c913b1c3042b719d9b922afab1
     m_Address: SPRITE_BLANK
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: aa1285078b6777448beef9790110fc43
     m_Address: ANIMATION_GENERIC_CYCLE5_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: ac5d2d7f415d1824f8f71b72b31801f3
     m_Address: SPRITE_ATLAS_PICKABLE_0
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: ad53c691f602cef42b922d34540dc2ec
     m_Address: ANIMATION_GENERIC_ACTION8
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: ae6e5bcef815dd542b8a3e639fc86b4d
+    m_Address: ANIMATION_GENERIC_ACTION31
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: b0199e12a3004f54cbf0d0da938feaea
     m_Address: ANIMATION_GENERIC_ACTION9
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: b090ee4a4da2c4745b61eaf8e5656a2c
     m_Address: ANIMATION_GENERIC_CYCLE3_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: b130e875b38f351478347906fe48d16f
     m_Address: SPRITE_INVENTORY_SELECTED_TAB
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: b247a3ac8f4d1a34689e01af043e9f42
     m_Address: ANIMATION_GENERIC_TALK6_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: b38781b63e7ff3547bea37eb009e0647
     m_Address: ANIMATION_GENERIC_CYCLE10_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: b4b0b46e09459f5439d432e80a1ef9b4
     m_Address: ANIMATION_GENERIC_WALKINGCORNERFRONT_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: b98775155cc4d5b408d254644c4c02c7
     m_Address: SPRITE_ACTION_OBSERVE
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: b9a5ea5a5fbf5ff43801c0644255a431
     m_Address: ANIMATION_GENERIC_STEADY8
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: b9e04a9749682d04198b02608fddcc46
     m_Address: ANIMATION_GENERIC_WALKINGCORNERBACK_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: ba087f94968ea0e4aad2c3dc32bdcf05
     m_Address: SPRITE_ICON_PUSH_OBTAIN_MEMENTO
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: bc8b132edd2a6bc4a893488ae2ee80f6
     m_Address: ANIMATION_GENERIC_ACTION11
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: bd07a2a019067a043adf75d548ec56e5
     m_Address: ANIMATION_GENERIC_CYCLE10_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: bd6bb67ddaed17448b56e894192c00e3
     m_Address: ANIMATION_GENERIC_WALKINGCORNERFRONT_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: befcb400bea56bd459ddeda82ca38b0d
     m_Address: SPRITE_PICKABLE_FIG
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: bf35420c0a29c7146bdcdb7484b4a1a8
     m_Address: SPRITE_PICKABLE_SHOELACE
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: bf3751d063be54d44a0fe6ae3164c7df
     m_Address: ANIMATION_GENERIC_WALKINGFRONT_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: c1f61665f64aae942baad791c2afab6b
     m_Address: ANIMATION_GENERIC_ACTION13
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: c33da1da8a739284fb2be9a97e98aa70
+    m_Address: ANIMATION_GENERIC_ACTION19
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: c37ddd638ddc9be439e9403be127526b
     m_Address: ANIMATION_GENERIC_STEADY4
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: c5182f1db16d1cb438c46d0fc4787f2f
     m_Address: ANIMATION_GENERIC_CYCLE5_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: c66b1077277b8e04893e6b10804096d2
     m_Address: ANIMATION_GENERIC_STEADY3
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: c8bb56549a106f146a19de3619972677
     m_Address: ANIMATION_GENERIC_TALK5_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: ca0c13f421af1c444b716a1a389f923e
     m_Address: SPRITE_MOUSE_MOVE
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: caa8213708e0f00418d4aa5f17049454
     m_Address: ANIMATION_GENERIC_TALK6_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: cae159ed8317dbb4ab3b1099bdf24cfd
+    m_Address: ANIMATION_GENERIC_ACTION17
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: cbd452808c1cf2349b504a660484e9ec
     m_Address: SPRITE_ICON_PUSH_OBTAIN_ITEM
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: cd151f5ae7051e74ab6716acc0529305
     m_Address: FONT_SDF_SPECIAL_ELITE
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: cd3265f7437714f418b6f3fe7a85f086
     m_Address: PREFAB_MEMENTO
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: cd932d2bcf2ec8f428bae9d26f292c08
     m_Address: ANIMATION_GENERIC_CYCLE7_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: d035ec6475811a945846bb0129777d2a
     m_Address: ANIMATION_GENERIC_STEADY7
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: d25c8398925995241b75f64366d106ef
+    m_Address: ANIMATION_GENERIC_ACTION30
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: d4ec74f5029ebf94ab4a853db1dc47bf
     m_Address: ANIMATION_GENERIC_CYCLE8_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: d527990c73ddeb04d9d5375f5e384df4
     m_Address: ANIMATION_GENERIC_CYCLE4_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: d855aa56b0b900d4988c7c5e8f108406
     m_Address: ANIMATION_GENERIC_CYCLE5_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: d906813b3ad1ce144b01f4874048f703
     m_Address: ANIMATION_GENERIC_CYCLE5_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: db0c13d0e01119d4785bc99de932c6da
     m_Address: ANIMATION_GENERIC_CYCLE1_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: db7e2e3be67785f4988c50ac8575206d
     m_Address: SPRITE_ACTION_TAKE
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: dcd84a3c322f35342a0ac2069a0e0388
     m_Address: ANIMATION_GENERIC_WALKINGBACK_EXIT
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: dd589bcfcd1c6f949b85645cb3dbd324
     m_Address: ANIMATION_GENERIC_TALK5_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: e3a8880f4a90d764bbbe28818b6a9556
     m_Address: SPRITE_ACTION_TALK
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: e69d905d2a137cd49bd1e8a23d8c1b38
     m_Address: ANIMATION_GENERIC_WALKINGCORNERBACK_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: e6de7c8ca75aa17439a9829bff99edbb
     m_Address: SPRITE_ICON_PUSH_LOSE_ITEM
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: e6f832677f360df48b340aa5d387b74d
     m_Address: ANIMATION_GENERIC_ACTION7
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: e732b5d5570e21c459d93673cc36b1e1
     m_Address: SPRITE_INVENTORY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: e8e58a9b1ffb1eb4a9520b60e8f80442
     m_Address: ANIMATION_GENERIC_ACTION2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: ee38e3299c585da48af2d23df81d4fd7
     m_Address: ANIMATION_GENERIC_CYCLE9_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: ee58d82cbf42698498865ea02ac02325
     m_Address: ANIMATION_GENERIC_CYCLE9_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: f02bacca7d2fad34e81f0e4c98bf89a2
     m_Address: SPRITE_INTERNAL_CIRCLE
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: f03fb472a6025bf4b887639cdb9a7bd6
     m_Address: ANIMATION_GENERIC_TALK2_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: f0e32f992cc7d7d4aaf6a0456f219648
     m_Address: ANIMATION_GENERIC_CYCLE4_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: f162c3a413f9c074cb5095ee093c0c6a
     m_Address: ANIMATION_GENERIC_CYCLE7_EXEC
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: f1f0d33d70d3e8f4c9f3b8298f4042a3
     m_Address: SPRITE_CURSOR_DOOR
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: f2f14a7a081912048b4608a68f673e00
     m_Address: SPRITE_MEMENTO_REME
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: f3137094f875bfd4f96c8edd39935e6a
     m_Address: ANIMATION_GENERIC_CYCLE6_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: f59c5f794fe0dfa478e9c917a2d352fa
+    m_Address: ANIMATION_GENERIC_ACTION25
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: f7320d3205ba90447992203e01fc6bd1
     m_Address: ANIMATION_GENERIC_TALK8_EXEC2
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: f973b020147f8314f8da2ab7c55f6cb8
     m_Address: SOUND_ANY_ITEM_TAKE
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: febddca0751c17b40961eb44b06f6030
     m_Address: SPRITE_PICKABLE_HIVE_ROOM_KEY_BROKEN
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: ffdcf3e9ea449bf4ea8babb95f558b9a
     m_Address: ANIMATION_GENERIC_TALK2_ENTRY
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: c63f0f3646ca67f4abe7e9d9a952af85, type: 2}
   m_SchemaSet:
     m_Schemas:
     - {fileID: 11400000, guid: cc7ec0ec4ba2149429fa71ab03e09c2e, type: 2}
     - {fileID: 11400000, guid: c1c0cc26bdd2062409dca969f0df01e3, type: 2}
+    m_SchemaDisplayOrder: []
+  m_IncludeInBuild: 1
+  m_IncludeInBuildMigrated: 1

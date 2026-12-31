@@ -19,11 +19,12 @@ description: Reglas de arquitectura, seguridad de enums y flujo con Unity Pipeli
 
 ## 3. Edición de assets Unity vía Unity Pipeline (`script run`)
 - Con Unity Editor abierto y `com.unity.pipeline` conectado (`unity status`), modifica assets complejos (`.controller`, `.anim`, Addressables, herramientas de Editor) mediante `unity command script run` usando las APIs oficiales de Unity Editor, en lugar de editar YAML en disco.
-- Coloca scripts efímeros de construcción **fuera de `Assets/`** (p. ej. en el directorio temporal/scratch) para evitar imports y domain reloads innecesarios, valida primero con `--dry-run` y elimínalos al terminar.
+- Coloca scripts efímeros de construcción **fuera de `Assets/`** (p. ej. en el directorio temporal/scratch) para evitar imports y domain reloads innecesarios, valida primero con `--dry-run true` y elimínalos al terminar.
 - Al finalizar, verifica `unity command console status` (y revisa `console get --level error` si hubiera entradas).
 
 ## 4. PowerShell 5.1 y `--args` en `unity command script run`
 - En Windows PowerShell 5.1, las comillas dobles dentro de cadenas con comillas simples se eliminan al pasarlas a ejecutables nativos.
-- Pasa siempre el JSON de `--args` con comillas escapadas:
+- Pasa siempre el JSON de `--args` con comillas escapadas (y en array anidado cuando el parámetro C# es un array como `string[]`):
   - Incorrecto: `--args '["Check"]'`
   - Correcto: `--args '[\"Check\"]'`
+  - Parámetro `string[]`: `--args '[[\"ruta1\",\"ruta2\"]]'`

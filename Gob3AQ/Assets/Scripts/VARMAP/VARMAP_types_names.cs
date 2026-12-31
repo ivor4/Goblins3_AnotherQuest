@@ -111,6 +111,7 @@ namespace Gob3AQ.VARMAP.Types
         NAME_WIRES, 
         NAME_CAR_BATTERY, 
         NAME_BATTERY_CLAMP, 
+        NAME_LOCKPICK, 
         NAME_NPC_LAST, 
         
 NAME_TOTAL

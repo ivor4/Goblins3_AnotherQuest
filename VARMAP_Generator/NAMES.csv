@@ -103,4 +103,5 @@ N,NAME_ID,Name_English,Name_Spanish
 101,NAME_WIRES,Wires,Cables
 102,NAME_CAR_BATTERY,Car battery,Batería de coche
 103,NAME_BATTERY_CLAMP,Terminal clamps,Bridas de terminales
-104,NAME_NPC_LAST,Last,Ultimo
+104,NAME_LOCKPICK,Lockpick,Ganzúa
+105,NAME_NPC_LAST,Last,Ultimo

@@ -447,6 +447,12 @@ MonoBehaviour:
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid: 
+  - m_GUID: 54edb43f7067eb34d96e5c3116d0e724
+    m_Address: SPRITE_PICKABLE_LOCKPICK
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 556c66ba82cb9bb43bd1b8accb92e6b9
     m_Address: ANIMATION_GENERIC_ACTION27
     m_ReadOnly: 0

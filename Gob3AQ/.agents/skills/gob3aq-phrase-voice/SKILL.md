@@ -58,7 +58,7 @@ Este paso puede ejecutarse sobre frases ya existentes o en paralelo a la creaci�
   - `voice_id`: el resuelto según la tabla de voces
   - `prompt`: texto en español con las comas restauradas
 - Consultar el estado con `creative_get_flow_run_status(flow_id, session_ids)` hasta que `all_completed` o `has_failures` sea `true`.
-- Obtener las URLs de descarga (`full_res_url`) con `creative_get_generations(flow_id, generation_ids)`.
+- Tomar las URLs de descarga directamente de `generation_links[].download_url` (o `fallback_download_url` si el host principal está bloqueado) devueltas por `creative_get_flow_run_status`; llamar a `creative_get_generations(flow_id, generation_ids)` solo si no vienen incluidas.
 
 ### 3. Guardar los samples en `Assets\Sounds\UNSORTED\`
 - Asegurarse de que existe la carpeta `E:\GMK\Gob3AQ\Gob3AQ\Assets\Sounds\UNSORTED\` (crearla con `New-Item -ItemType Directory -Force` si no existe).
@@ -68,6 +68,7 @@ Este paso puede ejecutarse sobre frases ya existentes o en paralelo a la creaci�
 
 ### 4. Configurar AudioImporter y Addressables en Unity (`unity command script run`)
 - Crear un script temporal de Editor **fuera de `Assets/`** (p. ej. en el directorio scratch), validarlo con `--dry-run true` y ejecutarlo mediante `unity command script run`.
+  - Especificar el punto de entrada con `--entry <Tipo.Metodo>` (no `--method`).
   - Recordar escapar las comillas en `--args` en Windows PowerShell 5.1 y envolver en **array anidado** cuando el método recibe un `string[]`:
     `--args '[[\"Assets/Sounds/UNSORTED/<SOUND_ID>_SPANISH.mp3\",\"Assets/Sounds/UNSORTED/<SOUND_ID>_SPANISH_2.mp3\"]]'`
 - Dentro del script:

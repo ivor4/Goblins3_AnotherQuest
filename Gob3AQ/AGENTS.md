@@ -19,6 +19,7 @@ description: Reglas de arquitectura, seguridad de enums y flujo con Unity Pipeli
 
 ## 3. Edición de assets Unity vía Unity Pipeline (`script run`)
 - Con Unity Editor abierto y `com.unity.pipeline` conectado (`unity status`), modifica assets complejos (`.controller`, `.anim`, Addressables, herramientas de Editor) mediante `unity command script run` usando las APIs oficiales de Unity Editor, en lugar de editar YAML en disco.
+- Pasa el punto de entrada con `--entry <Tipo.Metodo>` (nunca `--method`).
 - Coloca scripts efímeros de construcción **fuera de `Assets/`** (p. ej. en el directorio temporal/scratch) para evitar imports y domain reloads innecesarios, valida primero con `--dry-run true` y elimínalos al terminar.
 - Al finalizar, verifica `unity command console status` (y revisa `console get --level error` si hubiera entradas).
 

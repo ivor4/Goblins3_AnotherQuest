@@ -14,31 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
   m_GroupName: Default Local Group
   m_GUID: 075f6319cb1e6f74a8f51fa0abc2158c
-  m_SerializeEntries:
-  - m_GUID: 03b3755904aff4d4f8a540941be9ca5d
-    m_Address: SOUND_DIALOG_HUSTLER_GIVE_BATTERY_5_SPANISH
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-    m_FolderGuid: 
-  - m_GUID: 11af047d95b82084eb39ea5fd6d07f7c
-    m_Address: SOUND_DIALOG_HUSTLER_GIVE_BATTERY_6_SPANISH_2
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-    m_FolderGuid: 
-  - m_GUID: 5851cdb88a1e9b546b3916e7905b45af
-    m_Address: SOUND_DIALOG_HUSTLER_GIVE_BATTERY_5_SPANISH_2
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-    m_FolderGuid: 
-  - m_GUID: 82437eeede376be4cb756128615c1f8a
-    m_Address: SOUND_DIALOG_HUSTLER_GIVE_BATTERY_6_SPANISH
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-    m_FolderGuid: 
+  m_SerializeEntries: []
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: c63f0f3646ca67f4abe7e9d9a952af85, type: 2}
   m_SchemaSet:

@@ -433,7 +433,7 @@ namespace Gob3AQ.ResourceDialogsAtlas
 
             new( /* DIALOG_SLUM_KIDS */
             new GameItem[2]{GameItem.ITEM_PLAYER_MAIN, GameItem.ITEM_NPC_SLUM_KIDS},
-            new DialogOption[2]{DialogOption.DIALOG_OPTION_SLUM_KIDS_LOOKING_FOR, DialogOption.DIALOG_OPTION_SLUM_KIDS_BYE}
+            new DialogOption[3]{DialogOption.DIALOG_OPTION_SLUM_KIDS_LOOKING_FOR, DialogOption.DIALOG_OPTION_SLUM_KIDS_FATHER_ILLNESS, DialogOption.DIALOG_OPTION_SLUM_KIDS_BYE}
             ),
 
             new( /* DIALOG_SLUM_KIDS_DELIVER_ROOSTER */
@@ -1240,9 +1240,16 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new( /* DIALOG_OPTION_DIALOG_HUSTLER_GIVE_BATTERY */
             new GameEventCombi[2]{new(GameEvent.EVENT_BATTERY_TAKEN, false), new(GameEvent.EVENT_BATTERY_DELIVERED, true)},
             MomentType.MOMENT_ANY,
-            new GameAction[7]{GameAction.ACTION_ANIMATE_MAINCHAR_PICKING_BACKWARDS, GameAction.ACTION_LOSE_ITEM_BATTERY, GameAction.ACTION_EVENT_BATTERY_DELIVERED, GameAction.ACTION_ANIMATE_HUSTLER_MAINPULATE, GameAction.ACTION_LOSE_ITEM_PICKABLE_HIVE_KEY_BROKEN, GameAction.ACTION_OBTAIN_ITEM_PICKABLE_LOCKPICK, GameAction.ACTION_ANIMATE_MAINCHAR_SET_STEADY_NORMAL},
+            new GameAction[8]{GameAction.ACTION_ANIMATE_MAINCHAR_PICKING_BACKWARDS, GameAction.ACTION_LOSE_ITEM_BATTERY, GameAction.ACTION_EVENT_BATTERY_DELIVERED, GameAction.ACTION_ANIMATE_HUSTLER_MAINPULATE, GameAction.ACTION_LOSE_ITEM_PICKABLE_HIVE_KEY_BROKEN, GameAction.ACTION_OBTAIN_ITEM_PICKABLE_LOCKPICK, GameAction.ACTION_ANIMATE_MAINCHAR_SET_STEADY_NORMAL, GameAction.ACTION_MEMENTO_SLUM_PEOPLE_5},
             DialogType.DIALOG_NONE,false,
             new DialogPhrase[6]{DialogPhrase.PHRASE_DIALOG_HUSTLER_GIVE_BATTERY_1, DialogPhrase.PHRASE_DIALOG_HUSTLER_GIVE_BATTERY_2, DialogPhrase.PHRASE_DIALOG_HUSTLER_GIVE_BATTERY_3, DialogPhrase.PHRASE_DIALOG_HUSTLER_GIVE_BATTERY_4, DialogPhrase.PHRASE_DIALOG_HUSTLER_GIVE_BATTERY_5, DialogPhrase.PHRASE_DIALOG_HUSTLER_GIVE_BATTERY_6}
+            ),
+            new( /* DIALOG_OPTION_SLUM_KIDS_FATHER_ILLNESS */
+            new GameEventCombi[1]{new(GameEvent.EVENT_PANCHO_DELIVERED_KIDS, false)},
+            MomentType.MOMENT_ANY,
+            new GameAction[2]{GameAction.ACTION_KIDS_TALKED_ILL_FATHER_SET, GameAction.ACTION_MEMENTO_SLUM_PEOPLE_6},
+            DialogType.DIALOG_SLUM_KIDS,false,
+            new DialogPhrase[7]{DialogPhrase.PHRASE_SLUM_KIDS_FATHER_ILLNESS_1, DialogPhrase.PHRASE_SLUM_KIDS_FATHER_ILLNESS_2, DialogPhrase.PHRASE_SLUM_KIDS_FATHER_ILLNESS_3, DialogPhrase.PHRASE_SLUM_KIDS_FATHER_ILLNESS_4, DialogPhrase.PHRASE_SLUM_KIDS_FATHER_ILLNESS_5, DialogPhrase.PHRASE_SLUM_KIDS_FATHER_ILLNESS_6, DialogPhrase.PHRASE_SLUM_KIDS_FATHER_ILLNESS_7}
             ),
             new( /* DIALOG_OPTION_LAST */
             new GameEventCombi[1]{new(GameEvent.EVENT_NONE, false)},
@@ -1746,6 +1753,8 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new(0,GameSound.SOUND_USE_BROKEN_KEY_HUSTLER_8, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_HUSTLER_8 */ 
             new(1,GameSound.SOUND_USE_BROKEN_KEY_HUSTLER_9, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_USE_BROKEN_KEY_HUSTLER_9 */ 
             new(0,GameSound.SOUND_NONE, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_MEMENTO_SLUM_PEOPLE_4 */ 
+            new(0,GameSound.SOUND_NONE, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_MEMENTO_SLUM_PEOPLE_5 */ 
+            new(0,GameSound.SOUND_NONE, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_MEMENTO_SLUM_PEOPLE_6 */ 
             new(0,GameSound.SOUND_OBSERVE_BAD_DOG, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_TWO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_OBSERVE_BAD_DOG */ 
             new(0,GameSound.SOUND_MAINCHAR_EVADE_BAD_DOG, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_TWO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_MAINCHAR_EVADE_BAD_DOG */ 
             new(0,GameSound.SOUND_OBSERVE_CAR_FACTORY, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_TWO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_OBSERVE_CAR_FACTORY */ 
@@ -1769,6 +1778,14 @@ namespace Gob3AQ.ResourceDialogsAtlas
             new(1,GameSound.SOUND_DIALOG_HUSTLER_GIVE_BATTERY_5, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_HUSTLER_GIVE_BATTERY_5 */ 
             new(0,GameSound.SOUND_DIALOG_HUSTLER_GIVE_BATTERY_6, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_STEADY_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_HUSTLER_GIVE_BATTERY_6 */ 
             new(0,GameSound.SOUND_OBSERVE_LOCKPICK, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_OBSERVE_LOCKPICK */ 
+            new(0,GameSound.SOUND_TAKE_DOG_BOWL, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_TWO,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_TAKE_DOG_BOWL */ 
+            new(0,GameSound.SOUND_SLUM_KIDS_FATHER_ILLNESS_1, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_CYCLE_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_SLUM_KIDS_FATHER_ILLNESS_1 */ 
+            new(1,GameSound.SOUND_SLUM_KIDS_FATHER_ILLNESS_2, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_SLUM_KIDS_FATHER_ILLNESS_2 */ 
+            new(0,GameSound.SOUND_SLUM_KIDS_FATHER_ILLNESS_3, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_CYCLE_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_SLUM_KIDS_FATHER_ILLNESS_3 */ 
+            new(1,GameSound.SOUND_SLUM_KIDS_FATHER_ILLNESS_4, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_SLUM_KIDS_FATHER_ILLNESS_4 */ 
+            new(0,GameSound.SOUND_SLUM_KIDS_FATHER_ILLNESS_5, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_CYCLE_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_SLUM_KIDS_FATHER_ILLNESS_5 */ 
+            new(1,GameSound.SOUND_SLUM_KIDS_FATHER_ILLNESS_6, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_CYCLE_FOUR,AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_SLUM_KIDS_FATHER_ILLNESS_6 */ 
+            new(0,GameSound.SOUND_SLUM_KIDS_FATHER_ILLNESS_7, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_THREE,AnimationTrigger.ANIMATION_TRIGGER_CYCLE_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_SLUM_KIDS_FATHER_ILLNESS_7 */ 
             new(0,GameSound.SOUND_NONE, new AnimationTrigger[3]{AnimationTrigger.ANIMATION_TRIGGER_TALK_ONE,AnimationTrigger.ANIMATION_TRIGGER_ZERO,AnimationTrigger.ANIMATION_TRIGGER_ZERO}), /* PHRASE_DIALOG_LAST */ 
             /* > ATG 3 END < */
         };

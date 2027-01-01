@@ -23,6 +23,7 @@ Usa esta skill siempre que se pida generar las voces de una o varias frases de *
 | --- | --- | --- |
 | Mainchar | `ITEM_PLAYER_MAIN`, `ITEM_MAINCHAR_DREAM` | `WWVK6dYMrl0ZHnHT7cRj` |
 | Hustler | `ITEM_HUSTLER` | `y2LYi48sSxgK0hpAS0Io` |
+| Slum Kids | `ITEM_NPC_SLUM_KIDS` | `EeQEodFZVtBkjtgK3HBc` |
 
 *(Ir añadiendo aquí nuevas asociaciones a medida que se incorporen más personajes.)*
 
@@ -52,6 +53,7 @@ Este paso puede ejecutarse sobre frases ya existentes o en paralelo a la creaci�
 ### 2. Generar los samples en español con ElevenLabs (`eleven_flash_v2_5`)
 - Revisar antes el texto en busca de erratas o autocorrectores evidentes (p. ej. discordancias de género o palabras mal escritas) y confirmarlos con el usuario **antes** de gastar créditos TTS.
 - Tomar `Text_Spanish` de la frase y **restaurar las comas** (`%` → `,`) antes de enviarlo a TTS, para que la locución haga las pausas correctas y no pronuncie `%`.
+- Asegurar puntuación de cierre en el prompt de TTS: el texto enviado a ElevenLabs debe acabar siempre en `.` para que cierre bien la frase, salvo que ya termine en `!` o `?`.
 - Si se van a generar voces para **más de 3 frases**, presentar un resumen (ID de frase, personaje/`voice_id`, texto en español) y esperar confirmación explícita del usuario antes de gastar créditos.
 - Llamar a `creative_generate_speech` con:
   - `model_id`: `"eleven_flash_v2_5"`

@@ -297,6 +297,12 @@ MonoBehaviour:
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid: 
+  - m_GUID: 338047fb730c62146834a429127137cb
+    m_Address: SOUND_SLUM_KIDS_FATHER_ILLNESS_2_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 34ef16c72cec3ba4b8b60106138592a9
     m_Address: SOUND_MATRIARCH_BYE_SPANISH
     m_ReadOnly: 0
@@ -359,6 +365,12 @@ MonoBehaviour:
     m_FolderGuid: 
   - m_GUID: 3cc113aa39e6a3549ae92b109c5b94a3
     m_Address: TIMELINE_FISHERMEN_ROOSTER_GRAB
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 3ce30fd6fd3e10445a8c6761bbde8858
+    m_Address: SOUND_SLUM_KIDS_FATHER_ILLNESS_1_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -543,6 +555,12 @@ MonoBehaviour:
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid: 
+  - m_GUID: 6d943ee7f8300a54abf644165f1f7e0e
+    m_Address: SOUND_TAKE_DOG_BOWL_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 6d953bb629111bb4b834b860e1cb3ff7
     m_Address: BACKGROUND_SLUM_FACTORY_BEHIND_DAY
     m_ReadOnly: 0
@@ -573,6 +591,12 @@ MonoBehaviour:
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid: 
+  - m_GUID: 7504da94663f3af4ebcac499aa9d5e70
+    m_Address: SOUND_SLUM_KIDS_FATHER_ILLNESS_3_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 755d0ce41e0faf944a8f3e6420e542ce
     m_Address: SPRITE_BAD_DOG_TURN_RIGHT
     m_ReadOnly: 0
@@ -591,6 +615,12 @@ MonoBehaviour:
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid: 
+  - m_GUID: 769f5edb6b92b344e836742219d21093
+    m_Address: SOUND_SLUM_KIDS_FATHER_ILLNESS_7_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 771e3cd1fff051140945bea16225a51c
     m_Address: SOUND_USE_BROKEN_KEY_HUSTLER_9_SPANISH
     m_ReadOnly: 0
@@ -599,6 +629,12 @@ MonoBehaviour:
     m_FolderGuid: 
   - m_GUID: 77ab7e1e498595f48bf1753dd3cd0416
     m_Address: SPRITE_SLUM_CLOTHES_2_ANIM
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 7910075922b84fa41b7d9edbf39e0f9f
+    m_Address: SOUND_SLUM_KIDS_FATHER_ILLNESS_6_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -695,6 +731,12 @@ MonoBehaviour:
     m_FolderGuid: 
   - m_GUID: 8e784793c86d53f4f9a9fd2359e3f9ac
     m_Address: SOUND_COMMENT_BATTERY_TERMINALS_OUT_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 906a8c0bba7034749b5b89d4db12522f
+    m_Address: SOUND_SLUM_KIDS_FATHER_ILLNESS_5_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -1049,6 +1091,12 @@ MonoBehaviour:
     m_FolderGuid: 
   - m_GUID: ccff559b5eefa4343873bb2876fbe789
     m_Address: SOUND_DIALOG_HUSTLER_SERVICE_OFFER_4_SPANISH
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: cd08594b17368e04cad1599d4491d6ac
+    m_Address: SOUND_SLUM_KIDS_FATHER_ILLNESS_4_SPANISH
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
